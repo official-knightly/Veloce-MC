@@ -44,8 +44,6 @@ Open the downloaded file and follow your operating system's installation prompts
 - **Cross-platform:** Desktop builds for Windows, macOS, and Linux.
 - **Updates:** Check for launcher updates from within the app.
 
-Veloce focuses on the Minecraft launcher experience. It does not include AI assistants, AI providers, or AI-powered integrations.
-
 ## Skin import
 
 1. Download a Minecraft skin as a `.png` image.
