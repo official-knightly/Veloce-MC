@@ -1,0 +1,57 @@
+name: Clean Veloce Release Extras
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - ".github/workflows/cleanup-veloce-release-assets.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    name: Remove redundant release files
+    runs-on: ubuntu-latest
+    steps:
+      - name: Keep installers and updater-required files
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const tag = 'v0.76.2'
+            const { data: release } = await github.rest.repos.getReleaseByTag({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              tag,
+            })
+
+            if (release.draft) {
+              throw new Error(`Refusing to clean draft release ${tag}`)
+            }
+
+            // Keep all real packages (.exe, .dmg, AppImage, .deb, .rpm,
+            // .pacman, .tar.xz), electron-updater metadata and blockmaps,
+            // app-*.asar + gzip fallbacks, app-*.asar.sha256 and manifest.json.
+            // Only installer checksum sidecars and the builder debug report
+            // are redundant for the current launcher download/update flows.
+            const redundant = release.assets.filter(({ name }) =>
+              name === 'builder-debug.yml' ||
+              /^Veloce-0\\.76\\.2-.*\\.(?:exe|dmg|AppImage|deb|rpm|pacman|tar\\.xz)\\.sha256$/i.test(name)
+            )
+
+            core.info(`Found ${release.assets.length} release assets.`)
+            core.info(`Keeping ${release.assets.length - redundant.length} installer and updater assets.`)
+            core.info(`Removing ${redundant.length} redundant files.`)
+
+            for (const asset of redundant) {
+              await github.rest.repos.deleteReleaseAsset({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                asset_id: asset.id,
+              })
+              core.info(`Deleted ${asset.name}`)
+            }
+
+            core.info('Release cleanup complete.')
