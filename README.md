@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/official-knightly/Veloce-MC" target="_blank">
-    <img alt="Logo" width="100" src="https://github.com/official-knightly/Veloce-MC/blob/master/Veloce-electron-app/icons/dark@256x256.png">
+    <img alt="Logo" width="100" src="https://github.com/official-knightly/Veloce-MC/blob/master/logo.png">
   </a>
 </p>
 
