@@ -1,5 +1,9 @@
 name: Build
 
+permissions:
+  contents: write
+  pull-requests: write
+
 on:
   push:
     branches:
@@ -333,6 +337,8 @@ jobs:
 
   upload-sourcemap:
     runs-on: ubuntu-latest
+    env:
+      AZURE_ACCOUNT_KEY: ${{ secrets.AZURE_ACCOUNT_KEY }}
     needs:
       - build
     steps:
@@ -342,9 +348,9 @@ jobs:
           name: sourcemap
           path: sourcemap/${{github.run_number}}
       - name: Upload Source Map to Azure
+        if: ${{ env.AZURE_ACCOUNT_KEY != '' }}
         uses: ci010/upload-blob-to-azure@master
         env:
-          AZURE_ACCOUNT_KEY: ${{ secrets.AZURE_ACCOUNT_KEY }}
         with:
           account: xmcl
           container: sourcemap
