@@ -57,12 +57,11 @@ jobs:
       - name: Build launcher UI
         run: pnpm --prefix=xmcl-keystone-ui build
 
-      - name: Build and publish updater metadata
+      - name: Build installer (do not publish per-platform drafts)
         run: pnpm --prefix=xmcl-electron-app build
         env:
           RELEASE: "true"
-          VELOCE_PUBLISH_UPDATES: "true"
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VELOCE_PUBLISH_UPDATES: "false"
           NODE_ENV: production
           NODE_OPTIONS: --max-old-space-size=8192
 
@@ -79,7 +78,7 @@ jobs:
               find "$output" -maxdepth 1 -type f -name '*.dmg' -print -quit | grep -q .
               ;;
             linux-packages)
-              for extension in deb rpm AppImage pacman; do
+              for extension in deb rpm AppImage tar.xz; do
                 find "$output" -maxdepth 1 -type f -name "*.$extension" -print -quit | grep -q . || {
                   echo "Missing Linux installer: .$extension"
                   exit 1
@@ -89,13 +88,27 @@ jobs:
           esac
           ls -lah "$output"
 
+      - name: Upload platform installers
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.platform }}-installers
+          path: xmcl-electron-app/build/output/*
+          if-no-files-found: error
+          retention-days: 3
+
   release:
-    name: Publish Veloce release
+    name: Publish one Veloce release with every platform installer
     needs: build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+
+      - name: Download all platform installers
+        uses: actions/download-artifact@v4
+        with:
+          path: release-assets
+          merge-multiple: true
 
       - name: Read Veloce version
         id: version
@@ -103,18 +116,33 @@ jobs:
           version="$(node -p "require('./xmcl-electron-app/package.json').version")"
           echo "version=$version" >> "$GITHUB_OUTPUT"
 
-      - name: Publish release and expose update assets
+      - name: Verify combined release assets
+        run: |
+          test -n "$(find release-assets -type f -name '*.exe' -print -quit)"
+          test -n "$(find release-assets -type f -name '*.dmg' -print -quit)"
+          test -n "$(find release-assets -type f -name '*.AppImage' -print -quit)"
+          test -n "$(find release-assets -type f -name '*.deb' -print -quit)"
+          test -n "$(find release-assets -type f -name '*.rpm' -print -quit)"
+          find release-assets -maxdepth 1 -type f -printf '%f\n' | sort
+
+      - name: Publish Veloce release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ steps.version.outputs.version }}
           name: Veloce ${{ steps.version.outputs.version }}
+          target_commitish: master
           body: |
             Veloce release built from the master branch.
 
-            Windows NSIS and supported Linux packages use the built-in updater.
+            **Windows:** NSIS installer (.exe)
+            **macOS:** Intel and Apple Silicon disk images (.dmg)
+            **Linux:** AppImage, Debian (.deb), RPM (.rpm), and portable tar.xz packages where available.
+
+            Windows and supported Linux packages use the built-in updater.
             macOS updates are checked in-app and installed from the DMG.
 
             Download the installer for your operating system from the assets below.
-            ZIP archives are not published.
+          files: release-assets/*
+          fail_on_unmatched_files: true
           draft: false
           prerelease: false
