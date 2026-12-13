@@ -76,17 +76,17 @@ agent:
   preview3dGui: "GUI"
   preview3dThirdPerson: "第三人称"
   preview3dFirstPerson: "第一人称"
-  accessRequiredHint: 订阅 XMCL 即可使用内置 Agent，或前往设置自行配置 AI 服务商。
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
   abort: 停止生成
-  title: XMCL Agent
+  title: Veloce Assistant
   statusReady: 就绪
   statusWorking: 处理中…
   statusDisabled: 已禁用 — 请登录或配置服务商
   reset: 新建对话
   notConfiguredTitle: Agent 暂不可用
-  notConfiguredHint: 请在设置 → 通用 → AI Agent 中填写 API Key、模型和 OpenAI 兼容 Endpoint，例如 OpenAI 或兼容 Claude 的网关。
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
   openSettings: 打开设置
-  subscribeXmcl: 订阅 XMCL
+  subscribeXmcl: Configure AI provider
   setupGuide: 配置指南
   emptyHint: 让 Agent 检查你的实例、启用/禁用模组、读取日志或诊断崩溃。
   suggestion1: 将此实例升级到更新的 Minecraft 版本，并同步更新模组
@@ -133,7 +133,7 @@ agent:
   passiveModDiagnosisSummary: 已检查 {checked} 个模组 · {incompatibilities} 个不兼容 · {duplicates} 个重复
   passiveModDuplicate: 重复的 {mod}：{files}
   passiveModInstalled: 已安装 {version}
-  aiBalanceInsufficient: "你的 XMCL Together 余额不足，无法继续额外 AI 排障。请前往「多人联机 → 账单」充值。"
+  aiBalanceInsufficient: "你的 Veloce Together 余额不足，无法继续额外 AI 排障。请前往「多人联机 → 账单」充值。"
 ago:
   day: '{duration} 天前'
   hour: '{duration} 小时前'
@@ -201,9 +201,9 @@ backup:
   noInstancesFound: 启动器中未找到任何实例。
   excludeLibrariesNotice: 核心库文件、Minecraft 资源和临时缓存会自动排除以保持备份包精简，启动游戏时会自动重新下载。
   create: 创建备份
-  createTitle: 创建 XMCL 备份归档
-  saveDialogTitle: 保存 XMCL 备份归档
-  fileFilterName: XMCL 备份归档 (*.xmclbackup, *.zip)
+  createTitle: 创建 Veloce 备份归档
+  saveDialogTitle: 保存 Veloce 备份归档
+  fileFilterName: Veloce 备份归档 (*.xmclbackup, *.zip)
   createError: 创建备份失败
   loadManifestError: 读取备份归档失败
   restore: 恢复
@@ -242,9 +242,9 @@ backup:
   stageLabel: 阶段：{stage}
   searchInstancesPlaceholder: 按名称或版本搜索实例...
   selectBackupFilePrompt: 选择要恢复的备份归档
-  selectBackupFileDescription: 包含已保存 XMCL 数据和实例的 .xmclbackup 或 .zip 文件。
+  selectBackupFileDescription: 包含已保存 Veloce 数据和实例的 .xmclbackup 或 .zip 文件。
   selectFile: 选择文件
-  selectBackupFileTitle: 打开 XMCL 备份归档
+  selectBackupFileTitle: 打开 Veloce 备份归档
   createdOn: 创建于 {date}
   changeFile: 更换文件
   dataToRestore: 要恢复的数据
@@ -581,7 +581,7 @@ feedback:
   qqDescription: 加入反馈群直接和作者聊聊吧，群号 {number}
   qqEnterGroup: 加群
   reddit: Reddit
-  redditDescription: 加入 r/XMCL 社区
+  redditDescription: 加入 r/Veloce 社区
 fileDetail:
   fileSize: 文件大小
   filesize: 文件大小
@@ -610,7 +610,7 @@ importModpack:
   selectVersionDescription: 请选择要安装的 {name} 版本：
   pmcProtected: Planet Minecraft 受 Cloudflare 保护。请从页面复制直接下载链接或镜像链接。
   netdiskTitle: 网盘下载
-  netdiskDescription: 此整合包版本存放在外部网盘中。点击下方按钮在浏览器中打开下载页面，然后将下载的 .zip 或 .mrpack 文件拖入 XMCL。
+  netdiskDescription: 此整合包版本存放在外部网盘中。点击下方按钮在浏览器中打开下载页面，然后将下载的 .zip 或 .mrpack 文件拖入 Veloce。
   openNetdisk: 打开网盘
   netdiskOpened: 网盘链接已在浏览器中打开并复制到剪贴板。
   noReleasesFound: 此仓库中未找到 .mrpack 或 .zip 格式的整合包发行版。
@@ -812,7 +812,7 @@ instances:
   addVanilla: 从原版 Minecraft 创建
   addVanillaDescription: |-
     从通用 .minecraft 文件夹导入。
-    这会将原始游戏配置文件复制到 XMCL。
+    这会将原始游戏配置文件复制到 Veloce。
   fix: 修复
   folder: 文件夹
   folderSetting: 文件夹设置
@@ -845,7 +845,7 @@ java:
   importedJava: 外部 Java
   importedJavaHint: 从文件手动导入
   internalJava: 内部 Java
-  internalJavaHint: 由 XMCL 安装
+  internalJavaHint: 由 Veloce 安装
   invalid: 无效的 Java 路径
   location: Java 路径
   locationHint: 未选择 Java — 使用系统默认
@@ -901,9 +901,9 @@ launchBlocked:
     description: 没有权限执行 <span class="highlight"> {javaPath} </span>，请尝试给启动器更高权限，给 Java 文件增加可执行权限，或者更换 Java。
     title: 无权限使用 Java
   launchLinuxDisplayUnavailable:
-    environmentMissing: XMCL 无法从当前桌面会话恢复 X11 显示信息。请在当前桌面会话的终端中重新启动 XMCL，或注销后重新登录。
-    noGraphicalSession: XMCL 当前不在图形桌面会话中运行。请从桌面会话启动 XMCL 后再启动 Minecraft。
-    sandboxDenied: 应用沙箱无法访问 X11。请在 Flatpak 权限中允许 XMCL 访问 X11 socket，然后重启 XMCL。
+    environmentMissing: Veloce 无法从当前桌面会话恢复 X11 显示信息。请在当前桌面会话的终端中重新启动 Veloce，或注销后重新登录。
+    noGraphicalSession: Veloce 当前不在图形桌面会话中运行。请从桌面会话启动 Veloce 后再启动 Minecraft。
+    sandboxDenied: 应用沙箱无法访问 X11。请在 Flatpak 权限中允许 Veloce 访问 X11 socket，然后重启 Veloce。
     title: X11 显示不可用
     xwaylandMissing: 当前 Wayland 会话中的 Minecraft 需要 XWayland。请安装 Linux 发行版提供的 XWayland 软件包，然后注销并重新登录。
     xwaylandNotRunning: 已安装 XWayland，但当前没有运行 X11 显示服务。请在合成器配置中启用 XWayland，然后注销并重新登录。
@@ -1470,14 +1470,14 @@ modrinthCard:
   currentVersion: 当前版本
 multiplayer:
   addFunds: 充值
-  autoShareAmbiguous: 检测到多个正在运行的游戏。请选择开放局域网世界的实例，XMCL 将自动分享它。
+  autoShareAmbiguous: 检测到多个正在运行的游戏。请选择开放局域网世界的实例，Veloce 将自动分享它。
   availableBalance: 可用余额
-  balanceHint: 可用于 XMCL Together 服务
+  balanceHint: 可用于 Veloce Together 服务
   billing: 账单
   billingDescription: 管理中继服务、Together Home 套餐和付款。
   billingError: 暂时无法加载 Together 账单，请稍后重试。
   topUpBelowMinimum: "最低充值金额为 $5.00。"
-  billingSignInRequired: 请登录 XMCL 账户以管理 Together 账单。
+  billingSignInRequired: 请登录 Veloce 账户以管理 Together 账单。
   buyTogether: 购买 Together
   cancelTogether: 取消套餐
   checkout: 打开 Waffo 结账页
@@ -1485,9 +1485,9 @@ multiplayer:
   confirm: 确定
   connectionError: 连接错误
   connectionFailedHint: 无法建立连接。请检查双方的 NAT 类型是否兼容。
-  connectionTogetherWarning: 有房间成员长时间无法连接到您。可以尝试 XMCL Together，改善房间内所有成员的联机体验；一个房间只需房间主控使用 Together。
+  connectionTogetherWarning: 有房间成员长时间无法连接到您。可以尝试 Veloce Together，改善房间内所有成员的联机体验；一个房间只需房间主控使用 Together。
   connectedToMaster: 已连接到房间主控
-  natTogetherWarning: 您的路由器可能难以连接房间主控。如果确实无法连接，可以尝试 XMCL Together，改善您和朋友之间的联机体验。一个房间只需房间主控购买 Together。
+  natTogetherWarning: 您的路由器可能难以连接房间主控。如果确实无法连接，可以尝试 Veloce Together，改善您和朋友之间的联机体验。一个房间只需房间主控购买 Together。
   openConsumerPortal: 打开消费者门户
   refundHint: 如需退款，请前往 Waffo 消费者门户管理您的订单和订阅。
   connections: 通过 P2P 联机
@@ -1525,7 +1525,7 @@ multiplayer:
   joinOrCreateGroup: 加入 / 创建群组
   joinOrCreateGroupHint: 从您的小伙伴那获得群组 ID 或自己创建一个群组
   joinCreatesMissingRoomHint: 如果该房间不存在，你会创建它并成为房间主控。
-  loginRequiredDescription: P2P 联机依赖 XMCL 在线服务。请先登录 XMCL Account 后继续。
+  loginRequiredDescription: P2P 联机依赖 Veloce 在线服务。请先登录 Veloce Account 后继续。
   loginRequiredTitle: 登录后使用 P2P 联机
   kernel: P2P内核
   kernelDescription: |-
@@ -1551,12 +1551,12 @@ multiplayer:
   orderStatus: Waffo 订单：{status}
   planDescription: 每月包含 20 GB 托管中继流量，以及用于排查整合包问题的 AI 协助。
   relayAllowanceSummary: 本周期剩余 {remaining}，共 {total}
-  relayServiceAvailable: XMCL Together 中继服务可用
+  relayServiceAvailable: Veloce Together 中继服务可用
   subscription:
     active: 使用中
     cancelled: 已取消
     payment_due: 待付款
-  waffoHint: 付款由 Waffo Pancake 安全处理，XMCL 不会接收您的银行卡号。
+  waffoHint: 付款由 Waffo Pancake 安全处理，Veloce 不会接收您的银行卡号。
   networkInfo: 当前网络状况
   next: 下一步
   otherExposedPortDescription: '{user} 暴露给你的端口'
@@ -1623,7 +1623,7 @@ news:
   readMore: 阅读更多
   sourceAll: 全部
   sourceMinecraft: Minecraft
-  sourceXmcl: XMCL 博客
+  sourceXmcl: Veloce 博客
 optifineVersion:
   disable: 不使用 Optifine
   empty: Minecraft {version} 不支持 Optifine
@@ -2122,8 +2122,8 @@ server:
   targetLocalHint: 在此电脑上安装并运行服务端。
   targetRemote: SSH 目标
   targetRemoteHint: 通过 SSH 连接、安装、启动并监控服务端。
-  targetTogether: XMCL Together
-  targetTogetherHint: 使用 XMCL Together 托管云端服务器，一键部署当前实例整合包，按游玩时长计费。
+  targetTogether: Veloce Together
+  targetTogetherHint: 使用 Veloce Together 托管云端服务器，一键部署当前实例整合包，按游玩时长计费。
   unbindUpstream: 解绑
   unknown: 未知服务器
   unknownDescription: 未知服务器，请刷新。
@@ -2147,11 +2147,11 @@ setting:
   aboutLauncherNotice: 非官方 MINECRAFT 产品。未经 MOJANG 或 MICROSOFT 批准，亦无关联。
   appImageUpdateMode: AppImage 更新管理方式
   appImageExternalMode: 外部管理器或手动替换（默认）
-  appImageSelfMode: XMCL 自维护（此 AppImage 由我自行管理）
+  appImageSelfMode: Veloce 自维护（此 AppImage 由我自行管理）
   appImageAutoDownload: 自动下载更新
   appImageAutoInstall: 退出时安装已下载的更新
-  appImageExternalUpdateHint: 如果通过应用管理器安装，请使用该管理器更新并保留外部管理模式；否则请自行替换原路径上的 AppImage。外部管理模式下 XMCL 不下载或安装更新，也不修改应用管理器记录或桌面入口。
-  appImageSelfUpdateHint: 仅对自行管理、而非由应用管理器管理的 AppImage 选择自维护。内置更新要求 AppImage 使用绝对路径且文件名不含版本号（例如 xmcl.AppImage）。如果文件名含 0.73.0 等版本号，请先退出 XMCL，自行重命名文件，将自己的桌面入口改为该稳定路径，再重新启动。在此之前仍需手动更新。XMCL 不会代为重命名文件。切换模式后请重新检查更新。
+  appImageExternalUpdateHint: 如果通过应用管理器安装，请使用该管理器更新并保留外部管理模式；否则请自行替换原路径上的 AppImage。外部管理模式下 Veloce 不下载或安装更新，也不修改应用管理器记录或桌面入口。
+  appImageSelfUpdateHint: 仅对自行管理、而非由应用管理器管理的 AppImage 选择自维护。内置更新要求 AppImage 使用绝对路径且文件名不含版本号（例如 xmcl.AppImage）。如果文件名含 0.73.0 等版本号，请先退出 Veloce，自行重命名文件，将自己的桌面入口改为该稳定路径，再重新启动。在此之前仍需手动更新。Veloce 不会代为重命名文件。切换模式后请重新检查更新。
   multiplayerTransport: Together 传输核心
   multiplayerTransportDescription: 选择 Together 使用的 WebRTC 实现。切换核心会断开当前连接。
   themeStore:
@@ -2169,7 +2169,7 @@ setting:
   about: 关于
   aboutBmclDescription: BMCL API 为中国地区用户提供便捷的下载服务
   aboutContributors: 🧑‍💻 贡献者 🧑‍💻
-  aboutDenoDescription: XMCL 使用 Deno Deploy 提供的无服务器 JavaScript 应用平台
+  aboutDenoDescription: Veloce 使用 Deno Deploy 提供的无服务器 JavaScript 应用平台
   aboutLicense: MIT 许可证
   aboutLicenseInfo: 感谢 SignPath.io 提供免费的 Windows 代码签名
   aboutSponsors: 😇 赞助商 😇
@@ -2278,20 +2278,20 @@ setting:
   developerMode: 开发者模式
   developerModeDescription: 开发者模式旨在帮助您测试自己写的模组
   apiEnvironment: API 环境
-  apiEnvironmentDescription: 选择启动器连接的 XMCL 后端服务环境。Staging 使用独立的测试服与账号登录槽位，切换后需重启生效。
+  apiEnvironmentDescription: 选择启动器连接的 Veloce 后端服务环境。Staging 使用独立的测试服与账号登录槽位，切换后需重启生效。
   apiEnvironmentOverriddenDescription: 当前由环境变量 XMCL_API_ENV 强制指定。
   apiEnvironmentProduction: 生产环境 (xmcl.app)
   apiEnvironmentStaging: 测试环境 (*-staging.xmcl.app)
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: 当前正连接 XMCL Staging 测试环境 (api/ai/signaling-staging.xmcl.app)，点击打开设置。
-  apiEnvironmentRestartHint: 重启 XMCL 以应用新的 API 环境。
+  apiEnvironmentStagingTooltip: 当前正连接 Veloce Staging 测试环境 (api/ai/signaling-staging.xmcl.app)，点击打开设置。
+  apiEnvironmentRestartHint: 重启 Veloce 以应用新的 API 环境。
   apiEnvironmentRestartNow: 立即重启
   disableTelemetry: 关闭遥测
-  disableTelemetryDescription: XMCL 会收集游戏启动以及用户登录事件
+  disableTelemetryDescription: Veloce 会收集游戏启动以及用户登录事件
   enableDedicatedGPUOptimization: 分配专用 GPU
   enableDedicatedGPUOptimizationDescription: 此选项将为 Minecraft 进程分配专用 GPU。
   enableDiscord: 启用 Discord Presence
-  enableDiscordDescription: 根据 XMCL 实时更新 Discord 的状态
+  enableDiscordDescription: 根据 Veloce 实时更新 Discord 的状态
   enableSandbox: 启用进程沙箱
   enableSandboxDescription: 使用操作系统原生沙箱（AppContainer / Seatbelt / Bubblewrap）隔离 Minecraft 进程，防止恶意模组读取敏感文件。
   enterUrl: 输入网址
@@ -2534,7 +2534,7 @@ setup:
   welcome:
     name: 欢迎
     subtitle: 只需几步，为你量身打造清爽好用的 Minecraft 启动器。
-    title: 欢迎来到 X Minecraft Launcher
+    title: 欢迎来到 Veloce
   intent:
     multiSelectDesc: 可以多选你平时会玩的玩法，帮助我们更好地了解你并推荐合适的初始布局。
     profileOnlyHint: 这些偏好仅用于记录你的玩家画像与推荐初始布局，不会限制任何功能。
@@ -2543,7 +2543,7 @@ setup:
     focusLayout: 专注布局
     livePreview: 实时预览
     storyTitle: 定制你的专属启动器
-    description: 选择你使用 XMCL 的主要场景，我们会据此生成更贴合你的初始侧边栏与主页布局。
+    description: 选择你使用 Veloce 的主要场景，我们会据此生成更贴合你的初始侧边栏与主页布局。
     items:
       builder:
         desc: 蓝图原理图、光影、资源包与建筑存档
@@ -2617,7 +2617,7 @@ setup:
   dataRoot:
     change: 更改目录
     compactLabel: 游戏数据将保存至 {path}
-    description: 数据存储目录不是常规的 .minecraft 目录。因为 XMCL 的数据目录格式特殊，不建议将常规 .minecraft 目录设置为数据目录。
+    description: 数据存储目录不是常规的 .minecraft 目录。因为 Veloce 的数据目录格式特殊，不建议将常规 .minecraft 目录设置为数据目录。
     drives: 推荐路径
     name: 设置数据存储目录
   defaultLayoutDescription: |-
@@ -2805,8 +2805,8 @@ theme:
   selectImage: 选择图像
   selectMusic: 选择音乐
   selectVideo: 选择视频
-  title: XMCL
-title: XMCL
+  title: Veloce
+title: Veloce
 transportType:
   host: 公网地址
   prflx: 同伴反射地址
@@ -3078,16 +3078,16 @@ xmclAccount:
   accountSummary: 账户
   confirmMerge: 确认合并账户
   createdAt: 创建于 {date}
-  description: 无密码的 XMCL 身份，与 Minecraft 游戏账户分开管理。
+  description: 无密码的 Veloce 身份，与 Minecraft 游戏账户分开管理。
   expiresAt: 过期时间 {date}
-  gameAccountsSeparate: 移除游戏账户不会解除 XMCL 登录方式。
+  gameAccountsSeparate: 移除游戏账户不会解除 Veloce 登录方式。
   guest: 访客
-  identityConflict: 此 {provider} 登录属于另一个 XMCL Account。账户绝不会自动合并。
+  identityConflict: 此 {provider} 登录属于另一个 Veloce Account。账户绝不会自动合并。
   linkAccountWith: 使用以下方式绑定账户
   mergePreview: 确认前请检查将要迁移的资源。
-  mergeNeedsSession: 请先登录你希望保留的 XMCL Account，再检查合并。
+  mergeNeedsSession: 请先登录你希望保留的 Veloce Account，再检查合并。
   mergeQueued: 账户合并正在进行。
-  requestFailed: XMCL Account 服务无法完成请求。你的游戏账户未受影响。
+  requestFailed: Veloce Account 服务无法完成请求。你的游戏账户未受影响。
   reviewMerge: 检查合并
   session: 会话
   sessionActive: 有效
@@ -3099,7 +3099,7 @@ xmclAccount:
     deleted: 已删除
     deletion_pending: 等待删除
     merged: 已合并
-  title: XMCL Account
+  title: Veloce Account
 minecraftFriends:
   title: Minecraft 好友
   add: 添加好友
@@ -3177,7 +3177,7 @@ gamepad:
   steamAddedNotify: 启动器已成功添加到 Steam 库！请重启 Steam 查看。
   steamAlreadyAddedNotify: 启动器已在您的 Steam 库中。
   steamDeckTitle: 检测到 Steam Deck
-  steamDeckDesc: 检测到您正在 Steam Deck 上运行。是否将 XMCL 作为非 Steam 游戏添加到 Steam 库，以便在游戏模式下获得完整的 Steam 浮层与手柄集成体验？
+  steamDeckDesc: 检测到您正在 Steam Deck 上运行。是否将 Veloce 作为非 Steam 游戏添加到 Steam 库，以便在游戏模式下获得完整的 Steam 浮层与手柄集成体验？
   steamDeckAddBtn: 添加到 Steam ({btn})
   steamDeckCancelBtn: 取消 ({btn})
   disconnected: 手柄已断开连接
@@ -3422,10 +3422,10 @@ shareProfile:
   actionTooltip: '分享整合包链接'
   title: '分享整合包配置'
   loginRequiredTitle: '登录以分享整合包'
-  loginRequiredDescription: '请先登录 XMCL 账号，以便创建并更新可分享给好友的整合包链接。'
+  loginRequiredDescription: '请先登录 Veloce 账号，以便创建并更新可分享给好友的整合包链接。'
   scanningMods: '正在扫描当前实例的模组...'
   whatWillBeUploadedTitle: '上传内容说明'
-  uploadDestinationNotice: '系统会将一份轻量纯文本 JSON 配置上传至 XMCL 云端（{host}）。'
+  uploadDestinationNotice: '系统会将一份轻量纯文本 JSON 配置上传至 Veloce 云端（{host}）。'
   uploadIncludes: '包含：实例名称、Minecraft {mc} / 模组加载器版本，以及 {count} 个可从 Modrinth / CurseForge 下载的模组引用。'
   uploadExcludes: '不包含：存档、配置文件（config）、资源包以及仅本地存在的模组文件。'
   publicReadNotice: '任何获得该链接的人都可直接导入并同步更新（无需登录）。'
@@ -3435,7 +3435,7 @@ shareProfile:
   revisionLabel: '版本 #{revision}'
   copyLink: '复制链接'
   copied: '已复制'
-  friendPasteHint: '将链接发给好友，对方复制后切回 XMCL（或在 XMCL 内粘贴）即可自动弹出导入并保持同步。'
+  friendPasteHint: '将链接发给好友，对方复制后切回 Veloce（或在 Veloce 内粘贴）即可自动弹出导入并保持同步。'
   createLink: '生成分享链接'
   updateLink: '更新分享链接'
   stopSharing: '停止共享'
@@ -3535,10 +3535,10 @@ dedicatedServer:
   address: "服务器地址"
   lastSaved: "最新存档：{size} · {time}"
   noSnapshotYet: "首次启动将自动创建新世界。"
-  signInTitle: "登录 XMCL Together"
-  signInRequired: "请登录 XMCL 账号以管理云端服务器。"
+  signInTitle: "登录 Veloce Together"
+  signInRequired: "请登录 Veloce 账号以管理云端服务器。"
   goToTogether: "前往 Together"
-  deployInstanceTitle: "将此实例部署到 XMCL Together"
+  deployInstanceTitle: "将此实例部署到 Veloce Together"
   deployInstanceDescription: "选择一个套餐即可创建专属云服务器，并直接部署当前实例的整合包与模组。"
   linkExistingServer: "或关联已有的未绑定服务器："
   linkExistingServerAction: "关联服务器"
@@ -3715,10 +3715,10 @@ dedicatedServer:
   gracePeriodBanner: "余额不足宽限期 — 服务器将在 {countdown} 后自动停止。请立即充值或分享 AA 链接给好友继续游玩。"
   pastDueBanner: "该服务器已逾期，请向钱包充值以恢复正常使用。"
   advancedBadge: "高级"
-  localNudgeTitle: "本地服调通了？一键搬到 XMCL Together 和朋友联机"
+  localNudgeTitle: "本地服调通了？一键搬到 Veloce Together 和朋友联机"
   localNudgeDescription: "直接带走你选好的服务端 Mod、配置文件和本地世界；按游玩时长计费，无需折腾内网穿透。"
   localNudgeDescriptionWithAssets: "已就绪可迁移：{assets}。无需重新配置，直接搬上云端和朋友公网联机，不开服不计费。"
-  localNudgeAction: "迁移到 XMCL Together"
+  localNudgeAction: "迁移到 Veloce Together"
   migrationModsShort: "{count} 个已选 Mod"
   migrationConfigsShort: "{count} 份配置文件"
   migrationLocalWorldShort: "本地服务器存档"
