@@ -82,11 +82,11 @@ describe('AgentService provider resolution', () => {
       .resolves.toEqual({ mode: 'unconfigured' })
   })
 
-  test('selects the built-in provider only when its flight is enabled', async () => {
+  test('does not enable the legacy built-in provider even when its old flight is enabled', async () => {
     const service = createServiceContext({ [BUILTIN_AGENT_FLIGHT]: true })
 
     await expect((AgentService.prototype as any)[kResolvedAgentProvider].call(service))
-      .resolves.toEqual({ mode: 'builtin' })
+      .resolves.toEqual({ mode: 'unconfigured' })
   })
 
   test('requires endpoint, model, and API key for a custom provider', async () => {
