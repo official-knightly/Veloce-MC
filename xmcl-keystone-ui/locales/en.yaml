@@ -2170,7 +2170,7 @@ setting:
   advancedSettingsHint: Danger zone - reset or manage launcher data
   aiAgentApiKey: AI Agent API Key
   aiAgentApiKeyClear: Clear key
-  aiAgentApiKeyDescription: Use a hosted provider or a local OpenAI-compatible server. For no API fees, run Ollama at http://127.0.0.1:11434/v1. Hosted providers may charge.
+  aiAgentApiKeyDescription: 'Use a hosted provider or a local OpenAI-compatible server. For no API fees, run Ollama at http://127.0.0.1:11434/v1. Hosted providers may charge.'
   aiAgentApiKeyEmpty: Paste your API key
   aiAgentApiKeyNotNeeded: Not required
   aiAgentApiKeyNotNeededHint: This provider runs locally and needs no API key
