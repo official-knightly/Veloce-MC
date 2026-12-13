@@ -4,9 +4,9 @@ import { resolve } from 'node:path'
 import { config } from './electron-builder.config'
 
 describe('macOS packaging', () => {
-  it('declares local network access for XMCL and its Minecraft subprocesses', () => {
+  it('declares local network access for Veloce and its Minecraft subprocesses', () => {
     expect(config.mac.extendInfo.NSLocalNetworkUsageDescription).toBe(
-      'XMCL and Minecraft need access to your local network to discover and connect to LAN games and servers.',
+      'Veloce and Minecraft need access to your local network to discover and connect to LAN games and servers.',
     )
   })
 })
