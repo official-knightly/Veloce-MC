@@ -28,8 +28,8 @@ export const config = {
   // set this to your own repo!
   publish: [{
     provider: 'github',
-    owner: 'voxelum',
-    repo: 'x-minecraft-launcher',
+    owner: 'official-knightly',
+    repo: 'Veloce-MC',
   }],
   files: [{
     from: 'dist',
