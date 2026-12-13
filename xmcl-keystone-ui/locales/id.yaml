@@ -67,13 +67,13 @@ agent:
   createDatapackItemPrompt: "Bantu saya membuat paket data dengan item bermodel 3D dan resep kerajinan untuk dunia saya."
   createDatapackChipStructure: "Struktur alami"
   createDatapackStructurePrompt: "Bantu saya membuat cetak biru struktur dan mengemasnya sebagai paket data generasi alami untuk dunia saya."
-  accessRequiredHint: Berlangganan XMCL untuk menggunakan Agen bawaan, atau konfigurasikan penyedia AI Anda sendiri di Pengaturan.
-  subscribeXmcl: Berlangganan XMCL
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
+  subscribeXmcl: Configure AI provider
   callingTool: memanggil {name}…
   disabledPlaceholder: Agen dinonaktifkan
   emptyHint: Minta agen untuk memeriksa instansi Anda, mengaktifkan/menonaktifkan mod, membaca log, atau mendiagnosis crash.
   inputPlaceholder: Tanya agen… (Tekan Enter untuk mengirim, Shift+Enter untuk baris baru)
-  notConfiguredHint: Atur kunci API, model, dan endpoint yang kompatibel dengan OpenAI di Pengaturan → Umum → Agen AI. Misalnya, gunakan OpenAI atau gateway yang kompatibel dengan Claude.
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
   notConfiguredTitle: Agen belum dikonfigurasi
   openSettings: Buka pengaturan
   reset: Atur ulang percakapan
@@ -85,7 +85,7 @@ agent:
   suggestion2: Mod saya mengalami crash — cari penyebabnya dan beri tahu saya cara memperbaikinya
   suggestion3: 'Buat modpack: cari mod untuk fitur yang saya inginkan dan pasang ke dalam instansi ini'
   thinking: berpikir…
-  title: Agen XMCL
+  title: Agen Veloce
   toggleHint: untuk beralih
   abort: Hentikan pembuatan
   confirmAccept: Lanjutkan
@@ -128,7 +128,7 @@ agent:
   preview3dGui: "GUI"
   preview3dThirdPerson: "Orang ke-3"
   preview3dFirstPerson: "Orang ke-1"
-  aiBalanceInsufficient: "Saldo XMCL Together kamu tidak cukup untuk pemecahan masalah AI tambahan. Silakan isi saldo di Multipemain → Penagihan."
+  aiBalanceInsufficient: "Saldo Veloce Together kamu tidak cukup untuk pemecahan masalah AI tambahan. Silakan isi saldo di Multipemain → Penagihan."
 ago:
   day: '{duration} hari yang lalu | {duration} hari yang lalu'
   hour: '{duration} jam yang lalu | {duration} jam yang lalu'
@@ -194,9 +194,9 @@ backup:
   noInstancesFound: Tidak ada instance yang ditemukan di peluncur.
   excludeLibrariesNotice: File pustaka inti, aset Minecraft, dan cache sementara dikecualikan secara otomatis agar ukuran arsip tetap ringkas.
   create: Buat Cadangan
-  createTitle: Buat Arsip Cadangan XMCL
-  saveDialogTitle: Simpan Arsip Cadangan XMCL
-  fileFilterName: Arsip Cadangan XMCL (*.xmclbackup, *.zip)
+  createTitle: Buat Arsip Cadangan Veloce
+  saveDialogTitle: Simpan Arsip Cadangan Veloce
+  fileFilterName: Arsip Cadangan Veloce (*.xmclbackup, *.zip)
   createError: Gagal membuat cadangan
   loadManifestError: Gagal membaca arsip cadangan
   restore: Pulihkan
@@ -235,9 +235,9 @@ backup:
   stageLabel: 'Tahap: {stage}'
   searchInstancesPlaceholder: Cari instance berdasarkan nama atau versi...
   selectBackupFilePrompt: Pilih arsip cadangan untuk dipulihkan
-  selectBackupFileDescription: Pilih file .xmclbackup atau .zip yang berisi data dan instance XMCL Anda.
+  selectBackupFileDescription: Pilih file .xmclbackup atau .zip yang berisi data dan instance Veloce Anda.
   selectFile: Pilih File
-  selectBackupFileTitle: Buka Arsip Cadangan XMCL
+  selectBackupFileTitle: Buka Arsip Cadangan Veloce
   createdOn: Dibuat pada {date}
   changeFile: Ganti File
   dataToRestore: Data untuk Dipulihkan
@@ -571,7 +571,7 @@ feedback:
   qqDescription: 'Masuk ke grup QQ umpan balik dan bicara langsung dengan pembuat. Nomor Grup: {number}'
   qqEnterGroup: Gabung
   reddit: Reddit
-  redditDescription: Bergabunglah dengan komunitas subreddit r/XMCL
+  redditDescription: Bergabunglah dengan komunitas subreddit r/Veloce
 fileDetail:
   fileSize: Ukuran Berkas
   filesize: Ukuran berkas
@@ -600,7 +600,7 @@ importModpack:
   selectVersionDescription: 'Pilih versi {name} yang ingin dipasang:'
   pmcProtected: Planet Minecraft dilindungi oleh Cloudflare. Salin tautan unduhan langsung atau tautan cermin dari halaman tersebut.
   netdiskTitle: Unduh dari penyimpanan awan
-  netdiskDescription: Versi modpack ini tersedia di penyimpanan awan eksternal. Klik di bawah untuk membuka halaman unduhan di peramban, lalu seret dan lepas berkas .zip atau .mrpack yang telah diunduh ke XMCL.
+  netdiskDescription: Versi modpack ini tersedia di penyimpanan awan eksternal. Klik di bawah untuk membuka halaman unduhan di peramban, lalu seret dan lepas berkas .zip atau .mrpack yang telah diunduh ke Veloce.
   openNetdisk: Buka penyimpanan awan
   netdiskOpened: Tautan penyimpanan awan telah dibuka di peramban dan disalin ke papan klip.
   noReleasesFound: Tidak ditemukan rilis modpack .mrpack atau .zip di repositori ini.
@@ -784,7 +784,7 @@ instances:
   addModrinthDescription: Impor instansi Modrinth yang ada. Anda perlu memilih folder data utama Modrinth.
   addPrismDescription: Impor instansi PrismLauncher yang ada.
   addVanilla: Buat dari Minecraft mirip vanilla
-  addVanillaDescription: Impor dari folder .minecraft umum. Ini akan menduplikat profil game asli ke XMCL.
+  addVanillaDescription: Impor dari folder .minecraft umum. Ini akan menduplikat profil game asli ke Veloce.
   edition: Edisi
   editionJava: Edisi Java
   editionBedrock: Edisi Bedrock
@@ -812,7 +812,7 @@ java:
   importedJavaHint: Diimpor secara manual dari berkas
   importFromFile: Impor Java Dari Berkas
   internalJava: Java internal
-  internalJavaHint: Dipasang oleh XMCL
+  internalJavaHint: Dipasang oleh Veloce
   invalid: Lokasi Java Tidak Valid
   location: Lokasi Java
   locationHint: Tidak ada Java yang dipilih — menggunakan default sistem
@@ -872,9 +872,9 @@ launchBlocked:
     title: Gagal memulai proses game
   unexpectedText: Ini tidak terduga. Anda dapat memulai ulang peluncur untuk mengurangi masalah. Silakan hubungi pembuat jika masalah ini terjadi lagi.
   launchLinuxDisplayUnavailable:
-    environmentMissing: XMCL tidak dapat memulihkan informasi tampilan X11 dari sesi desktop Anda. Mulai ulang XMCL dari terminal di sesi desktop saat ini, atau keluar dan masuk kembali.
-    noGraphicalSession: XMCL tidak berjalan dalam sesi desktop grafis. Mulai XMCL dari sesi desktop Anda sebelum meluncurkan Minecraft.
-    sandboxDenied: Sandbox aplikasi tidak dapat mengakses X11. Berikan XMCL akses ke soket X11 di izin Flatpak Anda, lalu mulai ulang XMCL.
+    environmentMissing: Veloce tidak dapat memulihkan informasi tampilan X11 dari sesi desktop Anda. Mulai ulang Veloce dari terminal di sesi desktop saat ini, atau keluar dan masuk kembali.
+    noGraphicalSession: Veloce tidak berjalan dalam sesi desktop grafis. Mulai Veloce dari sesi desktop Anda sebelum meluncurkan Minecraft.
+    sandboxDenied: Sandbox aplikasi tidak dapat mengakses X11. Berikan Veloce akses ke soket X11 di izin Flatpak Anda, lalu mulai ulang Veloce.
     title: Tampilan X11 tidak tersedia
     xwaylandMissing: Minecraft membutuhkan XWayland dalam sesi Wayland ini. Instal paket XWayland yang disediakan oleh distribusi Linux Anda, lalu keluar dan masuk kembali.
     xwaylandNotRunning: XWayland terinstal tetapi tidak ada tampilan X11 yang berjalan. Aktifkan XWayland dalam konfigurasi komposit Anda, lalu keluar dan masuk kembali.
@@ -1439,7 +1439,7 @@ multiplayer:
   openConsumerPortal: Buka Portal Konsumen
   refundHint: Perlu pengembalian dana? Kunjungi Portal Konsumen Waffo untuk mengelola pesanan dan langganan Anda.
   togetherSupportHint: Jika multipemain tidak berfungsi, bergabunglah ke Discord kami dan hubungi tim pengembang. Kami akan membantu menyelesaikan masalahnya.
-  autoShareAmbiguous: Beberapa game sedang berjalan. Pilih instans yang menghosting dunia LAN agar XMCL dapat membagikannya.
+  autoShareAmbiguous: Beberapa game sedang berjalan. Pilih instans yang menghosting dunia LAN agar Veloce dapat membagikannya.
   editSharingScope: Edit cakupan berbagi
   gameAvailable: Game LAN tersedia
   joinGame: Gabung ke game
@@ -1449,7 +1449,7 @@ multiplayer:
   updateSharedInstanceTitle: Perbarui instans yang dibagikan?
   addFunds: Tambah dana
   availableBalance: Saldo tersedia
-  balanceHint: Tersedia untuk layanan XMCL Together
+  balanceHint: Tersedia untuk layanan Veloce Together
   billing: Penagihan
   billingDescription: Kelola akses relay, paket Together Home, dan pembayaran Anda.
   billingError: Penagihan Together tidak dapat dimuat. Coba lagi sebentar.
@@ -1457,9 +1457,9 @@ multiplayer:
   buyTogether: Beli Together
   cancelTogether: Batalkan paket
   checkout: Buka pembayaran Waffo
-  connectionTogetherWarning: Seorang anggota ruangan tidak dapat terhubung ke Anda selama beberapa waktu. Coba XMCL Together untuk meningkatkan konektivitas semua orang di ruangan. Hanya master ruangan yang memerlukan Together.
+  connectionTogetherWarning: Seorang anggota ruangan tidak dapat terhubung ke Anda selama beberapa waktu. Coba Veloce Together untuk meningkatkan konektivitas semua orang di ruangan. Hanya master ruangan yang memerlukan Together.
   masterPurchaseHint: Hanya master ruangan yang memerlukan Together Home untuk meningkatkan konektivitas semua orang di ruangan.
-  natTogetherWarning: Router Anda mungkin mengalami masalah saat terhubung ke master ruangan. Jika koneksi gagal, coba XMCL Together untuk meningkatkan koneksi antara Anda dan teman-teman. Hanya master ruangan yang perlu membeli Together untuk ruangan ini.
+  natTogetherWarning: Router Anda mungkin mengalami masalah saat terhubung ke master ruangan. Jika koneksi gagal, coba Veloce Together untuk meningkatkan koneksi antara Anda dan teman-teman. Hanya master ruangan yang perlu membeli Together untuk ruangan ini.
   togetherName: Minecraft Together
   trialDescription: Satu uji coba selama 7 hari dengan 1 GB lalu lintas relay.
   trialTitle: Uji coba konektivitas
@@ -1467,7 +1467,7 @@ multiplayer:
   month: bulan
   orderStatus: 'Pesanan Waffo: {status}'
   planDescription: 20 GB lalu lintas relay terkelola setiap bulan, ditambah pemecahan masalah modpack dengan AI.
-  waffoHint: Pembayaran diselesaikan dengan aman di Waffo Pancake. XMCL tidak pernah menerima nomor kartu Anda.
+  waffoHint: Pembayaran diselesaikan dengan aman di Waffo Pancake. Veloce tidak pernah menerima nomor kartu Anda.
   subscription:
     active: Aktif
     cancelled: Dibatalkan
@@ -1477,7 +1477,7 @@ multiplayer:
     available: Uji coba gratis tersedia
     expired: Uji coba telah digunakan
     unavailable: Uji coba tidak tersedia
-  loginRequiredDescription: Multipemain P2P menggunakan layanan online XMCL. Masuk ke Akun XMCL untuk melanjutkan.
+  loginRequiredDescription: Multipemain P2P menggunakan layanan online Veloce. Masuk ke Akun Veloce untuk melanjutkan.
   loginRequiredTitle: Masuk untuk multipemain P2P
   complete: Selesai
   confirm: Konfirmasi
@@ -1537,7 +1537,7 @@ multiplayer:
   joinCreatesMissingRoomHint: Jika ruangan ini tidak ada, Anda akan membuatnya dan menjadi masternya.
   relayConnection: Relai
   relayAllowanceSummary: Tersisa {remaining} dari {total} periode ini
-  relayServiceAvailable: Layanan relai XMCL Together tersedia
+  relayServiceAvailable: Layanan relai Veloce Together tersedia
   waitingForMaster: Menunggu master ruangan untuk terhubung kembali
   togetherTagline: "Main Minecraft bersama teman"
   p2pSettingsSubtitle: "Transportasi WebRTC, relay, dan penerusan port lokal"
@@ -1584,7 +1584,7 @@ news:
   readMore: Baca Selengkapnya
   sourceAll: Semua
   sourceMinecraft: Minecraft
-  sourceXmcl: Blog XMCL
+  sourceXmcl: Blog Veloce
 optifineVersion:
   disable: Nonaktifkan Optifine
   empty: Optifine tidak mendukung Minecraft {version}
@@ -2070,8 +2070,8 @@ server:
   version: Server Memerlukan Versi
   versionHint: Versi Minecraft Untuk Di-ping
   worldPreserve: Pertahankan dunia target
-  targetTogether: "XMCL Together"
-  targetTogetherHint: "Server cloud terkelola melalui XMCL Together — terapkan modpack instans ini dan bayar hanya saat berjalan."
+  targetTogether: "Veloce Together"
+  targetTogetherHint: "Server cloud terkelola melalui Veloce Together — terapkan modpack instans ini dan bayar hanya saat berjalan."
 serverStatus:
   nohost: Tidak dapat menemukan host!
   ping: Ping...
@@ -2082,7 +2082,7 @@ setting:
   about: Tentang
   aboutBmclDescription: BMCL API menyediakan unduhan yang nyaman bagi pengguna di Tiongkok Daratan
   aboutContributors: 🧑‍💻 Kontributor 🧑‍💻
-  aboutDenoDescription: XMCL memanfaatkan platform bebas repot Deno Deploy untuk aplikasi JavaScript serverless
+  aboutDenoDescription: Veloce memanfaatkan platform bebas repot Deno Deploy untuk aplikasi JavaScript serverless
   aboutLicense: LISENSI MIT
   aboutLicenseInfo: Penandatanganan kode gratis di Windows disediakan oleh SignPath.io, sertifikat oleh SignPath Foundation
   aboutSponsors: 😇 Sponsor 😇
@@ -2168,16 +2168,16 @@ setting:
   developerMode: Mode Pengembang
   developerModeDescription: Mode Pengembang adalah untuk menguji mod Anda sendiri
   apiEnvironment: Lingkungan API
-  apiEnvironmentDescription: Pilih lingkungan backend XMCL yang ingin dihubungkan. Staging menggunakan server uji terisolasi dan sesi akun terpisah; diperlukan mulai ulang untuk menerapkan.
+  apiEnvironmentDescription: Pilih lingkungan backend Veloce yang ingin dihubungkan. Staging menggunakan server uji terisolasi dan sesi akun terpisah; diperlukan mulai ulang untuk menerapkan.
   apiEnvironmentOverriddenDescription: Dikontrol oleh variabel lingkungan XMCL_API_ENV untuk sesi ini.
   apiEnvironmentProduction: Produksi (xmcl.app)
   apiEnvironmentStaging: 'Staging (*-staging.xmcl.app)'
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: Terhubung ke API XMCL Staging (api/ai/signaling-staging.xmcl.app). Klik untuk membuka Pengaturan.
-  apiEnvironmentRestartHint: Mulai ulang XMCL untuk menerapkan lingkungan API baru.
+  apiEnvironmentStagingTooltip: Terhubung ke API Veloce Staging (api/ai/signaling-staging.xmcl.app). Klik untuk membuka Pengaturan.
+  apiEnvironmentRestartHint: Mulai ulang Veloce untuk menerapkan lingkungan API baru.
   apiEnvironmentRestartNow: Mulai Ulang Sekarang
   disableTelemetry: Nonaktifkan Telemetri
-  disableTelemetryDescription: XMCL akan mengumpulkan peristiwa peluncuran game dan masuk pengguna.
+  disableTelemetryDescription: Veloce akan mengumpulkan peristiwa peluncuran game dan masuk pengguna.
   enableDedicatedGPUOptimization: Tetapkan GPU Khusus
   enableDedicatedGPUOptimizationDescription: Opsi ini akan menetapkan GPU khusus ke proses Minecraft.
   enableDiscord: Aktifkan Discord Presence
@@ -2428,11 +2428,11 @@ setting:
   agentControlEndpointOff: Tidak mendengarkan
   appImageUpdateMode: Kepemilikan pembaruan AppImage
   appImageExternalMode: Pengelola eksternal / penggantian manual (default)
-  appImageSelfMode: Dikelola mandiri oleh XMCL (saya mengelola AppImage ini)
+  appImageSelfMode: Dikelola mandiri oleh Veloce (saya mengelola AppImage ini)
   appImageAutoDownload: Unduh pembaruan secara otomatis
   appImageAutoInstall: Pasang pembaruan yang diunduh saat keluar
-  appImageExternalUpdateHint: Jika dipasang melalui pengelola aplikasi, perbarui di sana dan pertahankan mode eksternal. Jika tidak, ganti sendiri AppImage pada jalurnya saat ini. Dalam mode eksternal, XMCL tidak mengunduh atau memasang pembaruan dan tidak mengubah catatan pengelola aplikasi atau entri desktop.
-  appImageSelfUpdateHint: Pilih kelola mandiri hanya untuk AppImage yang Anda kelola sendiri, bukan yang dikelola oleh pengelola aplikasi. Pembaruan bawaan memerlukan jalur absolut AppImage tanpa nomor versi dalam nama berkas (misalnya xmcl.AppImage). Jika namanya mengandung versi seperti 0.73.0, tutup XMCL, ubah sendiri nama berkas, perbarui entri desktop Anda agar menggunakan jalur tetap tersebut, lalu jalankan kembali aplikasi. Sampai saat itu pembaruan tetap dilakukan secara manual. XMCL tidak akan mengubah nama berkas untuk Anda. Setelah mengubah mode, periksa pembaruan lagi.
+  appImageExternalUpdateHint: Jika dipasang melalui pengelola aplikasi, perbarui di sana dan pertahankan mode eksternal. Jika tidak, ganti sendiri AppImage pada jalurnya saat ini. Dalam mode eksternal, Veloce tidak mengunduh atau memasang pembaruan dan tidak mengubah catatan pengelola aplikasi atau entri desktop.
+  appImageSelfUpdateHint: Pilih kelola mandiri hanya untuk AppImage yang Anda kelola sendiri, bukan yang dikelola oleh pengelola aplikasi. Pembaruan bawaan memerlukan jalur absolut AppImage tanpa nomor versi dalam nama berkas (misalnya xmcl.AppImage). Jika namanya mengandung versi seperti 0.73.0, tutup Veloce, ubah sendiri nama berkas, perbarui entri desktop Anda agar menggunakan jalur tetap tersebut, lalu jalankan kembali aplikasi. Sampai saat itu pembaruan tetap dilakukan secara manual. Veloce tidak akan mengubah nama berkas untuk Anda. Setelah mengubah mode, periksa pembaruan lagi.
 settingLabel:
   global: Global
   globalHint: Pengaturan ini akan mengikuti pengaturan global
@@ -2460,7 +2460,7 @@ setup:
   welcome:
     name: Welcome
     subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
-    title: Welcome to X Minecraft Launcher
+    title: Welcome to Veloce
   intent:
     multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
     profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
@@ -2469,7 +2469,7 @@ setup:
     focusLayout: Focus Layout
     livePreview: Live Preview
     storyTitle: Tailor your launcher
-    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    description: Choose how you mainly use Veloce. We will tailor your initial sidebar and home layout accordingly.
     items:
       builder:
         desc: Blueprints, shaders, resource packs and creative worlds
@@ -2543,7 +2543,7 @@ setup:
   dataRoot:
     change: Change
     compactLabel: Game data will be stored at {path}
-    description: Folder data utama bukanlah direktori .minecraft umum. Karena struktur direktori data XMCL berbeda dari vanilla, kami tidak menyarankan menggunakan direktori .minecraft umum sebagai folder data utama.
+    description: Folder data utama bukanlah direktori .minecraft umum. Karena struktur direktori data Veloce berbeda dari vanilla, kami tidak menyarankan menggunakan direktori .minecraft umum sebagai folder data utama.
     drives: Lokasi yang Direkomendasikan
     name: Atur Direktori Data
   defaultLayoutDescription: Tata letak default mencoba untuk meningkatkan konsep "instansi" game. Terlihat seperti aplikasi seperti Discord. Ini juga terinspirasi oleh aplikasi peluncur game lain seperti Steam, dll.
@@ -2701,8 +2701,8 @@ theme:
   selectImage: Pilih Gambar
   selectMusic: Pilih Musik
   selectVideo: Pilih Video
-  title: XMCL
-title: XMCL
+  title: Veloce
+title: Veloce
 transportType:
   host: Kandidat Host
   prflx: Kandidat Peer Reflexive
@@ -3000,7 +3000,7 @@ gamepad:
   steamAddedNotify: Peluncur berhasil ditambahkan ke Perpustakaan Steam! Silakan mulai ulang Steam untuk melihatnya.
   steamAlreadyAddedNotify: Peluncur sudah ada di Perpustakaan Steam Anda.
   steamDeckTitle: Steam Deck Terdeteksi
-  steamDeckDesc: Kami mendeteksi bahwa Anda berjalan di Steam Deck. Apakah Anda ingin menambahkan XMCL ke Perpustakaan Steam Anda sebagai game non-Steam untuk integrasi overlay Steam dan pengontrol penuh dalam Mode Game?
+  steamDeckDesc: Kami mendeteksi bahwa Anda berjalan di Steam Deck. Apakah Anda ingin menambahkan Veloce ke Perpustakaan Steam Anda sebagai game non-Steam untuk integrasi overlay Steam dan pengontrol penuh dalam Mode Game?
   steamDeckAddBtn: Tambahkan ke Steam ({btn})
   steamDeckCancelBtn: Batal ({btn})
   disconnected: Pengontrol Terputus
@@ -3189,16 +3189,16 @@ xmclAccount:
   accountSummary: Akun
   confirmMerge: Konfirmasi penggabungan akun
   createdAt: Dibuat pada {date}
-  description: Identitas XMCL tanpa kata sandi Anda, terpisah dari akun game Minecraft.
+  description: Identitas Veloce tanpa kata sandi Anda, terpisah dari akun game Minecraft.
   expiresAt: Kedaluwarsa pada {date}
-  gameAccountsSeparate: Menghapus akun game tidak memutuskan tautan metode masuk XMCL.
+  gameAccountsSeparate: Menghapus akun game tidak memutuskan tautan metode masuk Veloce.
   guest: Tamu
-  identityConflict: Login {provider} ini milik Akun XMCL lain. Akun tidak pernah digabungkan secara otomatis.
+  identityConflict: Login {provider} ini milik Akun Veloce lain. Akun tidak pernah digabungkan secara otomatis.
   linkAccountWith: Tautkan akun dengan
   mergePreview: Tinjau sumber daya yang akan dipindahkan sebelum mengonfirmasi.
-  mergeNeedsSession: Masuk ke Akun XMCL yang ingin Anda pertahankan sebelum meninjau penggabungan.
+  mergeNeedsSession: Masuk ke Akun Veloce yang ingin Anda pertahankan sebelum meninjau penggabungan.
   mergeQueued: Penggabungan akun sedang berlangsung.
-  requestFailed: Layanan Akun XMCL tidak dapat menyelesaikan permintaan ini. Akun game Anda tidak berubah.
+  requestFailed: Layanan Akun Veloce tidak dapat menyelesaikan permintaan ini. Akun game Anda tidak berubah.
   reviewMerge: Tinjau penggabungan
   session: Sesi
   sessionActive: Aktif
@@ -3210,7 +3210,7 @@ xmclAccount:
     deleted: Dihapus
     deletion_pending: Menunggu penghapusan
     merged: Digabungkan
-  title: Akun XMCL
+  title: Akun Veloce
 modCategory:
   optimization: Optimasi & Performa
   libraries: Pustaka & API
@@ -3312,10 +3312,10 @@ shareProfile:
   actionTooltip: 'Bagikan Tautan Modpack'
   title: 'Bagikan Profil Modpack'
   loginRequiredTitle: 'Masuk untuk membagikan modpack Anda'
-  loginRequiredDescription: 'Masuk dengan akun XMCL Anda untuk membuat dan memperbarui tautan modpack yang dapat dibagikan ke teman.'
+  loginRequiredDescription: 'Masuk dengan akun Veloce Anda untuk membuat dan memperbarui tautan modpack yang dapat dibagikan ke teman.'
   scanningMods: 'Memindai mod di profil ini...'
   whatWillBeUploadedTitle: 'Apa yang diunggah'
-  uploadDestinationNotice: 'Profil JSON teks biasa yang ringan akan disimpan di cloud XMCL ({host}).'
+  uploadDestinationNotice: 'Profil JSON teks biasa yang ringan akan disimpan di cloud Veloce ({host}).'
   uploadIncludes: 'Mencakup: nama profil, versi Minecraft {mc} / mod loader, dan {count} referensi mod yang dapat diunduh dari Modrinth / CurseForge.'
   uploadExcludes: 'Tidak mencakup: dunia simpanan, berkas konfigurasi, paket sumber daya, dan mod khusus lokal.'
   publicReadNotice: 'Siapa pun yang memiliki tautan dapat mengimpor dan menyinkronkan pembaruan tanpa masuk.'
@@ -3325,7 +3325,7 @@ shareProfile:
   revisionLabel: 'Rev #{revision}'
   copyLink: 'Salin Tautan'
   copied: 'Disalin'
-  friendPasteHint: 'Kirim tautan ini ke teman Anda — menyalinnya lalu beralih ke XMCL (atau menempelkannya di XMCL) akan otomatis membuka dialog impor dan tetap tersinkron.'
+  friendPasteHint: 'Kirim tautan ini ke teman Anda — menyalinnya lalu beralih ke Veloce (atau menempelkannya di Veloce) akan otomatis membuka dialog impor dan tetap tersinkron.'
   createLink: 'Buat Tautan Berbagi'
   updateLink: 'Perbarui Tautan'
   stopSharing: 'Berhenti Berbagi'
@@ -3391,7 +3391,7 @@ dedicatedServer:
   address: "Alamat server"
   lastSaved: "Snapshot dunia terakhir: {size} · {time}"
   noSnapshotYet: "Dunia baru akan dibuat saat pertama kali dijalankan."
-  signInRequired: "Masuk dengan akun XMCL untuk mengelola server khusus."
+  signInRequired: "Masuk dengan akun Veloce untuk mengelola server khusus."
   unavailable: "Server khusus belum diaktifkan di lingkungan API ini."
   loadError: "Gagal memuat server khusus."
   createError: "Gagal membuat server khusus."
@@ -3454,9 +3454,9 @@ dedicatedServer:
   connectionAddressLabel: "Alamat server / IP"
   addressPendingHint: "Belum ada domain khusus — IP akan muncul setelah dimulai, atau atur domain tetap sekarang."
   directIpShort: "IP langsung:"
-  signInTitle: "Masuk ke XMCL Together"
+  signInTitle: "Masuk ke Veloce Together"
   goToTogether: "Buka Together"
-  deployInstanceTitle: "Terapkan instans ini di XMCL Together"
+  deployInstanceTitle: "Terapkan instans ini di Veloce Together"
   deployInstanceDescription: "Pilih paket untuk membuat server cloud khusus dan menerapkan modpack instans ini secara langsung."
   linkExistingServer: "Atau tautkan server yang ada dan belum ditetapkan:"
   linkExistingServerAction: "Tautkan server"
@@ -3605,10 +3605,10 @@ dedicatedServer:
   gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
   pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
   advancedBadge: "Advanced"
-  localNudgeTitle: "Local server ready? Move it to XMCL Together in one click"
+  localNudgeTitle: "Local server ready? Move it to Veloce Together in one click"
   localNudgeDescription: "Bring your selected server mods, configs, and world straight to the cloud—pay only while playing, no port forwarding needed."
   localNudgeDescriptionWithAssets: "Ready to migrate: {assets}. Keep your exact setup in the cloud—pay only while playing, no port forwarding needed."
-  localNudgeAction: "Move to XMCL Together"
+  localNudgeAction: "Move to Veloce Together"
   migrationModsShort: "{count} server mods"
   migrationConfigsShort: "{count} config files"
   migrationLocalWorldShort: "Local server world"
