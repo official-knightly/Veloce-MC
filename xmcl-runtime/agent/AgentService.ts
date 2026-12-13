@@ -1,6 +1,5 @@
 import {
   AgentServiceKey,
-  BUILTIN_AGENT_FLIGHT,
   DEFAULT_AGENT_API,
   DEFAULT_AGENT_ENDPOINT,
   DEFAULT_AGENT_MODEL,
@@ -209,8 +208,9 @@ export class AgentService extends AbstractService implements IAgentService {
       return { mode: 'custom', endpoint, model, api, apiKey }
     }
 
-    const flights = await this.app.registry.get(kFlights).catch((): Record<string, any> => ({}))
-    return flights[BUILTIN_AGENT_FLIGHT] === true ? { mode: 'builtin' } : { mode: 'unconfigured' }
+    // Veloce does not use the subscription-backed XMCL AI gateway.
+    // Users can configure their own hosted provider or a no-key local provider such as Ollama.
+    return { mode: 'unconfigured' }
   }
 
   getConversation(key: AgentConversationKey) {
