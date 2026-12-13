@@ -96,9 +96,9 @@ backup:
   noInstancesFound: Лаунчерде инстанциялар табылмады.
   excludeLibrariesNotice: Негізгі кітапханалар, Minecraft ресурстары және уақытша кэштер мұрағат көлемін азайту үшін автоматты түрде қосылмайды.
   create: Сақтық көшірме жасау
-  createTitle: XMCL сақтық көшірме мұрағатын жасау
-  saveDialogTitle: XMCL сақтық көшірмесін сақтау
-  fileFilterName: XMCL сақтық көшірмесі (*.xmclbackup, *.zip)
+  createTitle: Veloce сақтық көшірме мұрағатын жасау
+  saveDialogTitle: Veloce сақтық көшірмесін сақтау
+  fileFilterName: Veloce сақтық көшірмесі (*.xmclbackup, *.zip)
   createError: Сақтық көшірме жасау сәтсіз аяқталды
   loadManifestError: Сақтық көшірме мұрағатын оқу мүмкін болмады
   restore: Қалпына келтіру
@@ -137,9 +137,9 @@ backup:
   stageLabel: 'Кезең: {stage}'
   searchInstancesPlaceholder: Инстанцияларды атауы немесе нұсқасы бойынша іздеу...
   selectBackupFilePrompt: Қалпына келтіру үшін сақтық көшірме мұрағатын таңдаңыз
-  selectBackupFileDescription: Сақталған XMCL деректері бар .xmclbackup немесе .zip файлын таңдаңыз.
+  selectBackupFileDescription: Сақталған Veloce деректері бар .xmclbackup немесе .zip файлын таңдаңыз.
   selectFile: Файлды таңдау
-  selectBackupFileTitle: XMCL сақтық көшірмесін ашу
+  selectBackupFileTitle: Veloce сақтық көшірмесін ашу
   createdOn: 'Жасалған күні: {date}'
   changeFile: Файлды өзгерту
   dataToRestore: Қалпына келтірілетін деректер
@@ -467,7 +467,7 @@ feedback:
   qqDescription: 'Кері байланыс QQ тобына кіріп, авторлармен тікелей сөйлесіңіз. Топ нөмірі: {number}'
   qqEnterGroup: Қосылу
   reddit: Reddit
-  redditDescription: r/XMCL subreddit қоғамдастығына қосылыңыз
+  redditDescription: r/Veloce subreddit қоғамдастығына қосылыңыз
 fileDetail:
   fileSize: Файл өлшемі
   filesize: Файл өлшемі
@@ -496,7 +496,7 @@ importModpack:
   selectVersionDescription: 'Орнатылатын {name} нұсқасын таңдаңыз:'
   pmcProtected: Planet Minecraft сайты Cloudflare арқылы қорғалған. Беттен тікелей жүктеу сілтемесін немесе айна сілтемесін көшіріңіз.
   netdiskTitle: Бұлттық дискіден жүктеу
-  netdiskDescription: Модпактың бұл нұсқасы сыртқы бұлттық дискіде орналасқан. Жүктеу бетін браузерде ашу үшін төмендегі түймені басыңыз, содан кейін жүктелген .zip немесе .mrpack файлын XMCL терезесіне сүйреп апарыңыз.
+  netdiskDescription: Модпактың бұл нұсқасы сыртқы бұлттық дискіде орналасқан. Жүктеу бетін браузерде ашу үшін төмендегі түймені басыңыз, содан кейін жүктелген .zip немесе .mrpack файлын Veloce терезесіне сүйреп апарыңыз.
   openNetdisk: Бұлттық дискіні ашу
   netdiskOpened: Бұлттық диск сілтемесі браузерде ашылып, алмасу буферіне көшірілді.
   noReleasesFound: Бұл репозиторийде .mrpack немесе .zip пішіміндегі модпак шығарылымдары табылмады.
@@ -675,7 +675,7 @@ instances:
   addMMCDescription: Бар болып тұрған MultiMC жеке жағдайын импорттау. Сіз MultiMC-ден деректер қалтасын таңдауыңыз керек.
   addModrinthDescription: Бар болып тұрған Modrinth жеке жағдайын импорттау. Сіз Modrinth түбірлік деректер қалтасын таңдауыңыз керек.
   addVanilla: Vanilla тәрізді Minecraft-тан жасау
-  addVanillaDescription: Жалпы .minecraft қалтасынан импорттау. Бұл түпнұсқа ойын профилін XMCL-ге екі еселеп көшіреді.
+  addVanillaDescription: Жалпы .minecraft қалтасынан импорттау. Бұл түпнұсқа ойын профилін Veloce-ге екі еселеп көшіреді.
   fix: Жөндеу
   folder: Қалта
   folderSetting: Қалта баптаулары
@@ -701,7 +701,7 @@ java:
   importedJavaHint: Файлдан қолмен импортталған
   importFromFile: Java-ны файлдан импорттау
   internalJava: Ішкі Java
-  internalJavaHint: XMCL орнатқан
+  internalJavaHint: Veloce орнатқан
   invalid: Жарамсыз Java орналасуы
   location: Java орналасуы
   maxMemory: Максимал жады
@@ -770,9 +770,9 @@ launchBlocked:
     title: Ойын процесін бастау сәтсіз аяқталды
   unexpectedText: Бұл күтпеген жағдай. Мәселене шешу үшін launcher-ды қайта іске қосуыңызға болады. Егер бұл мәселе қайталанса, авторға хабарласыңыз.
   launchLinuxDisplayUnavailable:
-    environmentMissing: XMCL жұмыс үстелі сессиясынан X11 дисплей ақпаратын қалпына келтіре алмады. Ағымдағы жұмыс үстелі сессиясындағы терминалдан XMCL қайта іске қосыңыз немесе жүйеден шығып, қайта кіріңіз.
-    noGraphicalSession: XMCL графикалық жұмыс үстелі сессиясында жұмыс істемейді. Minecraft іске қоспас бұрын XMCL жұмыс үстелі сессиясынан іске қосыңыз.
-    sandboxDenied: Қолданбаның оқшауланған ортасы X11-ге қол жеткізе алмайды. Flatpak рұқсаттарында XMCL үшін X11 ұяшығына рұқсат беріңіз, содан кейін XMCL қайта іске қосыңыз.
+    environmentMissing: Veloce жұмыс үстелі сессиясынан X11 дисплей ақпаратын қалпына келтіре алмады. Ағымдағы жұмыс үстелі сессиясындағы терминалдан Veloce қайта іске қосыңыз немесе жүйеден шығып, қайта кіріңіз.
+    noGraphicalSession: Veloce графикалық жұмыс үстелі сессиясында жұмыс істемейді. Minecraft іске қоспас бұрын Veloce жұмыс үстелі сессиясынан іске қосыңыз.
+    sandboxDenied: Қолданбаның оқшауланған ортасы X11-ге қол жеткізе алмайды. Flatpak рұқсаттарында Veloce үшін X11 ұяшығына рұқсат беріңіз, содан кейін Veloce қайта іске қосыңыз.
     title: X11 дисплейі қолжетімсіз
     xwaylandMissing: Бұл Wayland сессиясында Minecraft үшін XWayland қажет. Linux дистрибутиві ұсынған XWayland пакетін орнатыңыз, содан кейін жүйеден шығып, қайта кіріңіз.
     xwaylandNotRunning: XWayland орнатылған, бірақ ешқандай X11 дисплейі жұмыс істемейді. Композитор конфигурациясында XWayland қосыңыз, содан кейін жүйеден шығып, қайта кіріңіз.
@@ -1303,7 +1303,7 @@ multiplayer:
   openConsumerPortal: Тұтынушы порталын ашу
   refundHint: Қаражатты қайтару керек пе? Тапсырыстар мен жазылымдарды басқару үшін Waffo тұтынушы порталына кіріңіз.
   togetherSupportHint: Көп ойыншы режимі жұмыс істемесе, Discord-қа қосылып, әзірлеушілер тобымен хабарласыңыз. Мәселені шешуге көмектесеміз.
-  autoShareAmbiguous: Бірнеше ойын іске қосылған. XMCL бөлісе алуы үшін LAN әлемін орналастырып тұрған дананы таңдаңыз.
+  autoShareAmbiguous: Бірнеше ойын іске қосылған. Veloce бөлісе алуы үшін LAN әлемін орналастырып тұрған дананы таңдаңыз.
   editSharingScope: Бөлісу ауқымын өзгерту
   gameAvailable: LAN ойыны қолжетімді
   joinGame: Ойынға қосылу
@@ -1313,7 +1313,7 @@ multiplayer:
   updateSharedInstanceTitle: Бөлісілген дананы жаңарту керек пе?
   addFunds: Қаражат қосу
   availableBalance: Қолжетімді баланс
-  balanceHint: XMCL Together қызметтері үшін қолжетімді
+  balanceHint: Veloce Together қызметтері үшін қолжетімді
   billing: Төлемдер
   billingDescription: Реле қатынасын, Together Home жоспарын және төлемдерді басқарыңыз.
   billingError: Together төлемдері жүктелмеді. Біраздан кейін қайталап көріңіз.
@@ -1321,9 +1321,9 @@ multiplayer:
   buyTogether: Together сатып алу
   cancelTogether: Жоспардан бас тарту
   checkout: Waffo төлем бетін ашу
-  connectionTogetherWarning: Бөлме мүшелерінің бірі біраз уақыттан бері сізге қосыла алмай жүр. Бөлмедегі барлығына қосылымды жақсарту үшін XMCL Together қолданып көріңіз. Together тек бөлме иесіне қажет.
+  connectionTogetherWarning: Бөлме мүшелерінің бірі біраз уақыттан бері сізге қосыла алмай жүр. Бөлмедегі барлығына қосылымды жақсарту үшін Veloce Together қолданып көріңіз. Together тек бөлме иесіне қажет.
   masterPurchaseHint: Бөлмедегі барлығына қосылымды жақсарту үшін Together Home тек бөлме иесіне қажет.
-  natTogetherWarning: Маршрутизаторыңыз бөлме иесіне қосылуда қиындыққа тап болуы мүмкін. Қосылым сәтсіз болса, достарыңызбен байланыс сапасын жақсарту үшін XMCL Together қолданып көріңіз. Бөлме үшін Together сатып алуы керек адам тек бөлме иесі.
+  natTogetherWarning: Маршрутизаторыңыз бөлме иесіне қосылуда қиындыққа тап болуы мүмкін. Қосылым сәтсіз болса, достарыңызбен байланыс сапасын жақсарту үшін Veloce Together қолданып көріңіз. Бөлме үшін Together сатып алуы керек адам тек бөлме иесі.
   togetherName: Minecraft Together
   trialDescription: 1 GB реле трафигі бар бір 7 күндік сынақ мерзімі.
   trialTitle: Қосылым сынағы
@@ -1331,7 +1331,7 @@ multiplayer:
   month: ай
   orderStatus: 'Waffo тапсырысы: {status}'
   planDescription: Ай сайын 20 GB басқарылатын реле трафигі және модпак мәселелерін AI көмегімен анықтау.
-  waffoHint: Төлемдер Waffo Pancake арқылы қауіпсіз орындалады. XMCL карта нөміріңізді ешқашан алмайды.
+  waffoHint: Төлемдер Waffo Pancake арқылы қауіпсіз орындалады. Veloce карта нөміріңізді ешқашан алмайды.
   subscription:
     active: Белсенді
     cancelled: Бас тартылды
@@ -1341,7 +1341,7 @@ multiplayer:
     available: Тегін сынақ нұсқасы қолжетімді
     expired: Сынақ нұсқасы қолданылды
     unavailable: Сынақ нұсқасы қолжетімсіз
-  loginRequiredDescription: P2P көп ойыншысы XMCL онлайн қызметтерін пайдаланады. Жалғастыру үшін XMCL тіркелгісіне кіріңіз.
+  loginRequiredDescription: P2P көп ойыншысы Veloce онлайн қызметтерін пайдаланады. Жалғастыру үшін Veloce тіркелгісіне кіріңіз.
   loginRequiredTitle: P2P көп ойыншысы үшін кіру
   complete: Аяқтау
   confirm: Растау
@@ -1399,7 +1399,7 @@ multiplayer:
   joinCreatesMissingRoomHint: Егер бұл бөлме болмаса, сіз оны жасайсыз және оның қожайыны боласыз.
   relayConnection: Ретранслятор
   relayAllowanceSummary: Осы кезеңде {total} ішінен {remaining} қалды
-  relayServiceAvailable: XMCL Together ретранслятор қызметі қолжетімді
+  relayServiceAvailable: Veloce Together ретранслятор қызметі қолжетімді
   waitingForMaster: Бөлме қожайынының қайта қосылуын күтуде
   togetherTagline: "Достарыңызбен Minecraft ойнаңыз"
   p2pSettingsSubtitle: "WebRTC тасымалдау, ретрансляция және жергілікті порт бағыттау"
@@ -1446,7 +1446,7 @@ news:
   readMore: Толығырақ оқу
   sourceAll: Барлығы
   sourceMinecraft: Minecraft
-  sourceXmcl: XMCL блогы
+  sourceXmcl: Veloce блогы
 optifineVersion:
   disable: Optifine-ты өшіру
   empty: Optifine Minecraft {version} нұсқасын қолдамайды
@@ -1867,8 +1867,8 @@ server:
   version: Сервер қажет ететін нұсқа
   versionHint: Ping жасау үшін Minecraft нұсқасы
   worldPreserve: Сервердегі әлемді сақтау
-  targetTogether: "XMCL Together"
-  targetTogetherHint: "XMCL Together арқылы басқарылатын бұлтты сервер — осы дананың модпагын орналастырып, тек жұмыс істеген кезде төлеңіз."
+  targetTogether: "Veloce Together"
+  targetTogetherHint: "Veloce Together арқылы басқарылатын бұлтты сервер — осы дананың модпагын орналастырып, тек жұмыс істеген кезде төлеңіз."
 serverStatus:
   nohost: Хост табылмады!
   ping: Ping...
@@ -1910,9 +1910,9 @@ agent:
   createDatapackItemPrompt: "Әлеміме 3D модельді заты және жасау рецепті бар деректер бумасын жаса."
   createDatapackChipStructure: "Табиғи құрылым"
   createDatapackStructurePrompt: "Құрылым сызбасын жасап, әлемімде табиғи түрде генерацияланатын деректер бумасына ора."
-  accessRequiredHint: Кірістірілген агентті пайдалану үшін XMCL қызметіне жазылыңыз немесе баптауларда өз ЖИ провайдеріңізді реттеңіз.
-  subscribeXmcl: XMCL қызметіне жазылу
-  notConfiguredHint: Баптаулар → Жалпы → ЖИ агенті бөлімінде API кілтін, модельді және OpenAI-мен үйлесімді соңғы нүктені орнатыңыз. Мысалы, OpenAI немесе Claude-пен үйлесімді шлюзді қолданыңыз.
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
+  subscribeXmcl: Configure AI provider
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
   callingTool: '{name} шақырылуда…'
   disabledPlaceholder: Агент өшірілген
   emptyHint: Агенттен инстансыңызды тексеруді, модтарды ауыстыруды, журналдарды оқуды немесе ақаулықты диагностикалауды сұраңыз.
@@ -1928,7 +1928,7 @@ agent:
   suggestion2: Менің модтарым құлап жатыр — себебін тауып, оны қалай түзету керектігін айтыңыз
   suggestion3: 'Мод-пак жасаңыз: маған қажет функция үшін модтарды тауып, оларды осы инстансқа орнатыңыз'
   thinking: ойлануда…
-  title: XMCL Агенті
+  title: Veloce Агенті
   toggleHint: ауыстыру үшін
   abort: Жасауды тоқтату
   confirmAccept: Жалғастыру
@@ -1971,7 +1971,7 @@ agent:
   preview3dGui: "GUI"
   preview3dThirdPerson: "3-жақ"
   preview3dFirstPerson: "1-жақ"
-  aiBalanceInsufficient: "Қосымша ЖИ диагностикасы үшін XMCL Together балансы жеткіліксіз. Көпойыншы → Төлем бөлімінен толтырыңыз."
+  aiBalanceInsufficient: "Қосымша ЖИ диагностикасы үшін Veloce Together балансы жеткіліксіз. Көпойыншы → Төлем бөлімінен толтырыңыз."
 setting:
   aboutLauncherNotice: РЕСМИ MINECRAFT ӨНІМІ ЕМЕС. MOJANG НЕМЕСЕ MICROSOFT МАҚҰЛДАМАҒАН ЖӘНЕ ОЛАРМЕН БАЙЛАНЫСЫ ЖОҚ.
   aiAgentApiKeyDescription: OpenAI-мен үйлесімді провайдерді баптаңыз, мысалы OpenAI немесе Claude үшін шлюз. Кілт осы құрылғыда жергілікті сақталады.
@@ -1993,7 +1993,7 @@ setting:
   about: Туралы
   aboutBmclDescription: BMCL API қытай материктік пайдаланушылар үшін ыңғайлы жүктемелерді ұсынады
   aboutContributors: 🧑‍💻 Ымдастырушылар 🧑‍💻
-  aboutDenoDescription: XMCL серверсіз JavaScript қосымшалары үшін Deno Deploy-ның қиындықсыз платформасын пайдаланады
+  aboutDenoDescription: Veloce серверсіз JavaScript қосымшалары үшін Deno Deploy-ның қиындықсыз платформасын пайдаланады
   aboutLicense: MIT LICENSE
   aboutLicenseInfo: Windows-та SignPath.io ұсынған тегін коды имзалау, SignPath Foundation сертификаты
   aboutSponsors: 😇 Демеушілер 😇
@@ -2056,16 +2056,16 @@ setting:
   developerMode: Әзірлеуші режимі
   developerModeDescription: Әзірлеуші режимі өз модтарыңызды тестеу үшін
   apiEnvironment: API ортасы
-  apiEnvironmentDescription: Қосылатын XMCL сервер ортасын таңдаңыз. Staging оқшауланған тест серверлерін және бөлек тіркелгі сессияларын пайдаланады; қолдану үшін қайта іске қосу қажет.
+  apiEnvironmentDescription: Қосылатын Veloce сервер ортасын таңдаңыз. Staging оқшауланған тест серверлерін және бөлек тіркелгі сессияларын пайдаланады; қолдану үшін қайта іске қосу қажет.
   apiEnvironmentOverriddenDescription: Бұл сессияда XMCL_API_ENV орта айнымалысы арқылы басқарылады.
   apiEnvironmentProduction: Өндірістік (xmcl.app)
   apiEnvironmentStaging: 'Тест ортасы (*-staging.xmcl.app)'
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: XMCL Staging API ортасына қосылған (api/ai/signaling-staging.xmcl.app). Баптауларды ашу үшін басыңыз.
-  apiEnvironmentRestartHint: Жаңа API ортасын қолдану үшін XMCL-ді қайта іске қосыңыз.
+  apiEnvironmentStagingTooltip: Veloce Staging API ортасына қосылған (api/ai/signaling-staging.xmcl.app). Баптауларды ашу үшін басыңыз.
+  apiEnvironmentRestartHint: Жаңа API ортасын қолдану үшін Veloce-ді қайта іске қосыңыз.
   apiEnvironmentRestartNow: Қазір қайта іске қосу
   disableTelemetry: Телеметрияны өшіру
-  disableTelemetryDescription: XMCL ойынды іске қосу және пайдаланушы кіру оқиғаларын жинайды.
+  disableTelemetryDescription: Veloce ойынды іске қосу және пайдаланушы кіру оқиғаларын жинайды.
   enableDedicatedGPUOptimization: Арнайы графикалық процессорды тағайындау
   enableDedicatedGPUOptimizationDescription: Бұл опция Minecraft процесіне арнайы графикалық процессорды тағайындайды.
   enableDiscord: Discord қатысуын қосу
@@ -2323,11 +2323,11 @@ setting:
   agentControlEndpointOff: Тыңдамайды
   appImageUpdateMode: AppImage жаңартуларын басқару
   appImageExternalMode: Сыртқы менеджер / қолмен ауыстыру (әдепкі)
-  appImageSelfMode: XMCL өзіндік басқаруы (осы AppImage-ді өзім басқарамын)
+  appImageSelfMode: Veloce өзіндік басқаруы (осы AppImage-ді өзім басқарамын)
   appImageAutoDownload: Жаңартуларды автоматты түрде жүктеп алу
   appImageAutoInstall: Шығу кезінде жүктелген жаңартуларды орнату
-  appImageExternalUpdateHint: Қолданба менеджері арқылы орнатылса, сол жерде жаңартып, сыртқы режимді сақтаңыз. Әйтпесе, AppImage файлын қазіргі жолында өзіңіз ауыстырыңыз. Сыртқы режимде XMCL жаңартуларды жүктемейді немесе орнатпайды және қолданба менеджерінің жазбаларын не жұмыс үстеліндегі таңбашаларды өзгертпейді.
-  appImageSelfUpdateHint: Өзіндік басқаруды қолданба менеджері емес, өзіңіз басқаратын AppImage үшін ғана таңдаңыз. Кірістірілген жаңартулар үшін AppImage файлының абсолютті жолы қажет және файл атауында нұсқа нөмірі болмауы тиіс (мысалы, xmcl.AppImage). Атауында 0.73.0 сияқты нұсқа болса, XMCL-ді жауып, файлдың атын өзіңіз өзгертіңіз, жұмыс үстеліндегі таңбашаңызды сол тұрақты жолға жаңартыңыз да, қолданбаны қайта іске қосыңыз. Оған дейін жаңартулар қолмен орындалады. XMCL файлдардың атын сіз үшін өзгертпейді. Режимді өзгерткеннен кейін жаңартуларды қайта тексеріңіз.
+  appImageExternalUpdateHint: Қолданба менеджері арқылы орнатылса, сол жерде жаңартып, сыртқы режимді сақтаңыз. Әйтпесе, AppImage файлын қазіргі жолында өзіңіз ауыстырыңыз. Сыртқы режимде Veloce жаңартуларды жүктемейді немесе орнатпайды және қолданба менеджерінің жазбаларын не жұмыс үстеліндегі таңбашаларды өзгертпейді.
+  appImageSelfUpdateHint: Өзіндік басқаруды қолданба менеджері емес, өзіңіз басқаратын AppImage үшін ғана таңдаңыз. Кірістірілген жаңартулар үшін AppImage файлының абсолютті жолы қажет және файл атауында нұсқа нөмірі болмауы тиіс (мысалы, xmcl.AppImage). Атауында 0.73.0 сияқты нұсқа болса, Veloce-ді жауып, файлдың атын өзіңіз өзгертіңіз, жұмыс үстеліндегі таңбашаңызды сол тұрақты жолға жаңартыңыз да, қолданбаны қайта іске қосыңыз. Оған дейін жаңартулар қолмен орындалады. Veloce файлдардың атын сіз үшін өзгертпейді. Режимді өзгерткеннен кейін жаңартуларды қайта тексеріңіз.
 settingLabel:
   global: Глобалды
   globalHint: Бұл баптау глобалды баптауға ереді
@@ -2355,7 +2355,7 @@ setup:
   welcome:
     name: Welcome
     subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
-    title: Welcome to X Minecraft Launcher
+    title: Welcome to Veloce
   intent:
     multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
     profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
@@ -2364,7 +2364,7 @@ setup:
     focusLayout: Focus Layout
     livePreview: Live Preview
     storyTitle: Tailor your launcher
-    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    description: Choose how you mainly use Veloce. We will tailor your initial sidebar and home layout accordingly.
     items:
       builder:
         desc: Blueprints, shaders, resource packs and creative worlds
@@ -2438,7 +2438,7 @@ setup:
   dataRoot:
     change: Change
     compactLabel: Game data will be stored at {path}
-    description: Деректер түбірі әдеттегі .minecraft қалтасы емес. XMCL деректер қалтасының құрылымы vanilla-ден өзгеше болғандықтан, біз деректер түбірі ретінде әдеттегі .minecraft қалтасын қолдануға ұсынбаймыз.
+    description: Деректер түбірі әдеттегі .minecraft қалтасы емес. Veloce деректер қалтасының құрылымы vanilla-ден өзгеше болғандықтан, біз деректер түбірі ретінде әдеттегі .minecraft қалтасын қолдануға ұсынбаймыз.
     drives: Ұсынылған орындар
     name: Деректер қалтасын орнату
   defaultLayoutDescription: Әдепкі макет ойын "жеке жағдай" ұғымын күшейтуге тырысады. Ол Discord сияқты қосымшаларға ұқсайды. Ол сондай-ақ Steam сияқты басқа ойын іске қосқыш қосымшаларынан шабыт алған.
@@ -2596,7 +2596,7 @@ theme:
   selectImage: Суретті таңдау
   selectMusic: Музыканы таңдау
   selectVideo: Видеоны таңдау
-  title: XMCL
+  title: Veloce
 transportType:
   host: Хост кандидаты
   prflx: Қарым-қатынас рефлексивті кандидаты
@@ -2956,7 +2956,7 @@ gamepad:
   steamAddedNotify: Іске қосқыш Steam кітапханасына сәтті қосылды! Оны көру үшін Steam-ді қайта іске қосыңыз.
   steamAlreadyAddedNotify: Іске қосқыш Steam кітапханаңызда бұрыннан бар.
   steamDeckTitle: Steam Deck анықталды
-  steamDeckDesc: Сіз Steam Deck құрылғысында жұмыс істеп жатқаныңызды анықтадық. Ойын режимінде толық Steam қабаттасуы мен контроллер интеграциясы үшін XMCL-ді Steam кітапханасына бөгде ойын ретінде қосқыңыз келе ме?
+  steamDeckDesc: Сіз Steam Deck құрылғысында жұмыс істеп жатқаныңызды анықтадық. Ойын режимінде толық Steam қабаттасуы мен контроллер интеграциясы үшін Veloce-ді Steam кітапханасына бөгде ойын ретінде қосқыңыз келе ме?
   steamDeckAddBtn: Steam-ге қосу ({btn})
   steamDeckCancelBtn: Бас тарту ({btn})
   disconnected: Контроллер ажыратылды
@@ -3141,7 +3141,7 @@ bigPicture:
   joinLanFailed: Жергілікті желі ойынына қосылу сәтсіз аяқталды
   testRumbleHint: Белсенді контроллерге қысқа діріл импульсін жіберу
   testRumbleUnavailable: Дірілді қолдайтын контроллер анықталмады
-title: XMCL
+title: Veloce
 minecraftFriends:
   accept: Қабылдау
   add: Дос қосу
@@ -3187,16 +3187,16 @@ xmclAccount:
   accountSummary: Тіркелгі
   confirmMerge: Тіркелгілерді біріктіруді растау
   createdAt: 'Жасалған күні: {date}'
-  description: Minecraft ойын тіркелгілерінен бөлек, құпия сөзсіз XMCL сәйкестендіргішіңіз.
+  description: Minecraft ойын тіркелгілерінен бөлек, құпия сөзсіз Veloce сәйкестендіргішіңіз.
   expiresAt: 'Мерзімі аяқталады: {date}'
-  gameAccountsSeparate: Ойын тіркелгісін жою XMCL кіру әдісінің байланысын ажыратпайды.
+  gameAccountsSeparate: Ойын тіркелгісін жою Veloce кіру әдісінің байланысын ажыратпайды.
   guest: Қонақ
-  identityConflict: Бұл {provider} кіруі басқа XMCL Тіркелгісіне тиесілі. Тіркелгілер ешқашан автоматты түрде біріктірілмейді.
+  identityConflict: Бұл {provider} кіруі басқа Veloce Тіркелгісіне тиесілі. Тіркелгілер ешқашан автоматты түрде біріктірілмейді.
   linkAccountWith: 'Тіркелгіні мынамен байланыстыру:'
   mergePreview: Растау алдында көшірілетін ресурстарды тексеріңіз.
-  mergeNeedsSession: Біріктіруді қарап шықпас бұрын, сақтап қалғыңыз келетін XMCL Тіркелгісіне кіріңіз.
+  mergeNeedsSession: Біріктіруді қарап шықпас бұрын, сақтап қалғыңыз келетін Veloce Тіркелгісіне кіріңіз.
   mergeQueued: Тіркелгілерді біріктіру орындалуда.
-  requestFailed: XMCL Тіркелгі қызметі бұл сұрауды орындай алмады. Ойын тіркелгіңіз өзгеріссіз қалды.
+  requestFailed: Veloce Тіркелгі қызметі бұл сұрауды орындай алмады. Ойын тіркелгіңіз өзгеріссіз қалды.
   reviewMerge: Біріктіруді қарап шығу
   session: Сессия
   sessionActive: Белсенді
@@ -3208,7 +3208,7 @@ xmclAccount:
     deleted: Жойылған
     deletion_pending: Жою күтілуде
     merged: Біріктірілген
-  title: XMCL Тіркелгісі
+  title: Veloce Тіркелгісі
 modCategory:
   optimization: Оңтайландыру және өнімділік
   libraries: Кітапханалар және API
@@ -3310,10 +3310,10 @@ shareProfile:
   actionTooltip: 'Модпак сілтемесімен бөлісу'
   title: 'Модпак профилімен бөлісу'
   loginRequiredTitle: 'Модпакпен бөлісу үшін кіріңіз'
-  loginRequiredDescription: 'Достарыңызға арналған ортақ модпак сілтемесін жасау және жаңарту үшін XMCL аккаунтына кіріңіз.'
+  loginRequiredDescription: 'Достарыңызға арналған ортақ модпак сілтемесін жасау және жаңарту үшін Veloce аккаунтына кіріңіз.'
   scanningMods: 'Осы профильдегі модтар сканерленуде...'
   whatWillBeUploadedTitle: 'Не жүктеледі'
-  uploadDestinationNotice: 'Жеңіл мәтіндік JSON профилі XMCL бұлтында ({host}) сақталады.'
+  uploadDestinationNotice: 'Жеңіл мәтіндік JSON профилі Veloce бұлтында ({host}) сақталады.'
   uploadIncludes: 'Қамтиды: профиль атауы, Minecraft {mc} / мод жүктегіш нұсқалары және Modrinth / CurseForge-тен жүктелетін {count} мод сілтемесі.'
   uploadExcludes: 'Қамтымайды: сақталған әлемдер, конфигурация файлдары, ресурс бумалары және тек жергілікті модтар.'
   publicReadNotice: 'Сілтемесі бар кез келген адам кірмей-ақ импорттап, жаңартуларды синхрондай алады.'
@@ -3323,7 +3323,7 @@ shareProfile:
   revisionLabel: 'Нұсқа #{revision}'
   copyLink: 'Сілтемені көшіру'
   copied: 'Көшірілді'
-  friendPasteHint: 'Осы сілтемені досыңызға жіберіңіз — оны көшіріп, XMCL-ге ауысқанда (немесе XMCL-ге қойғанда) импорт терезесі автоматты ашылып, синхрондау сақталады.'
+  friendPasteHint: 'Осы сілтемені досыңызға жіберіңіз — оны көшіріп, Veloce-ге ауысқанда (немесе Veloce-ге қойғанда) импорт терезесі автоматты ашылып, синхрондау сақталады.'
   createLink: 'Ортақ сілтеме жасау'
   updateLink: 'Сілтемені жаңарту'
   stopSharing: 'Бөлісуді тоқтату'
@@ -3389,7 +3389,7 @@ dedicatedServer:
   address: "Сервер мекенжайы"
   lastSaved: "Соңғы әлем көшірмесі: {size} · {time}"
   noSnapshotYet: "Алғашқы іске қосуда жаңа әлем жасалады."
-  signInRequired: "Арнайы серверлерді басқару үшін XMCL аккаунтына кіріңіз."
+  signInRequired: "Арнайы серверлерді басқару үшін Veloce аккаунтына кіріңіз."
   unavailable: "Бұл API ортасында арнайы серверлер қосылмаған."
   loadError: "Арнайы серверлерді жүктеу сәтсіз аяқталды."
   createError: "Арнайы серверді жасау сәтсіз аяқталды."
@@ -3452,9 +3452,9 @@ dedicatedServer:
   connectionAddressLabel: "Сервер мекенжайы / IP"
   addressPendingHint: "Арнайы домен әлі орнатылмаған — іске қосқанда IP шығады немесе қазір тұрақты домен орнатыңыз."
   directIpShort: "Тікелей IP:"
-  signInTitle: "XMCL Together жүйесіне кіру"
+  signInTitle: "Veloce Together жүйесіне кіру"
   goToTogether: "Together-ге өту"
-  deployInstanceTitle: "Бұл дананы XMCL Together жүйесіне орналастыру"
+  deployInstanceTitle: "Бұл дананы Veloce Together жүйесіне орналастыру"
   deployInstanceDescription: "Бөлінген бұлтты сервер құру және осы дананың модпагын тікелей орналастыру үшін тариф таңдаңыз."
   linkExistingServer: "Немесе бос тұрған қолданыстағы серверді байланыстырыңыз:"
   linkExistingServerAction: "Серверді байланыстыру"
@@ -3603,10 +3603,10 @@ dedicatedServer:
   gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
   pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
   advancedBadge: "Advanced"
-  localNudgeTitle: "Local server ready? Move it to XMCL Together in one click"
+  localNudgeTitle: "Local server ready? Move it to Veloce Together in one click"
   localNudgeDescription: "Bring your selected server mods, configs, and world straight to the cloud—pay only while playing, no port forwarding needed."
   localNudgeDescriptionWithAssets: "Ready to migrate: {assets}. Keep your exact setup in the cloud—pay only while playing, no port forwarding needed."
-  localNudgeAction: "Move to XMCL Together"
+  localNudgeAction: "Move to Veloce Together"
   migrationModsShort: "{count} server mods"
   migrationConfigsShort: "{count} config files"
   migrationLocalWorldShort: "Local server world"
