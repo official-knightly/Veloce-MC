@@ -60,7 +60,7 @@ async function downloadAsarUpdate(
     platformFlag += '-ia32'
   }
   const file = `app-${version}-${platformFlag}.asar`
-  const github = `https://github.com/Voxelum/x-minecraft-launcher/releases/download/v${version}/${file}`
+  const github = `https://github.com/official-knightly/Veloce-MC/releases/download/v${version}/${file}`
 
   // Skip the download entirely if the pending file already matches the
   // published checksum.
@@ -197,7 +197,7 @@ async function downloadGzAsar(
 }
 
 async function hintUserDownload(): Promise<void> {
-  shell.openExternal('https://xmcl.app')
+  await shell.openExternal('https://github.com/official-knightly/Veloce-MC/releases/latest')
 }
 
 async function downloadAppInstaller(
@@ -318,72 +318,49 @@ export class ElectronUpdater implements LauncherAppUpdater {
     this.logger = app.getLogger('ElectronUpdater')
   }
 
-  async #getUpdateFromSelfHost(): Promise<ReleaseInfo> {
-    const app = this.app
-    this.logger.log('Try get update from selfhost')
-    const { allowPrerelease, locale } = await app.registry.get(kSettings)
-    const queryString = `version=v${app.version}&prerelease=${allowPrerelease || false}`
-    const primary = await this.app
-      .fetch(`https://api.xmcl.app/latest?${queryString}`, {
+  async #getUpdateFromGitHub(): Promise<ReleaseInfo> {
+    const { allowPrerelease } = await this.app.registry.get(kSettings)
+    const response = await this.app.fetch(
+      'https://api.github.com/repos/official-knightly/Veloce-MC/releases?per_page=20',
+      {
         headers: {
-          'Accept-Language': locale,
+          Accept: 'application/vnd.github+json',
+          'X-GitHub-Api-Version': '2022-11-28',
         },
-      })
-      .catch(() => undefined)
-    // The Deno edge may return a regional 404. Fall back for any non-success
-    // response as well as a transport failure.
-    const response = primary?.ok
-      ? primary
-      : await this.app.fetch(`https://xmcl-core-api.azurewebsites.net/api/latest?${queryString}`, {
-        headers: {
-          'Accept-Language': locale,
-        },
-      })
+      },
+    )
     if (!response.ok) {
       throw new AnyError(
         'UpdateError',
-        `Fail to get update from selfhost: ${await response.text()}`,
+        `Fail to get Veloce releases from GitHub: ${await response.text()}`,
         {},
         { status: response.status },
       )
     }
-    const result = (await response.json()) as any
-    const files = result.assets.map((a: any) => ({
-      url: a.browser_download_url,
-      name: a.name,
+
+    const releases = (await response.json()) as any[]
+    const result = releases.find((release) =>
+      !release.draft && (allowPrerelease || !release.prerelease),
+    )
+    if (!result) {
+      throw new AnyError('UpdateError', 'No published Veloce release is available')
+    }
+
+    const files = (result.assets ?? []).map((asset: any) => ({
+      url: asset.browser_download_url,
+      name: asset.name,
     })) as Array<{ url: string; name: string }>
-    const platformString =
-      app.platform.os === 'windows' ? 'win' : app.platform.os === 'osx' ? 'mac' : 'linux'
-    const version = result.tag_name.substring(1)
+    const version = String(result.tag_name ?? result.name ?? '').replace(/^v/, '')
     const updateInfo: ReleaseInfo = {
-      name: result.tag_name,
-      body: result.body,
-      date: result.published_at,
+      name: version,
+      body: result.body ?? '',
+      date: result.published_at ?? '',
       files,
-      newUpdate: !isSameVersion(app.version, result.tag_name),
+      newUpdate: !isSameVersion(this.app.version, version),
       operation: ElectronUpdateOperation.Manual,
     }
 
-    const hasAsar = files.some((f) => f.name === `app-${version}-${platformString}.asar`)
-    if (this.app.platform.os === 'windows') {
-      if (this.app.env === 'appx') {
-        updateInfo.operation = ElectronUpdateOperation.Appx
-      } else {
-        updateInfo.operation = hasAsar
-          ? ElectronUpdateOperation.Asar
-          : ElectronUpdateOperation.Manual
-      }
-    } else if (this.app.platform.os === 'osx') {
-      updateInfo.operation = hasAsar ? ElectronUpdateOperation.Asar : ElectronUpdateOperation.Manual
-    } else {
-      updateInfo.operation =
-        hasAsar && this.app.env !== 'appimage'
-          ? ElectronUpdateOperation.Asar
-          : ElectronUpdateOperation.Manual
-    }
-
-    this.logger.log(`Got operation=${updateInfo.operation} update from selfhost`)
-
+    this.logger.log(`Found Veloce release ${version} with ${files.length} assets`)
     return updateInfo
   }
 
@@ -487,19 +464,24 @@ export class ElectronUpdater implements LauncherAppUpdater {
   }
 
   async checkUpdateTask(): Promise<ReleaseInfo> {
-    // External or unstable-path AppImages only discover release metadata:
-    // checkForUpdates can start a download and register install-on-quit hooks.
-    if (await this.externallyUpdatedAppImage() || this.app.platform.os === 'windows' || this.app.platform.os === 'osx') {
-      return this.#getUpdateFromSelfHost()
+    // macOS ships a DMG-only download (no ZIP release asset), so it checks
+    // GitHub releases and asks the user to install the DMG manually.
+    // Externally managed AppImages and Store-managed Windows builds also stay manual.
+    if (
+      await this.externallyUpdatedAppImage()
+      || this.app.platform.os === 'osx'
+      || (this.app.platform.os === 'windows' && this.app.env === 'appx')
+    ) {
+      return this.#getUpdateFromGitHub()
     }
+
+    // Windows NSIS and supported Linux packages use electron-updater's
+    // GitHub feed generated by electron-builder at release time.
     try {
       return await this.#getUpdateFromAutoUpdater()
     } catch (e) {
-      if (isSystemError(e) && e.code === 'ENOENT') {
-        return this.#getUpdateFromSelfHost()
-      }
       this.logger.warn(e as Error)
-      throw e
+      return this.#getUpdateFromGitHub()
     }
   }
 
@@ -546,7 +528,9 @@ export class ElectronUpdater implements LauncherAppUpdater {
       this.logger.log('Currently is development environment. Skip to install update')
       return
     }
-    if (updateInfo.operation === ElectronUpdateOperation.Asar) {
+    if (updateInfo.operation === ElectronUpdateOperation.Manual) {
+      await hintUserDownload()
+    } else if (updateInfo.operation === ElectronUpdateOperation.Asar) {
       await this.quitAndInstallAsar()
     } else {
       updater.autoUpdater.quitAndInstall()
