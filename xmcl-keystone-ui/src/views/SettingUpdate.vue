@@ -87,7 +87,7 @@ import AppImageUpdateSettings from './AppImageUpdateSettings.vue'
 const { show: showUpdateInfo } = useDialog('update-info')
 const disableUpdate = false // state.env !== 'raw'
 function openReleases() {
-  window.open('https://github.com/voxelum/x-minecraft-launcher/releases', 'browser')
+  window.open('https://github.com/official-knightly/Veloce-MC/releases/latest', 'browser')
 }
 const {
   updateInfo,
