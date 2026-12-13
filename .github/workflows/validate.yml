@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - master
+      - mobile
     paths:
       - 'xmcl-runtime/**'
       - 'xmcl-runtime-api/**'
