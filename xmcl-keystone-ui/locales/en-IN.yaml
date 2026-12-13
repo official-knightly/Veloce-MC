@@ -78,7 +78,7 @@ agent:
   openSettings: Open settings
   reset: New conversation
   setupGuide: Setup guide
-  statusDisabled: Disabled — missing API key
+  statusDisabled: Disabled — configure a local or custom AI provider
   statusReady: Ready
   statusWorking: Working…
   suggestion1: Upgrade this instance to a newer Minecraft version, and update the mods to match
@@ -2090,14 +2090,14 @@ setting:
   advancedSettings: Advanced Settings
   advancedSettingsHint: Danger zone - reset or manage launcher data
   aiAgentApiKey: AI Agent API Key
-  aiAgentApiKeyDescription: Configure an OpenAI-compatible provider, such as OpenAI or a gateway for Claude. The key is stored locally on this device.
-  aiAgentApiKeyPlaceholder: OpenAI or Claude provider API key
+  aiAgentApiKeyDescription: Use a hosted provider or a local OpenAI-compatible server. For no API fees, run Ollama at http://127.0.0.1:11434/v1. Hosted providers may charge.
+  aiAgentApiKeyPlaceholder: Provider API key (not needed for local Ollama)
   aiAgentEndpoint: AI Agent Endpoint
-  aiAgentEndpointDescription: Chat completions endpoint URL.
+  aiAgentEndpointDescription: OpenAI-compatible endpoint URL. Local Ollama default: http://127.0.0.1:11434/v1.
   aiAgentEndpointPlaceholder: https://api.openai.com/v1/chat/completions
   aiAgentModelPlaceholder: gpt-5.6 or claude-sonnet-4-5
   aiAgentModel: AI Agent Model
-  aiAgentModelDescription: Model name to send in chat completion requests.
+  aiAgentModelDescription: Exact model name. For example, a locally installed Ollama model such as gemma4:e2b-it-qat.
   apiSets:
     auto: Auto (Determined by network)
     official: Official (Mojang)
@@ -2414,7 +2414,7 @@ setting:
   aiAgentApiKeyNotNeededHint: This provider runs locally and needs no API key
   aiAgentApiKeySaved: Saved
   aiAgentApiKeyStored: Key saved - type to replace
-  aiAgentBuiltin: Built-in
+  aiAgentBuiltin: Local or custom provider
   aiAgentCustom: Custom
   agentControl: Agent control
   agentControlDescription: Loopback MCP server on this computer. It does not log in or read account tokens. A local client can use the launcher instances and edit files inside them.
