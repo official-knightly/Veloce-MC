@@ -1,88 +1,61 @@
-# Veloce
+# Veloce — Mobile Branch
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/official-knightly/Veloce-MC/master/logo.png" alt="Veloce logo" width="112">
 </p>
 
 <p align="center">
-  <strong>A cross-platform Minecraft launcher.</strong><br>
-  Manage Minecraft installations, mod loaders, mods, modpacks, accounts, and player skins in one place.
+  <strong>Veloce is an open-source Minecraft launcher.</strong><br>
+  This branch preserves the mobile-responsive launcher interface separately from the desktop release branch.
 </p>
 
 <p align="center">
-  <a href="https://github.com/official-knightly/Veloce-MC/releases/latest">Download Veloce</a> ·
-  <a href="https://github.com/official-knightly/Veloce-MC/issues">Report a problem</a> ·
-  <a href="https://github.com/official-knightly/Veloce-MC/discussions">Discussions</a>
+  <a href="https://github.com/official-knightly/Veloce-MC">Source code</a> ·
+  <a href="https://github.com/official-knightly/Veloce-MC/releases/latest">Desktop releases</a> ·
+  <a href="https://github.com/official-knightly/Veloce-MC/issues">Report a problem</a>
 </p>
 
 ---
 
-## Downloads
+## What this branch contains
 
-Get desktop installers from the [GitHub Releases page](https://github.com/official-knightly/Veloce-MC/releases/latest).
+- Mobile-responsive layout work for the Veloce launcher interface.
+- The existing launcher UI and shared Minecraft launcher code.
+- Mobile-specific changes that are intentionally kept off `master`.
 
-| Platform | Package |
-| --- | --- |
-| Windows 10/11 (64-bit) | `.exe` installer |
-| macOS | `.dmg` disk image |
-| Linux | `.AppImage`, `.deb`, `.rpm` or portable archive, when included in the release |
+## Android APK status
 
-Choose the package for your operating system from the release assets. Do not install packages intended for a different operating system.
+**An Android APK is not available yet.**
 
-> **Android:** This branch currently contains the launcher's mobile-responsive interface work, not a complete native Android application. There is no verified APK yet. An APK must be built from a dedicated Android project; the Electron desktop installer cannot be repackaged as an Android APK.
+This branch does not currently contain a native Android application module, Gradle wrapper, Android manifest, or Android-specific implementation of the launcher's desktop services. The current mobile-responsive UI alone is not a complete Android app.
 
-## Features
+The Android build must be implemented and tested on this `mobile` branch. It needs a real Android application layer, lifecycle and navigation handling, storage and permission integration, and working connections to the launcher services. A desktop Electron `.exe` or a browser-only wrapper is not an Android launcher and must not be presented as one.
 
-- **Minecraft versions:** Download and manage Minecraft versions and required files.
-- **Mod loaders:** Install supported Forge, Fabric, Quilt, and OptiFine versions.
-- **Multiple instances:** Keep game versions, mods, and launch settings separate.
-- **Mod management:** Browse and install content from CurseForge and Modrinth.
-- **Modpacks:** Import and export supported CurseForge and Modrinth modpacks.
-- **Accounts:** Use supported Minecraft authentication providers, including Microsoft sign-in.
-- **Player skins:** Import a skin image from your device and manage it in the launcher. Applying a skin to an online profile requires a supported, authenticated account.
-- **Multiplayer:** Use the launcher's supported peer-to-peer features.
-- **Desktop support:** Windows, macOS, and Linux.
-- **Updates:** Check for launcher updates from within the app.
+When the Android app is ready, its APK should be published as a separate mobile-branch build/release. Android build files and APK releases do not belong on `master`.
 
-## Build from source
+## Desktop downloads
 
-### Requirements
+Windows, macOS, and Linux desktop installers are built from `master`, not from this branch. Use the [latest Veloce desktop release](https://github.com/official-knightly/Veloce-MC/releases/latest) for desktop packages.
 
-- Node.js 22.16.0 or newer
-- pnpm 11.10.0
-- Git
+## Development
 
-### Install dependencies
+The repository uses Node.js and pnpm for the existing launcher workspace.
 
 ```bash
-git clone https://github.com/official-knightly/Veloce-MC.git
+git clone --branch mobile https://github.com/official-knightly/Veloce-MC.git
 cd Veloce-MC
 pnpm install
-```
-
-### Run the launcher in development
-
-```bash
 pnpm dev:main
 ```
 
-### Build the desktop launcher
+The desktop development command does not produce an Android APK. Android builds will use the dedicated Android project and Gradle workflow once that project is implemented.
 
-```bash
-pnpm build
-```
+## Branch separation
 
-See the repository's workflow files for the automated desktop packaging process.
+- `master`: Windows `.exe`, macOS `.dmg`, and Linux desktop packages.
+- `mobile`: mobile-responsive UI and the future native Android app/APK.
 
-## Mobile branch
-
-The `mobile` branch is kept separate from `master` so mobile-specific work does not overwrite the desktop branch. Its responsive layout changes should be preserved when syncing future desktop fixes.
-
-A native Android release still needs an Android application module, Android lifecycle/navigation and permissions integration, and a tested Gradle build. Until that work is complete and the APK is produced by CI, this repository does not offer an Android download.
-
-## Contributing
-
-Please open an [issue](https://github.com/official-knightly/Veloce-MC/issues) for bugs or feature requests. Pull requests should describe the changes and include relevant build or test results.
+Keep mobile-specific layout changes on `mobile`. Do not merge this branch into `master` just to publish an Android build.
 
 ## License
 
