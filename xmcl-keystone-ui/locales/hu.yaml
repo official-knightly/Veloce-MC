@@ -1,0 +1,3705 @@
+AppAddInstanceDialog:
+  choiceTitle: Több profil észlelve. Válassz egyet az importáláshoz.
+  createTitle: Játék létrehozása
+  serverTitle: Add meg a kiszolgáló címét
+AppShareInstanceDialog:
+  editScopeDescription: Válaszd ki azokat a fájlokat, amelyeket a társak letölthetnek, miután felfedezték ezt a LAN-on futó játékot.
+  editScopeTitle: Megosztási kör szerkesztése
+  instanceToShare: Futó játék
+  alterDownloadDescription: |-
+    Ha nem akarja elrontani az aktuális példányt.
+    Létrehozhat egy új példányt a partner konfigurációjából is.
+    Példány létrehozásához kattintson az alábbi gombra.
+  baseInfo: Alapvető beállítások
+  description: Miután megosztottad a profilt, más helyről is letöltheted ezeket a fájlokat az alábbi módon a számítógépeden keresztül.
+  downloadDescription: |-
+    Kérjük, ellenőrizze a társától kapott fájlokat.
+    Válassza ki a letölteni kívánt fájlt.
+    Az aktuális példányba kerül: {name}.
+  downloadNotifyTitle: Példány letöltése {user}-től
+  downloadTitle: Fájlok letöltése más társaidtól
+  filesToDownload: Letölteni kívánt fájlok kiválasztása
+  filesToShare: Megosztani kívánt fájlok kiválasztása
+  share: Megosztás
+  shareTitle: Játék fájlok megosztása másokkal
+BaseSettingGeneral:
+  title: Általános
+HomeJavaIssueDialog:
+  incompatibleJava: Nem kompatibilis Java
+  incompatibleJavaHint: A kiválaszottt Java valószínűleg nem lesz jó a Minecrafthoz!
+  missingJava: Hiányzik a Java
+  missingJavaHint: 'A Launcher nem érzékel semmilyen java-t a számítógépen. Megteheted:'
+  optionSwitch:
+    name: Átállítás {version}-re
+HomeLaunchMultiInstanceDialog:
+  confirm: Igen, indítás
+  description: A Minecraftot többször indítod el. Biztos vagy benne?
+  title: Többszörös indítás
+SettingMigrationDialog:
+  selectRootDirectory: Gyökérkönyvtár kiválasztása
+ago:
+  day: '{duration} napja | {duration} napja'
+  hour: '{duration} órája | {duration} órája'
+  minute: '{duration} perce | {duration} perce'
+  second: '{duration} másodperce | {duration} másodperce'
+askAICrash:
+  copyPrompt: Másolja a felszólítást, hogy megkérdezze az AI -t
+  description: |-
+    Hagyja, hogy az AI segítsen megérteni a játék összeomlását!
+    Kövesse az alábbi utasításokat, hogy megkérdezze az AI -t a játék összeomlásáról!
+  selectPlatform: Nyisson meg egy AI platformot, és illessze be az éppen lemásolt promptot.
+  agentNotConfigured: Adj hozzá egy MI-szolgáltatót és API-kulcsot a Beállításokban, hogy a beépített asszisztens elemezhesse és megoldhassa a problémát.
+  askAgent: Diagnosztizálás a beépített MI-asszisztenssel
+  orExternal: vagy használj külső MI-t
+  setupAgent: MI-asszisztens beállítása
+authProfileAddedNotification: Belépési profil {name} hozzáadva
+bedrock:
+  installBedrockVersion: Downloading Bedrock {version}
+  versionsTitle: Version manager
+  versionsHint: Download multiple Bedrock versions from Microsoft's servers and switch between them. Windows can register only one version at a time.
+  versionsError: Failed to load the version list. Check your network and try again.
+  channel: Channel
+  channelRelease: Release
+  channelBeta: Beta
+  channelPreview: Preview
+  active: Active
+  play: Play
+  download: Download
+  installedTag: Installed
+  developerModeRequired: Registering a downloaded version requires Windows Developer Mode.
+  enableDeveloperMode: Enable Developer Mode
+  enableDeveloperModeFailed: Failed to enable Developer Mode
+  downloadFailed: Failed to download Bedrock {version}
+  launchFailed: Failed to launch this Bedrock version
+  removeFailed: Failed to remove Bedrock {version}
+  description: A Minecraft Bedrock Edition a Microsoft Store-on keresztül telepíthető és indítható. Microsoft-fiókoddal rendelkezned kell Bedrock licenccel.
+  install: Beszerzés a Microsoft Store-ból
+  installFailed: Nem sikerült megnyitni a Microsoft Store-t
+  installed: 'Telepítve: {version}'
+  launchHint: Használd az Indítás gombot a Bedrock Edition megnyitásához.
+  licenseRequired: Jelentkezz be egy Minecrafttal rendelkező Microsoft-fiókkal a Bedrock telepítéséhez és futtatásához.
+  refresh: Frissítés
+backup:
+  title: Biztonsági mentés és visszaállítás
+  description: Beállítások, gyűjtemények, témák és játékpéldányok biztonsági mentése és visszaállítása
+  launcherData: Indító adatai
+  includeSettingsTitle: Indító beállításai
+  includeSettingsHint: Általános beállítások, nyelv, fejlesztői mód és megjelenés
+  includeCollectionsTitle: Mentett gyűjtemények
+  includeCollectionsHint: Az indító által kezelt mod- és erőforrás-gyűjtemények
+  includeThemesTitle: Egyéni témák és média
+  includeThemesHint: Témaszínek, egyéni CSS-stílusok és háttérmédia
+  instances: Példányok
+  selectAll: Összes kijelölése
+  deselectAll: Kijelölés megszüntetése
+  instanceDataOptions: Példányadatok beállításai
+  includeConfigs: Konfigurációk és beállítások
+  includeSaves: Mentések (Világok)
+  includeResourcePacks: Erőforráscsomagok
+  includeShaderPacks: Shader csomagok
+  modsMode: Modok
+  modsFull: Teljes fájlok (.jar)
+  modsListOnly: Csak modlista (könnyített)
+  modsNone: Modok kihagyása
+  noInstancesFound: Nem található példány az indítóban.
+  excludeLibrariesNotice: Az alapvető könyvtárak, Minecraft-elemek és ideiglenes gyorsítótárak automatikusan kimaradnak a tömörség érdekében.
+  create: Mentés létrehozása
+  createTitle: XMCL biztonsági mentés létrehozása
+  saveDialogTitle: XMCL biztonsági mentés mentése
+  fileFilterName: XMCL biztonsági mentés (*.xmclbackup, *.zip)
+  createError: Nem sikerült létrehozni a biztonsági mentést
+  loadManifestError: Nem sikerült beolvasni a biztonsági mentést
+  restore: Visszaállítás
+  restoreTitle: Visszaállítás biztonsági mentésből
+  preparing: Előkészítés...
+  workingTitle: Biztonsági mentés létrehozása...
+  restoringTitle: Visszaállítás biztonsági mentésből...
+  elapsedTime: Eltelt idő
+  remainingTime: Becsült hátralévő idő
+  calculatingRemaining: Számítás...
+  lessThanMinute: < 1 perc
+  itemsProgress: '{current}/{total}'
+  savesCategory: Világok
+  modsCategory: Modok
+  resourcePacksCategory: Erőforráscsomagok
+  shaderPacksCategory: Shaderek
+  configsCategory: Konfigurációk
+  activityLog: Tevékenységnapló
+  copyLog: Napló másolása
+  copiedLog: Napló a vágólapra másolva
+  openFolder: Megjelenítés mappában
+  done: Kész
+  backupDone: Biztonsági mentés kész!
+  backupDoneHint: A biztonsági mentés elkészült és ellenőrizve lett.
+  restoreDone: Visszaállítás kész!
+  restoreDoneHint: Minden kiválasztott adat és példány sikeresen visszaállítva.
+  timeTaken: 'Időtartam: {time}'
+  destinationFile: 'Mentve ide: {path}'
+  stagePreparing: Előkészítés
+  stageSettings: Indító beállításai
+  stageCollections: Mentett gyűjtemények
+  stageThemes: Témák és média
+  stageInstances: Játékpéldányok
+  stageCompressing: Archívum tömörítése
+  stageComplete: Befejezve
+  stageLabel: 'Szakasz: {stage}'
+  searchInstancesPlaceholder: Példányok keresése név vagy verzió alapján...
+  selectBackupFilePrompt: Válasszon biztonsági mentést a visszaállításhoz
+  selectBackupFileDescription: Válasszon egy .xmclbackup vagy .zip fájlt az XMCL adataival.
+  selectFile: Fájl kiválasztása
+  selectBackupFileTitle: XMCL biztonsági mentés megnyitása
+  createdOn: 'Létrehozva: {date}'
+  changeFile: Fájl módosítása
+  dataToRestore: Visszaállítandó adatok
+  restoreSettings: Beállítások visszaállítása
+  restoreSettingsHint: Jelenlegi beállítások felülírása a biztonsági mentéssel
+  restoreCollections: Gyűjtemények visszaállítása
+  restoreCollectionsHint: Mentett gyűjtemények importálása és összefésülése
+  restoreThemes: Témák és média visszaállítása
+  restoreThemesHint: Témák, egyéni CSS és háttérmédia újratelepítése
+  noLauncherDataInBackup: Nem találhatók beállítások vagy témák ebben a mentésben.
+  conflictStrategyTitle: Példánynév-ütközések kezelése
+  conflictRename: Meglévő megtartása és a visszaállított átnevezése (pl. name-restored)
+  conflictOverwrite: Meglévő példányfájlok felülírása
+  conflictSkip: Már létező példányok kihagyása
+  restoreError: Nem sikerült visszaállítani a biztonsági mentést
+  restorePartialTitle: Restore Completed with Warnings
+  restorePartialHint: Some components or instances could not be restored. Check the activity log for details.
+  restoreFailedCategory: Failed to restore {category}
+  instancesSkipped: Skipped {count} already existing instance(s)
+  instancesFailed: Failed to restore {count} instance(s)
+  createBackupTitle: Biztonsági mentés létrehozása
+  createBackupDescription: Mentse el az indító beállításait, gyűjteményeit, témáit és példányait egyetlen hordozható fájlba.
+  restoreBackupTitle: Biztonsági mentés visszaállítása
+  restoreBackupDescription: Állítsa vissza a beállításokat, témákat, gyűjteményeket vagy példányokat egy korábbi mentésből.
+  portableArchiveNoticeTitle: Hordozható egyfájlos mentések
+  portableArchiveNoticeDescription: A mentések egyetlen .xmclbackup fájlként kerülnek mentésre, így könnyen másolhatók USB-re vagy felhőbe.
+  autoBackupTitle: Háttérbeli automatikus mentés
+  autoBackupDescription: Egy vagy több kiválasztott példány automatikus biztonsági mentése a háttérben ütemezés szerint
+  autoBackupStatusRunning: Mentés folyamatban...
+  autoBackupStatusEnabled: Aktív
+  autoBackupStatusDisabled: Kikapcsolva
+  autoBackupRunNow: Futtatás most
+  autoBackupLastRun: Utolsó automatikus mentés
+  autoBackupNeverRun: Soha
+  selectedCount: '{selected} / {total} kiválasztva'
+  autoBackupSelectInstances: Automatikusan mentendő példányok (válasszon egyet vagy többet)
+  searchInstances: Példányok keresése...
+  autoBackupInterval: Mentési gyakoriság
+  autoBackupRetention: Mentések megtartása
+  autoBackupDestination: Automatikus mentések mappája
+  browse: Tallózás
+  autoBackupContentLabel: Háttérmentésbe foglalandó tartalom
+  instanceSaves: Világok és mentések
+  instanceConfigs: Konfigurációk és beállítások
+  instanceMods: Modok
+  instanceResourcePacks: Erőforráscsomagok
+  instanceShaderPacks: Shader csomagok
+  launcherSettings: Indító beállításai
+  autoBackupHistoryTitle: Legutóbbi automatikus mentések
+  autoBackupError: Az automatikus mentés sikertelen
+  interval30m: 30 percenként
+  interval1h: Óránként
+  interval2h: 2 óránként
+  interval4h: 4 óránként
+  interval6h: 6 óránként
+  interval12h: 12 óránként
+  interval24h: 24 óránként
+  keepCount: Utolsó {count} mentés megtartása
+baseSetting:
+  title: Alapbeállítások
+  info:
+    address: Cím
+    changes: Módosítások
+    custom: Egyéni
+    disabled: Letiltva
+    enabled: Engedélyezve
+    exportFormats: Exportálási formátumok
+    inherited: Örökölt
+    modLoader: Modbetöltő
+    notConfigured: Nincs beállítva
+    notSet: Nincs megadva
+    projectId: Projekt azonosító
+    running: Fut
+    saved: Mentve
+    status: Állapot
+    stopped: Leállítva
+    vanilla: Vanilla
+    offline: Offline archívum
+browseApp:
+  createShortcut: Parancsikon létrehozása
+  default: ALAPÉRTELMEZETT
+  delete: Törlés
+  launch: Indítás és beállítás alapértelmezettnek
+browseApps: Az indítóprogram felhasználói felületének megtekintése
+color: Szín
+confirm: Indítás
+copyClipboard:
+  success: Másolás vágólapra
+create: Létrehozás
+curseforge:
+  favorites: Kedvencek
+  category: Kategória
+  createdDate: Létrehozás dátuma
+  lastUpdate: Legutóbbi frissítés dátuma
+  releasedDate: Kiadás dátuma
+curseforgeCategory:
+  API and Library: API-k és könyvtárak
+  Addons: Kiegészítők
+  Adventure: Kaland
+  Adventure and RPG: Kaland és RPG
+  Animated: Animation
+  Armor, Tools, and Weapons: Páncélok, szerszámok és fegyverek
+  Combat / PvP: Versenyek/PVP
+  Cosmetic: Megjelenés/dekoráció
+  Creation: Kreatív mód
+  Data Packs: Adatcsomag
+  Education: Oktatás
+  Exploration: Felderítés
+  Extra Large: Nagy méret
+  FTB Official Pack: Hivatalos FTB csomag
+  Fabric: Fabric
+  FancyMenu: FancyMenu
+  Font Packs: Betűtípusok
+  Food: Élelmiszer
+  Game Map: Játék kártyák
+  Hardcore: Hardcore
+  MCreator: MCreator
+  Magic: Magic
+  Map Based: A térkép alapján
+  Map and Information: Térképek és információk
+  Medieval: Középkor
+  Mini Game: Mini-játékok
+  Miscellaneous: Vegyes
+  Mod Support: Mod támogatás
+  Modded World: Mod világokhoz
+  Modern: Modern
+  Multiplayer: Többjátékos
+  Parkour: Parkour
+  Photo Realistic: Realisztikus fotó
+  Puzzle: Rejtvények
+  QoL: QoL
+  Quests: Küldetések
+  Redstone: Redstone
+  Sci-Fi: Sci-Fi
+  Server Utility: Szerver eszköz
+  Skyblock: SkyBlock
+  Small / Light: Kis méretű
+  Steampunk: Steampunk
+  Storage: Tárolás
+  Survival: Túlélés
+  Tech: Technológia
+  Technology: Technológia
+  Traditional: Hagyományos
+  Twitch Integration: Twitch integráció
+  Utility & QoL: Segédprogram és QoL
+  Vanilla+: Vanilla+
+  World Gen: Világgenerátor
+dataMigration:
+  apply: Migrálás indítása
+  placeholder: Kérlek kattints ide a könyvtár kiválasztásához
+  setRootCause: Elveszíted az adataidat (világok, erőforráscsomagok, modok), ha bezárod a launchert a migrálás során!
+  setRootDescription: Ez megváltoztatja a launcher tárolási helyét.
+  setRootTitle: Tárolási hely módosítása
+  unknownError: Ismeretlen hiba! Kérlek próbáld újra, vagy lépj kapcsolatba a fejlesztővel!
+  waitReload: Adatok migrálása... Kérlek, ne zárd be a launchert, különben elveszíted az adataidat.
+delete:
+  name: Törlöd {name}
+  'no': Nem
+  'yes': Törlés
+dependencies:
+  dependents: Ettől a modtól függő modok
+  embedded: Beépített
+  incompatible: Inkompatibilis
+  name: Szükségletek
+  optional: Opcionális
+  required: Szükséges
+diagnosis:
+  badInstall:
+    message: Kattints a gombra, hogy megpróbáld újratelepíteni ezt a verziót.
+    name: Rossz telepítés a {version}
+  corruptedAssets:
+    message: A Launcher telepíti az eszközöket a számodra
+    name: 'Sérült elem: {name} | Sérült elem {name} | {count} elem sérült'
+  corruptedAssetsIndex:
+    message: A launcher letölti a fájlok indexeit számodra
+    name: A {version} eszközindexű fájlja sérült.
+  corruptedLibraries:
+    message: A launcher telepíti a könyvtárakat
+    name: 'Sérült könyvtár: {name} | Sérült könyvtár {name} | {count} elem könyvtár'
+  corruptedVersionJar:
+    message: Kattints erre a verzióra a telepítéshez
+    name: A Minecraft %{version} sérült jar verziója.
+  incompatibleJava:
+    name: A java verzió {javaVersion} nem felel meg a {version}-nak!
+  instanceFiles:
+    description: A példány telepítése {counts} fájlt tartalmaz.
+    title: Befejezetlen példány
+  invalidJava:
+    name: Érvénytelen java hely.
+  missingJava:
+    message: Kattints a probléma megoldásához
+    name: Nem található a Java a Minecraft indításához!
+  missingLibraries:
+    message: A Launcher telepíti neked a könyvtárakat
+    name: Hiányzó {name} könyvtár | Hiányzó {name} könyvtár | Hiányzó {count} könyvtár | Hiányzó {count} Könyvtár
+  missingVersion:
+    message: Kattints erre a verzióra a telepítéshez
+    name: A {version} verzió nincs telepítve!
+  unresolvedFiles:
+    description: '{count} fájlt nem sikerült feloldani a telepítés során | {count} fájlt nem sikerült feloldani a telepítés során'
+    title: Feloldatlan fájlok
+  unzipFileNotFound:
+    description: Nem található {file}
+    title: A modpack fájl nem található
+difficulty:
+  easy: Könnyű
+  hard: Nehéz
+  normal: Normál
+  peaceful: Békés
+disk:
+  available: Elérhető
+  used: Használva
+downloadCount: '{count} letöltés'
+downloadUpdate:
+  name: 'Frissítés letöltése: {version}'
+duration:
+  day: '{duration} nap | {duration} nap'
+  hour: '{duration} óra | {duration} óra'
+  minute: '{duration} perc | {duration} perc'
+  second: '{duration} másodperc | {duration} másodperc'
+env:
+  select:
+    all: Mindet kiválaszt
+    fit: Válassza az Illesztés lehetőséget
+    none: Válassza a Nincs lehetőséget
+errors:
+  BadForgeInstallerJarError: Nem tudja elemezni a forge telepítő jar fájlt. Lehet, hogy a forge új kiterjesztéssel rendelkezik? Lépj kapcsolatba a fejlesztőkkel, ha ez a probléma továbbra is fennáll.
+  BadInstanceType: 'Nem érvényes példány: {type}'
+  BodyTimeoutError: HTTP test időtúllépés
+  ChecksumNotMatchError: Az ellenőrző összeg nem egyezik! Várható {expect}. Tényleges {actual}.
+  ConnectTimeoutError: A szerverhez való kapcsolódás időtúllépése.
+  DNSNotFoundError: DNS keresési hiba
+  DatabaseNotOpened: Az adatbázis nincs megnyitva! Az Launcher nem működik megfelelően! Kérlek, válassz egy olyan adatkönyvtárat, amelyhez az Launcher hozzáférhet. Megpróbálhatod visszaállítani az adatgyökeret a beállítások oldalon.
+  DiskIsFull: |-
+    A lemezed tele van!
+    Nem írhat semmit a lemezre!
+    Lehet, hogy minden funkció nem funkcionális!
+  DownloadAggregateError: A fájl letöltése sikertelen.
+  DownloadFileSystemError: Hiba a letöltési fájl elérési útvonalának megadásakor. Kérlek, győződj meg róla, hogy az Launchernej van írási jogosultsága.
+  HeadersTimeoutError: HTTP Fejléc időtúllépés
+  NotFoundError: 404 Nem található
+  SocketError: Kiszolgálói foglalathiba
+  bedrockUnsupportedPlatform: A Minecraft Bedrock Edition csak Windows rendszeren támogatott.
+  bedrockNotInstalled: A Minecraft Bedrock Edition nincs telepítve.
+  bedrockLaunchFailed: Nem sikerült elindítani a Minecraft Bedrock Editiont.
+  bedrockInstallFailed: Nem sikerült elindítani a Minecraft Bedrock Edition telepítését.
+  CorruptedResourceMetadata: Sérült metaadatokat észleltünk és töröltünk {count} erőforrásnál. A fájlok továbbra is működnek, de a Modrinth/CurseForge hozzárendelés elveszett, és automatikusan újra fel lesz ismerve.
+  InstallInstructionFailed:
+    body: '{name}: {message}'
+    title: Nem sikerült telepíteni a Minecraft fájlokat
+  InstallNetworkError:
+    body: Hálózati hiba szakította meg a telepítést. Ellenőrizd az internetkapcsolatot vagy a proxyt, majd próbáld újra.
+    title: Nem sikerült letölteni a Minecraft fájlokat
+  InstallPermissionDenied:
+    body: A víruskereső vagy a mappa jogosultságai blokkolták a telepítést. Add hozzá az indítót a víruskereső kivételeihez, vagy válassz másik mappát a beállításokban.
+    title: Nincs írási jogosultság az indító könyvtárához
+  bedrockDownloadUrlUnavailable: Ez a Bedrock verzió nem érhető el a jelenlegi Microsoft-fiókkal. A béta és preview verziókhoz be kell lépni a Minecraft béta programba.
+  bedrockDeveloperModeRequired: Windows Fejlesztői mód szükséges a Bedrock verzió regisztrálásához.
+  bedrockRegisterFailed: Nem sikerült regisztrálni ezt a Bedrock verziót a Windowsban.
+  bedrockVersionNotFound: Ez a Bedrock verzió nincs helyileg telepítve.
+  InstallBackendUnresponsive:
+    body: Az indító háttérfolyamata nem válaszol, ezért a telepítés megszakadt. Kérjük, zárd be teljesen és indítsd újra az alkalmazást.
+    title: Az indító nem válaszol
+eula:
+  body: A jelölőnégyzet bejelölésével jelzi, hogy beleegyezik a Minecraft {eula}-be.
+exception:
+  http: A {url} HTTP-kérés sikertelen. Állapotkód {statusCode}. {code}. Kérlek, próbáld meg újra, vagy ellenőrizd a hálózatodat. Ha ez a hiba továbbra is fennáll, kérlek küldj jelentést a fejlesztői csapatnak.
+extensions:
+  mrpack: Modrinth modcsomag
+  zip: Zip Fájl
+fabricVersion:
+  disable: Fabric letiltása
+  empty: Nincs Fabric verzió ehhez a Minecraft {version}-hoz
+  showSnapshot: Pillanatkép megjelenítése
+  stable: Stabil
+  unstable: Instabil
+command:
+  instance:
+    launch:
+      title: Példány indítása
+      description: Minecraft példány indítása
+    create:
+      title: Példány létrehozása
+      description: Új példány létrehozása
+    delete:
+      title: Példány törlése
+      description: Meglévő példány törlése
+  user:
+    login:
+      title: Felhasználó bejelentkezése
+      description: Bejelentkezés a fiókba
+    refresh:
+      title: Felhasználó frissítése
+      description: Felhasználói munkamenet frissítése
+commandPalette:
+  placeholder: Parancsok, példányok, modok keresése…
+  commands: Parancsok
+  instances: Példányok
+  modrinth: Modrinth
+  recent: Legutóbbi
+  open: Gyors művelet
+  openHint: Parancspaletta megnyitása ({shortcut})
+  empty: Írj a kereséshez.
+  noResults: Nincs találat.
+  searching: Keresés…
+  hintNavigate: Navigálás
+  hintInvoke: Végrehajtás
+  hintEnter: Belépés
+  hintBack: Vissza
+  hintClose: Bezárás
+  hintAskAgent: Kérdezd az Asszisztenst
+feedback:
+  channel: Csatornák
+  description: Találtam egy hibát, vagy szeretnék javasolni valamit
+  discord: Discord
+  discordDescription: Csatlakozz Discordra
+  discordJoin: Csatlakozás
+  generateReport: Jelentés generálása
+  generateSaveAs: Jelentés mentése ide
+  github: Github problémák
+  githubDescription: Nyiss egy Github problémát, hogy elmondd a gondolatodat
+  githubOpenIssue: Github
+  hint: Kattints a gombra a jelentés létrehozásához és a fejlesztői csapat eléréséhez. A jelentés tartalmazza az eszközadatokat, beleértve az operációs rendszer típusát, verzióját, felhasználónevedet stb.
+  kook: Kook
+  kookDescription: Kook egy alternatív app a Discordra Kínai felhasználóknak
+  name: Visszajelzés
+  qq: QQ Csoport
+  qqDescription: 'Lépj be a visszajelző QQ-csoportba, és beszélgess közvetlenül a készítőkkel. Csoport száma: {number}'
+  qqEnterGroup: Csatlakozás
+  reddit: Reddit
+  redditDescription: Csatlakozz az r/XMCL Reddit közösséghez
+fileDetail:
+  fileSize: Fájl méret
+  filesize: Fájl mérete
+  hash: Hash
+filterLocalOnly: Csak a telepített megjelenítés
+forgeVersion:
+  disable: Forge kikapcsolása
+  empty: Nincs Forge verzió ehhez a Minecraft {version}-hoz
+  latest: Legújabb
+  recommended: Ajánlott
+gameType:
+  adventure: Kaland mód
+  creative: Kreatív mód
+  spectator: Szemlélő mód
+  survival: Túlélő mód
+help: Súgó
+home: Kezdőlap
+import: Importálás
+importModpack:
+  fromFileSubtitle: Válassz egy .zip vagy .mrpack fájlt
+  fromUrl: Hivatkozásból / URL-ből...
+  fromUrlSubtitle: Modcsomag telepítése URL-ről
+  fromUrlDescription: 'Írd be vagy illeszd be a modcsomag URL-jét:'
+  invalidUrl: Adj meg egy érvényes URL-t (http:// vagy https://)
+  selectVersion: Modcsomagverzió kiválasztása
+  selectVersionDescription: 'Válaszd ki a(z) {name} telepítendő verzióját:'
+  pmcProtected: A Planet Minecraftot a Cloudflare védi. Másold ki az oldalról a közvetlen letöltési vagy tükörhivatkozást.
+  netdiskTitle: Letöltés felhőtárhelyről
+  netdiskDescription: Ez a modcsomagverzió külső felhőtárhelyen található. Kattints alább a letöltési oldal böngészőben való megnyitásához, majd húzd a letöltött .zip vagy .mrpack fájlt az XMCL-be.
+  openNetdisk: Felhőtárhely megnyitása
+  netdiskOpened: A felhőtárhely hivatkozása megnyílt a böngészőben, és a vágólapra lett másolva.
+  noReleasesFound: Nem található .mrpack vagy .zip modcsomagkiadás ebben a tárolóban.
+  name: Modpack importálása
+installAssets:
+  asset: Telepítsen {count} eszközt
+  assetIndex: Elem indexfájl ellenőrzése
+  name: Elemek telepítése
+installAuthlibInjector: Authlib-injector telepítése
+installCurseforgeFile: CurseForge fájl telepítése
+installFabric:
+  name: Fabric telepítése
+installForge:
+  downloadInstaller: Telepítő letöltése
+  name: Forge telepítése
+  postProcessing: Utófeldolgozás
+installInstance:
+  file: Példányfájl frissítése {file}
+  link: Fájlok másolása vagy összekapcsolása {count}
+  name: Példány frissítése
+  resolve: Példány konfiguráció feloldása
+  unzip: '{count} fájlok kicsomagolása'
+installJre:
+  decompress: JRE fájlok dekompresszálása mappába
+  download: Tömörített JRE fájl letöltése
+  name: Java Runtime Library telepítése
+installLabyMod:
+  name: LabyMod telepítése
+installLibraries:
+  library: Könyvtár telepítése
+  name: Könyvtárak telepítése
+installModrinthFile:
+  name: Modrinth telepítése
+installOptifine:
+  download: Optifine Universal letöltése
+  name: Optifine telepítése
+installVersion:
+  jar: Verzió Jar telepítése
+  json: Verzió Json telepítése
+  name: Minecraft kliens telepítése {version}
+instance:
+  changeIcon: Ikon módosítása
+  contents: Tartalom
+  current: Jelenlegi példány
+  delete: Játék törlése
+  deleteFailed: Nem sikerült törölni a példányt
+  deleteFailedPermission: Más program foglalta el a fájlt
+  deleteFile: Példányfájlok törlése
+  deleteHint: A példányadatok örökre lekerülnek a lemezről. Biztos vagy benne, hogy ezt akarod csinálni?
+  duplicate: Duplikált játék
+  duplicatedName: Duplikált név
+  fileApi: A szinkronizáló fájlkiszolgáló API url címe
+  fileApiHint: Az url a példányfájlok szinkronizálásához egy távoli konfigurációs kiszolgálóról.
+  fullscreen: Teljes képernyő
+  height: Magasság
+  hideCard: Kártya elrejtése
+  moveToTop: Áthelyezés legfelülre
+  icon: Profil ikon
+  iconHint: Az ikon lehet fájl vagy internetes URL-hivatkozás.
+  iconUrl: Ikon Url
+  installModpack: Frissítse a példányt a ModPack -től
+  lastPlayed: Utoljára játszott
+  launchArguments: Indítási argumentumok Előnézet
+  launchServer: Indítsa el a localhost szervert
+  linkFileDesc: |-
+    Ez felülírja a helyi {file} példányt a globális {file} értékkel.
+    Biztosan linkeled?
+  linkFileTitle: Biztosan linkeli a(z) {file} fájlt?
+  mcOptions: Minecraft beállítások
+  mcOptionsHint: Kiegészítő Minecraft indítási beállítások
+  name: Profil név
+  nameHint: A játék azonosítására használt név
+  nameNoCyrillic: A név nem tartalmazhat cirill karaktereket
+  neverPlayed: Soha nem játszott
+  openCrashReportFolder: Összeomlási jelentések mapppa megnyitása
+  openLogFolder: Napló mappa megnyitása
+  playtime: Játékidő
+  preExecCommand: Indítás előtti parancs
+  preExecCommandHint: A Minecraft elindítása előtt végrehajtandó parancs
+  prependCommand: Parancs elé fűzni
+  prependCommandHint: Ez a parancs az összes indítási parancs elé kerül
+  requireName: A név megadása kötelező
+  resolution: Ablakfelbontás
+  resolutionPreset: Felbontás
+  showHiddenCards: Rejtett kártyák megjelenítése
+  showInstance: Játék mappa megjelenítése
+  updates: Frissítések
+  useSharedOptions: Használja a megosztott játékbeállításokat
+  useSharedOptionsDesc: Ezzel összekapcsolja az options.txt fájlt egy több példányban megosztott fájllal
+  useSharedServersList: Használja a megosztott szerverek listáját
+  useSharedServersListDesc: Ez összekapcsolja a servers.da fájlt egy megosztott fájllal a példányok között
+  vmOptions: JVM Beállítások
+  vmOptionsHint: Extra argumentumok átadása a JVM-nek
+  vmVar: Környezeti változók
+  vmVarHint: Kattintson a gombra környezeti változók hozzáadásához
+  width: Szélesség
+  envVarKey: Kulcs
+  envVarValue: Érték
+  envVarKeyPlaceholder: MY_VAR
+  envVarValuePlaceholder: érték
+  fileApiPlaceholder: Add meg itt a távoli szinkronizáció URL-jét, ha meg szeretnéd tartani az erőforrás-szinkronizálást
+  deleteHintBedrock: A Minecraft Bedrock Edition és annak minden adata véglegesen törlődik a számítógépről. Biztos vagy benne?
+  monitor: Teljes képernyős monitor
+  monitorDefault: Alapértelmezett (fő monitor)
+  monitorNumber: '{number}. monitor'
+  monitorPrimary: Elsődleges
+  nameInvalidChars: 'A név nem tartalmazhatja a következő karaktereket: < > : " / \ | ? *'
+  namePathTraversal: A név nem tartalmazhat útvonal-navigációt ("..")
+  nameReservedName: Ez a név a rendszer által fenntartott, nem használható
+  nameTrailingDotOrSpace: A név nem végződhet ponttal vagy szóközzel
+  nameWhitespaceOnly: A név nem állhat csak szóközökből vagy pontokból
+instanceAge:
+  older: Régebbi
+  threeDay: Három napon belül
+  today: Ma
+instanceAutoGroup:
+  title: 'Automatikus mappákba rendezés'
+  subtitle: 'Válassza ki a példányok elrendezését az oldalsávon és az «Enyém» nézetben'
+  autoRouteTitle: 'Új példányok automatikus rendezése létrehozáskor / letöltéskor'
+  autoRouteDescription: 'Az újonnan importált vagy letöltött modcsomagok automatikusan a megfelelő mappába kerülnek.'
+  strategySection: 'Csoportosítási stratégia'
+  byModloader: 'Modbetöltő szerint'
+  byModloaderDescription: 'Példányok csoportosítása Forge, Fabric, NeoForge, Quilt, Vanilla és Bedrock szerint.'
+  byVersion: 'Minecraft verzió szerint'
+  byVersionDescription: 'Példányok csoportosítása kiadási generáció szerint, a legújabbakkal elöl.'
+  bySource: 'Platform és forrás szerint'
+  bySourceDescription: 'Példányok csoportosítása Modrinth, CurseForge, FTB, Szerverek vagy Egyéni szerint.'
+  active: 'Aktív'
+  ungroupAll: 'Összes szétbontása'
+  sortAllNow: 'Összes rendezése most'
+
+instanceDiscover:
+  gameFolder: Fedezzen fel {count} játékmappát
+  instanceFolder: '{count} példányt találtunk'
+instanceFileOperation:
+  add: Új
+  backup-add: Felülírás (Mentés)
+  backup-remove: Törlés (Mentés)
+  keep: Megtartás
+  remove: Eltávolítás
+instanceInstallSkip:
+  ignore: Figyelmen kívül hagyni
+  skip: Kihagyás
+  title: Lehetséges sérült fájlforrás
+  warning: |-
+    Egyes fájlok többször is letöltődnek, ellenőrzőösszeg-egyeztetés nélkül.
+    Ennek oka lehet, hogy az eredeti ellenőrző összeg hibás.
+    Kérjük, ellenőrizze.
+    Ha megerősíti, hogy az aktuális fájlok érvényesek, kihagyhatja az érvényesítési ellenőrzést.
+instanceSetting:
+  disableAuthlibInjector: Az authlib injektor kikapcsolása
+  disableAuthlibInjectorDescription: Ha harmadik féltől származó kinézet rendszert használsz. Az authlib injector segíthet a skin megjelenítésében a játékban.
+  disableElyByAuthlib: Az ely.by authlib cseréjének kikapcsolása
+  disableElyByAuthlibDescription: Az Ely.by rendelkezik egy egyedi authlib cserével a kinézet univerzális megjelenítéséhez bármilyen szerveren.
+  fastLaunch: Gyors indítás
+  fastLaunchHint: Figyelmen kívül hagyja a felhasználói státuszt és a létező, nem javított problémákat
+  hideLauncher: A Launcher elrejtése indítás után
+  icon: Kép kiválasztása
+  showLog: Minecraft napló megnézése
+  showLogHint: Felugrik egy ablak a Minecraft naplójának streamelésére a játék elindulása után.
+  syncGameLanguage: Játék nyelvének szinkronizálása
+  syncGameLanguageDescription: Indításkor automatikusan szinkronizálja a Minecraft nyelvét az indító nyelvével
+instanceTemplate:
+  ftb: Ez egy FTB modcsomag
+  preview: Modcsomag előznézet
+instanceUpdate:
+  basic: Beállítás frissítése
+  files: Fájl frissítések
+  loaderChanged: |-
+    Ennek a példánynak a modloadere megváltozott.
+    A régi modloader {modloader}, az új modloader pedig {newModloader}.
+  summary: |-
+    Hozzáadja a {add} fájlokat.
+    Távolítsa el a {remove} fájlokat.
+    Tartsa a {keep} fájlokat.
+  title: Példány frissítése
+  update: Frissítés indítása
+  noFiles: Nincs fájlváltozás
+instances:
+  add: Játék létrehozása
+  addCurseForgeDescription: |-
+    Importálás a cursefor adatmappából.
+    Ki kell választania a curseforge gyökéradat-mappáját
+  addDescription: Új példány létrehozása az alapoktól
+  addMMCDescription: |-
+    Importálja a meglévő MultiMC példányt.
+    Ki kell választania az adatmappát a MultiMC-ből.
+  addModrinthDescription: |-
+    Importálja a meglévő Modrinth példányt.
+    Ki kell választania a Modrinth gyökér adatmappát.
+  addVanilla: Létrehozás vanilla-szerű Minecraftból
+  addVanillaDescription: Importálás a közös .minecraft mappából. Ez duplikálja az eredeti játékprofilt az XMCL-be.
+  fix: Javítás
+  folder: Mappa
+  folderSetting: Mappa beállításai
+  importFolderDescription: Minecraft importálása a Launcherbe
+  loadingFiles: Modcsomag fájlok betöltése
+  edition: Kiadás
+  editionJava: Java kiadás
+  editionBedrock: Bedrock kiadás
+  editionBedrockHint: A Bedrock kiadás a Microsoft Store alkalmazáson keresztül indul. Rendelkezned kell Bedrock licenccel. A modok, erőforráscsomagok és egyéb, csak Java alatt elérhető funkciók nem használhatók.
+  editionBedrockWindowsOnly: A Bedrock kiadás csak a Windows-változatban támogatott.
+  linkSharedFolders: Mappák megosztása példányok között
+  linkSharedFoldersHint: Hozza létre ezeket a mappákat az indító megosztott mappáira mutató hivatkozásként, hogy ez a példány megossza a tartalmukat az összes többi összekapcsolt példánnyal. Ez nem másolás — az egyik példányban végzett módosítások az összesben megjelennek. A be nem jelölt mappák a példány számára priváttak maradnak.
+  linkFailed: Nem sikerült a(z) {folder} mappát a megosztott mappához kapcsolni
+  addPrismDescription: Meglévő PrismLauncher-példány importálása.
+  instanceCount: '{count} példány'
+items:
+  count: '{count} elem'
+  total: '{total} összesen'
+java:
+  allocatedLong: Rendszer alapértelmezett java használata
+  allocatedShort: Automatikusan hozzárendelt
+  importedJava: Külső Java
+  importedJavaHint: Kézzel importálva fájlból
+  importFromFile: Java importálása fájlból
+  internalJava: Belső Java
+  internalJavaHint: Az XMCL telepítette
+  invalid: Érvénytelen Java hely
+  location: Java elhelyezkedése
+  maxMemory: Maximum memória
+  memory: Java memória
+  memoryAuto: Automatikus
+  memoryManual: Mannuális
+  memoryUnassigned: Nem használt
+  minMemory: Min Memória
+  name: Java
+  noMemory: Ne korlátozza a memória használatát
+  refresh: Helyi Java frissítése
+  systemMemory: 'Rendszermentes memória: {free} / {total}'
+  allocation: Lefoglalva
+  autoHint: A minimum a telepített modok számával nő; a maximum a rendelkezésre álló rendszermemóriát használja.
+  change: Módosítás
+  locationHint: Nincs Java kiválasztva — a rendszer alapértelmezettjét használja
+  openFolder: Java mappa megnyitása
+  presets: Előbeállítások
+javaUpdate:
+  title: Elérhető Java-frissítés
+  description: Elérhető a Java egy újabb verziója. Frissíted a játék indítása előtt?
+  currentVersion: Jelenlegi verzió
+  newVersion: Elérhető verzió
+  ok: Frissítés
+  later: Később
+labyMod:
+  disable: LabyMod letiltása
+  empty: A LabyMod nem támogatja a jelenlegi Minecraftot
+unauthenticatedWarning:
+  title: Nincs bejelentkezve
+  description: Egyik fiókba sem vagy bejelentkezve. A játék demó módban indul. A teljes funkcionalitáshoz jelentkezz be.
+  cancel: Mégse
+  login: Bejelentkezés
+  playAnyway: Indítás mindenképp
+launch:
+  cancel: Mégsem
+  createShortcut: Hozzon létre parancsikont
+  kill: Leállítás
+  killServer: Öld meg a Localhost szervert
+  launch: Indítás
+  launchAnyway: Indítsa el egyébként
+  launchAs: Indítás más felhasználóként
+  forceKill: Erőltetett kilépés
+  launchTo: Indítás ide
+launchBlocked:
+  launchBadVersion:
+    description: A verzió {version} json hibás. Talán telepítsd újra ezt a verziót?
+    title: Hibás JSON Verzió
+  launchGeneralException:
+    description: Néhány hiba miatt az indítás sikertelen volt.
+    title: Sikertelen indítás
+  launchInvalidJavaPath:
+    description: A kiválasztott java hiányzik vagy érvénytelen. Kérlek, válassz egy újat. <span class="highlight"> {javaPath} </span>
+    title: Érvénytelen Java elérési útvonal
+  launchJavaNoPermission:
+    description: A Launchernek nincs jogosultsága a java indításához<span class="highlight"> {javaPath} </span>. vagy módosítsd az engedélyt a java fájl vagy növeld a Launcher engedélyeit.
+    title: Nincs engedély az indításhoz
+  launchNoProperJava:
+    description: A játék indításához nem lehet megfelelő java-t kiválasztani. ({javaPath} ez érvénytelen?)
+    title: Nem található megfelelő java
+  launchNoVersionInstalled:
+    description: Nem lehet feloldani a verziót <span class="highlight">{version}</span> az indításhoz.
+    title: Nincs kiválasztott verzió
+  launchSpawnProcessFailed:
+    description: Kérlek ellenőrizd a java-t, vagy adj több engedélyt az Launchernek, és próbáld újra. Ha ez még mindig nem működik, kérlek, vedd fel a kapcsolatot a fejlesztőkkel.
+    title: A játékfolyamat nem indul el
+  unexpectedText: Ez váratlanul ért. A probléma enyhítése érdekében újraindíthatod a Launchert. Kérlek, vedd fel a kapcsolatot a készítővel, ha ez a probléma ismét előfordul.
+  launchLinuxDisplayUnavailable:
+    environmentMissing: Az XMCL nem tudta lekérni az X11 képernyőinformációkat az asztali munkamenetedből. Indítsd újra az XMCL-t terminálból, vagy jelentkezz ki és újra be.
+    noGraphicalSession: Az XMCL nem grafikus asztali munkamenetben fut. Indítsd el a grafikus felületből a játék megnyitása előtt.
+    sandboxDenied: Az alkalmazás homokozója nem éri el az X11-et. Engedélyezd az X11 socket elérését a Flatpak beállításokban, majd indítsd újra az XMCL-t.
+    title: X11 képernyő nem érhető el
+    xwaylandMissing: A Minecraftnak szüksége van az XWaylandre ebben a Wayland munkamenetben. Telepítsd a disztribúciód XWayland csomagját, majd jelentkezz be újra.
+    xwaylandNotRunning: Az XWayland telepítve van, de az X11 képernyőkiszolgáló nem fut. Engedélyezd az XWaylandet a kompozitor beállításaiban, majd jelentkezz be újra.
+launchFailed:
+  crash: A játék összeomlott!!
+  description: Nincs jelentést az összeomlásról. Ez a hibanapló és a legutóbbi napló.
+  elyByAuthlib:
+    description: Az Ely.by Authlib pótlást a Minecraft {version} verzióhoz használtuk, de ez a verzió esetleg nem teljesen kompatibilis.
+    suggestion: Az Ely.by Authlib pótlást letilthatod az instance beállításaiban, hogy elkerüld ezt a problémát.
+    title: Ely.by Authlib kompatibilitási probléma
+  failedToLaunch: Az indítás sikertelen volt
+  latestLog: Legújabb napló
+  title: A játék abnormális kóddal lépett ki
+launchPreExecuteCommandFailed:
+  description: 'A végrehajtás előtti parancs hiba miatt sikertelen volt: {error}. Kérjük, ellenőrizze a parancsot, és próbálja meg újra.'
+  title: A végrehajtás előtti parancs sikertelen
+launchStatus:
+  assigningMemory: Memória kiosztása
+  checkingJavaUpdate: Java-frissítések keresése
+  confirmingJavaUpdate: Várakozás a Java-frissítés jóváhagyására
+  elyByWarning: Az Ely.by Authlib pótlás engedélyezve van. Néhány Minecraft verzió inkompatibilis lehet és összeomolhat. Ha problémák merülnek fel, tiltsd le az instance beállításaiban.
+  exit: Kilépés?
+  injectingAuthLib: Harmadik fél AuthLib beállítása
+  launching: Indítás...
+  launchingSlow: Még mindig indul... A grafikus motor indítása lassú lehet...
+  refreshingUser: Felhasználói token frissítése
+  spawningProcess: Spawnolási folyamat
+  updatingJava: Java frissítése
+launcherUpdate:
+  alreadyLatest: Naprakész
+  installAndQuit: Újraindítás a telepítéshez
+  noUpdateAvailable: Nincs elérhető frissítés
+  updateToThisVersion: Letöltés és telepítés
+  automaticUnavailable: Automatikus frissítés nem érhető el
+  automaticNotImplemented: Az automatikus frissítés nincs megvalósítva ezen a platformon.
+  automaticNotConfigured: Az automatikus frissítés nincs konfigurálva ehhez az indítóhoz.
+  manualCheckHint: A frissítések ellenőrzése elmaradt. Ellenőrizd a GitHub kiadásokat kompatibilis csomagért, és telepítsd kézzel.
+  manualCheckRequired: Ez a platform nem támogatja az automatikus frissítéskeresést vagy telepítést. Kérjük, látogass el a kiadások oldalára.
+localVersion:
+  auto: Automatikusan számolt
+  empty: Nincs telepített verzió
+  hint: Egy adott helyi verzió közvetlen indítása
+  reinstallDescription: Ha úgy gondolod, hogy ennek a verziónak a telepítése problémás, megpróbálhatod újratelepíteni.
+  reinstallTitle: Újratelepítés {version}
+  title: Helyi verzió | Helyi verziók
+logLevel:
+  error: Hiba
+  info: Infó
+  success: Siker
+  warning: Figyelmeztetés
+logView:
+  searchPlaceholder: Naplók keresése...
+login:
+  dropHint: Dobja ide a linket az authcode-mal a kézi bejelentkezéshez
+  forgetPassword: Elfelejtett jelszó?
+  login: Bejelentkezés
+  manualLoginUrl: Ha a böngésző nem jelenik meg, kérjük, kattints erre a linkre a belépéshez!
+  signup: Regisztráció
+  signupDescription: Új köztünk?
+  userRelogin: A felhasználói hozzáférési token lejárt. Kérlek, jelentkezz be újra!
+loginError:
+  acquireMicrosoftTokenFailed: Nem sikerült megszerezni a Microsoft tokent. Ez hálózati probléma lehet. Kérlek, próbáld meg újra.
+  badNetworkOrServer: Kérlek, ellenőrizd a hálózati kapcsolatodat! Vagy lehet, hogy a hitelesítési szerver nem működik!
+  checkOwnershipFailed: Nem tudtuk leellenőrizni a játék tulajdonjogát. Kérlek próbáld újra.
+  connectionReset: Nem sikerül a bejelentkezés, mivel a szerver visszaállítja a kapcsolatot
+  fetchMinecraftProfileFailed: 'Nem sikerült lekérni a Minecraft-profilt: {reason}'
+  illegalEmail: Az e-mailnek érvényesnek kell lennie
+  invalidCredentials: Érvénytelen hitelesítő adatok. Érvénytelen felhasználónév vagy jelszó.
+  loginMinecraftByXboxFailed: Nem sikerült a Minecraft tokent lekérni az Xboxtól. Kérlek ellenőrizd, hogy megvan-e a játék Xboxon és próbáld újra.
+  loginXboxAgeRestricted: |-
+    Nem jelentkezik be az Xbox -ba az életkorkibocsátás miatt.
+    Kérjük, ellenőrizze, hogy a Microsoft -fiókhoz be van -e állítva, és az életkor 18 felett van.
+  loginXboxFailed: Nem sikerül bejelentkezni az Xboxra Microsoft tokennel. Kérlek, győződj meg róla, hogy az xbox-fiókodat összekapcsoltad a Microsoft-fiókoddal. Kérlek, próbáld meg újra.
+  noProfileForNewUser: |-
+    Nincs játékprofil!
+    Ha Ön új Minecraft felhasználó, kérjük, jelentkezzen be legalább egyszer a Minecraft hivatalos indítójába.
+  requestFailed: A bejelentkezés sikertelen volt, a pontos okot nem tudjuk. Kérlek, próbáld meg újra.
+  requireEmail: E-mail szükséges
+  requirePassword: Jelszó szükséges
+  requireUsername: Felhasználónév szükséges
+  timeout: Bejelentkezési időtúllépés. Próbáld újra vagy ellenőrizd a hálózati kapcsolatot.
+  loginCanceled: A Microsoft bejelentkezés meg lett szakítva.
+  cyrillicNotAllowed: Cirill betűk nem használhatók
+  illegalOfflineUsername: A felhasználónév 3-16 karakter hosszú lehet, és csak angol betűket, számokat és aláhúzásjeleket tartalmazhat
+  loginMinecraftByXboxRateLimited: A Microsoft Minecraft hitelesítési szolgáltatása átmenetileg korlátozza a kéréseket (HTTP 429). Kérjük, várj egy kicsit, majd próbáld újra.
+  loginMinecraftByXboxRateLimitedWithRetry: A Microsoft Minecraft hitelesítési szolgáltatása korlátozza a kéréseket (HTTP 429). Kérjük, várj kb. {seconds} másodpercet és próbáld újra.
+  loginMinecraftByXboxServerError: A Microsoft Minecraft hitelesítési szolgáltatása szerverhibát jelzett (HTTP {status}). Ez az ő oldalukon lévő probléma. Kérjük, próbáld újra pár perc múlva.
+  loginMinecraftByXboxStatus: Nem sikerült az Xbox tokent Minecraft tokenre váltani (HTTP {status}). Győződj meg róla, hogy ez az Xbox profil rendelkezik a Minecrafttal.
+  loginXboxAdultVerification: A Microsoft-fiókod nagykorúsági ellenőrzést igényel az Xbox bejelentkezés előtt. Nyisd meg a(z) {url} oldalt a böngésződben az ellenőrzéshez, majd próbáld újra.
+  loginXboxBadXsts: A Microsoft olyan XSTS választ adott, amely nem tartalmazza a várt felhasználói adatokat. Ez általában átmeneti — próbáld újra néhány perc múlva.
+  loginXboxBanned: Ezt a Microsoft / Xbox fiókot a Microsoft felfüggesztette vagy kitiltotta. Nem tudsz bejelentkezni a Minecraftba. Lépj kapcsolatba az ügyfélszolgálattal.
+  loginXboxChildAccount: A fiókod gyermekfiók, és hozzá kell adni egy Microsoft Családhoz az Xbox/Minecraft bejelentkezés előtt. Nyisd meg a(z) {url} címet a javításhoz.
+  loginXboxFailedWithCode: Nem sikerült bejelentkezni az Xboxba a Microsoft tokennel (XErr {code}). Keress rá erre a kódra segítségért vagy próbáld újra később.
+  loginXboxNoXboxProfile: Ehhez a Microsoft-fiókhoz még nem tartozik Xbox profil. Nyisd meg a(z) {url} oldalt egy profil létrehozásához, majd próbáld újra.
+  loginXboxRegionLocked: Az Xbox Live nem érhető el a Microsoft-fiókod régiójában. Módosítsd az országot/régiót a fiókbeállításokban, majd próbáld újra.
+  xboxErrorGuideHint: Gondod akadt a bejelentkezéssel? Nézd meg, hogyan javíthatók a Microsoft és Xbox bejelentkezési problémák.
+  openLoginGuide: A probléma megoldása
+  openDiscordSupport: Még mindig segítségre van szükséged? Csatlakozz a Discordunkhoz
+logsCrashes:
+  crashes: Hibanaplók
+  logs: Naplók
+  placeholder: Nem találhatóak fájlok
+  title: Napló vagy összeomlás jelentések
+  failures: Indítási hibák
+  serverLogs: Szervernaplók
+  showFile: Megjelenítés mappában
+me:
+  groupByDate: Dátum szerinti csoportosítás
+  groupByFolder: Mappa szerinti csoportosítás
+  instanceViewMode: Példánynézet mód
+  listView: Listanézet
+  news: Hírek
+  recentPlay: Legutóbbi játék
+migrationWindow:
+  title: Adatáttelepítés
+  preparing: Áttelepítés előkészítése…
+  scanning: Számítás…
+  migrating: Adatok áthelyezése
+  done: Az áttelepítés befejeződött
+  files: fájl
+  warning: Tartsd nyitva az indítót, amíg ez be nem fejeződik, különben elveszhetnek az adataid.
+  error: Az áttelepítés sikertelen
+minecraftVersion:
+  name: Minecraft Verzió
+  all: Összes verzió
+  release: Kiadás
+  showAlpha: Snapshot mutatása
+  snapshot: Snapshot
+mod:
+  collapseAllGroups: Összes csoport összecsukása
+  acceptVersion: Elfogadás {version}
+  applyGroupRules: Alkalmazza a mentett csoportosítási szabályokat
+  compatible: Kompatibilis mod.
+  createGroup: Csoport létrehozása
+  currentVersion: Jelenlegi {current}
+  denseView: Sűrű kilátás
+  disableAll: Összes letiltása
+  dropHint: A mod .jar/.litemod fájlt húzd ide az importáláshoz.
+  duplicatedDetected: '{count} duplikált mod'
+  duplicatedDetectedDescription: |-
+    Modokat találtam azonos mod azonosítóval, de különböző fájlokkal.
+    Ez a Minecraft összeomlását okozhatja.
+    Kérjük, válassza ki a megtartani kívánt fájlt.
+  enableAll: Összes engedélyezése
+  enabled: '{count} Modok engedélyezve'
+  filter: Modok szűrése
+  group: Csoportosul
+  groupInstalled: Csoportosan telepített modok
+  hideInstalled: Telepített modok elrejtése
+  installedFilterOff: Összes mod megjelenítése
+  groupName: Csoport neve
+  groupNameRequired: A csoport neve kötelező
+  hasUpdate: A modnak új verziója van!
+  incompatible: Inkompatibilis mod.
+  incompatibleHint: Nézze meg a mod kompatibilitási jelentést
+  incompatibleHintDescription: |-
+    Előfordulhat, hogy néhány mod-függőség hiányzik.
+    Vagy egyes függőségi verziók nem egyeznek.
+  maybeCompatible: Talán kompatibilis.
+  modloaderSelectHint: |-
+    A mod támogatja a mod betöltőket.
+    Kérjük, válasszon egyet a telepítéshez.
+  modloaderSelectNotSupported: Nem található {modloader} a Minecraft {minecraft} számára
+  mods: '{count} Mod'
+  name: Mod | Modok
+  newFolder: Új mappa
+  noGroupsFound: Nem található csoport
+  noGroupsYet: Még nincsenek csoportok. Hozz létre egyet!
+  noModLoaderHint: Ne felejtsd el engedélyezni a modloadert a modok használatához!
+  openLink: A mod url {url} megnyitása
+  search: Modok keresése
+  searchGroups: Csoportok keresése...
+  searchOnMcWiki: '{name} keresése a MC enciklopédiában.'
+  selectOrCreateGroup: Csoport kiválasztása vagy létrehozása
+  showDirectory: Modok mappájának megjelenítése
+  showFile: A mod elérési útvonalának megjelenítése {file}
+  showInModrinth: '{name} megtekintése a Modrinthen'
+  switchDefaultSource: Alapértelmezett forrás váltása
+  syncGroupRules: A csoportosítási szabályok mentése
+  toUpdate: '{count} frissítés'
+  ungroup: Csoportosítás
+  description: Leírás
+  autoCategorize: Automatikus rendezés mappákba
+  autoCategorizeHint: Automatikusan mappákba csoportosítja a modokat (Optimalizáció, Könyvtárak, Világ, Játékmenet stb.)
+  autoCategorizeSuccess: A modok sikeresen rendezve {count} mappába
+  collapseAll: Minden mappa összecsukása
+  expandAll: Minden mappa kibontása
+  folderSetting: Mappabeállítások
+  folderColor: Mappa színe
+  folderIcon: Mappa ikonja
+  pinGroup: Rögzítés felülre
+  pinToTop: Rögzítés felülre
+  pinToTopHint: A mappa a lista tetején fog megjelenni
+  pinned: Rögzítve
+  unpinGroup: Rögzítés feloldása
+  customColor: Egyéni szín
+  preview: Előnézet
+  ungroupAll: Összes csoport bontása
+  organization: Mapparendezés
+modFilter:
+  clear: Átlátszó szűrő
+  dependenciesInstallOnly: Csak az elmulasztott függőségi modokat mutatja be
+  disabledOnly: Csak a fogyatékossággal élő modokat jelenítse meg
+  hasUpdateOnly: Csak a Show -nak van frissítése
+  incompatibleOnly: Csak az összeegyeztethetetlen vagy hiányzó függőségek hiányzó modokat mutatnak
+  unusedOnly: Csak a fel nem használt könyvtárak modokat mutatják be
+modInstall:
+  archived: |-
+    {name} archiválva.
+    {name} nem kap további frissítéseket, kivéve, ha a szerző úgy dönt, hogy visszavonja a projekt archiválását.
+  autoUpgrade:
+    description: Megváltoztattad a Minecraft verziót. Szeretnéd automatikusan frissíteni a kompatibilis modokat a Minecraft {version}-nak megfelelő verziókra?
+    'no': Kihagyás
+    title: Modok frissítése?
+    'yes': Modok frissítése
+  checkDependencies: Ellenőrizze a függőségeket
+  checkedDependencies: Ellenőrzött függőségek
+  currentVersion: Kiválasztott verzió
+  dependencyHint: Egy másik verzió {version} telepítése
+  releaseOnly: Az alfa és béta verziók kihagyása frissítéskor
+  installDependencies: Hiányzó függőségek telepítése
+  installHint: Telepíti a {file} fájlt a {dependencies} függőségekkel együtt
+  noVersionSupported: A Mod csak a Minecraftot támogatja {supported}.
+  recommendation: Fedezze fel a {first} modokat a {modrinth} és a {curseforge} -ben!
+  removeUnusedLibraries: Távolítsa el a fel nem használt könyvtárak modokat
+  search: Keresési találat
+  skipVersion: Hagyd ki a modokat a különböző Minecraft verziókkal
+  source: Mod forrása
+  switch: Verzió váltás
+  scanUnusedLibraries: Nem használt könyvtárak keresése
+modSearch:
+  noLocalModsFound: Nem található helyi mod, amely megfelel a keresésnek.
+  noModsFound: Nem található mod.
+  noModsInstalled: Nincs telepített modod.
+  searchInMarket: Keresés {keyword} a piacon
+modUpgradePolicy:
+  curseforge: CurseForge először
+  curseforgeOnly: Csak CurseForge
+  modrinth: Modrinth először
+  modrinthOnly: Csak Modrinth
+  name: Frissítési politika
+modified:
+  reset: Visszaállítás
+  save: Mentés
+  unsaved: A módosításod még nincs mentve!
+modpack:
+  author: Készítő neve
+  authorHint: Ezt lehet használni, hogy aláírd az exportált modcsomagot (CurseForge)
+  description: Leírás
+  descriptionHint: A modcsomag általános leírása. Használható a curseforge modcsomag exportálásához.
+  dropHint: Húzd ide a modcsomag zip fájlát az importáláshoz
+  emitCurseforge: Emit CurseForge modcsomag
+  emitModrinth: Emit Modrinth modcsomag
+  emitModrinthStrict: Szigorú Modrinth formátum
+  emitModrinthStrictDescription: Csak a modrinth dokumentumban felsorolt 4 domain URL-je engedélyezett.
+  export: Exportálás modcsomagként
+  exportDirectory: Exportkönyvtár
+  exportDirectoryDescription: A modpack alapértelmezés szerint a Modpack -t a letöltési mappába exportálják
+  includeAssets: Erőforrások belefoglalása
+  includes: Fájlok, amelyek tartalmazzák
+  modpackVersion: Modpcsomag verzió
+  name: Modcsomag | Modcsomagok
+  overrides: Felülírások
+  url: URL
+  urlHint: A modcsomag kezdőlapjának url-je
+  emitCurseforgeDescription: Standard zip formátumú modcsomag archívum CurseForge-hoz
+  emitModrinthDescription: Könnyű hivatalos formátum gyors CDN letöltésekkel
+  emitPackwiz: Packwiz modcsomag exportálása
+  emitPackwizDescription: Git-barát metaadatalapú formátum, ideális verziókövetéshez
+  exportSkippedFiles: '{count} nem olvasható vagy zárolt fájl kihagyva az exportálás során'
+  exportSuccessWithWarnings: Modcsomag figyelmeztetésekkel exportálva
+  skippedFilesDialogDescription: A modcsomag létrejött, de {count} fájl kihagyásra került
+  skippedFilesDialogTitle: Kihagyott fájlok az exportálás során
+  modrinthProject: Modrinth projekt
+  bindProject: Projekt összekapcsolása
+  bindProjectHint: Válassz egy Modrinth modcsomag projektet, amelyet a jelenlegi fiók kezel.
+  bindProjectTypeImmutableHint: A Modrinth zárolja a projekt típusát az első verzió feltöltése után, és ezt később nem lehet módosítani. Verzió nélküli vázlatprojektek összekapcsolhatók itt, de a már modként vagy erőforráscsomagként közzétett projekt nem alakítható modcsomaggá — ehelyett használd az "Új projekt létrehozása" lehetőséget.
+  bindProjectNoProjects: Nem található Modrinth projekt a fiókodhoz.
+  unbindProject: Projekt leválasztása
+  unbindProjectConfirmTitle: Lekapcsolod a Modrinth projektet?
+  unbindProjectConfirmMessage: Ez csak a helyi kapcsolatot távolítja el a példány és a Modrinth projekt között. A projekt és verziói a Modrinthen változatlanok maradnak.
+  editProject: Projekt szerkesztése
+  projectDiscovery: Felfedezés és kompatibilitás
+  projectGallery: Galéria
+  projectGalleryAdd: Kép hozzáadása
+  projectGalleryEmpty: Még nincsenek képek a galériában.
+  projectGalleryFeatured: Kiemelt
+  projectGalleryFromScreenshots: Kiválasztás képernyőképekből
+  projectGalleryHint: Adj hozzá legfeljebb 5 MiB méretű képeket, és válassz ki egy kiemelt képet.
+  projectGallerySelectScreenshot: Válassz ki egy példány képernyőképet
+  projectIdentity: Azonosító és leírás
+  projectLinks: Projekt hivatkozások
+  projectLoadFailed: Nem sikerült betölteni a csatolt Modrinth projektet.
+  projectNotBound: Nincs Modrinth projekt csatolva
+  projectNotBoundHint: Csatolj egy meglévő projektet, vagy hozz létre egy újat a Modrinthen.
+  projectNoChanges: Nincsenek változások a projektben
+  projectUnsavedChanges: '{count} projektmező módosult'
+  projectLatestDraft: Piszkozat
+  projectVersions: verzió
+  publish: Közzététel
+  publishChannel: Kiadási csatorna
+  publishChangelog: Változásnapló
+  publishChangelogGenerate: Generálás MI segítségével
+  publishConfirmProjectChanges: Projektmódosítások megerősítése
+  publishCreateProject: Projekt létrehozása
+  publishCreateDraft: Összeállítás és vázlat feltöltése
+  publishCustomVersion: Egyéni
+  publishDescription: Projekt leírása
+  publishDiscordUrl: Discord URL
+  publishDraftCreated: Verzióvázlat feltöltve.
+  publishExistingProject: Meglévő projekt
+  publishSubmitted: Verzió elküldve ellenőrzésre.
+  publishIcon: Projekt ikon
+  publishIconHint: Négyzet alakú PNG vagy JPEG kép ajánlott.
+  publishIconKeep: Megtartás, hacsak nincs új kép kiválasztva
+  publishIconUseInstance: Példány ikonjának használata
+  publishIssuesUrl: Hibakövető URL
+  publishFiles: kiválasztott fájl
+  publishLinkageSummary: '{linked} / {total} mod/erőforráscsomag/shader közvetlenül a Modrinth letöltéséhez lesz kapcsolva az újrafeltöltés helyett.'
+  publishLinkageEmbeddedSummary: '{count} fájl nem kapcsolható, és ezzel a verzióval együtt kerül feltöltésre (beágyazva).'
+  publishLinkageShowFiles: Feltöltést igénylő fájlok megjelenítése
+  publishLinkageReason:
+    missing-file: A fájl nem található a lemezen
+    not-linked-to-modrinth: Nem ismerhető fel Modrinth erőforrásként
+    no-downloadable-url: Nem található nyilvánosan letölthető URL
+  publishLogin: Jelentkezz be a közzétételhez
+  publishModrinth: Közzététel a Modrinthen
+  publishNewProject: Új projekt
+  publishOpenProject: Projekt megnyitása
+  publishOpenVersion: Verzió megnyitása
+  publishProfile: MRPack profil
+  publishProfileClient: Csak kliens
+  publishProfileServer: Csak szerver
+  publishProfileSplit: Univerzális + külön kliens/szerver fájlok
+  publishProfileUniversal: Univerzális
+  publishProject: Projekt
+  publishProjectDetailsTab: Projekt részletei
+  publishProjectName: Projekt neve
+  publishProjectRequired: Projekt megadása kötelező
+  publishProjectSlug: Projekt azonosító (slug)
+  publishProjectUrlHint: Hagyd üresen a(z) {slug} használatához.
+  publishSourceUrl: Forráskód URL
+  publishSubmit: Közzététel
+  publishVersion: Verzió
+  publishVersionTab: Verzió és fájlok
+  publishWikiUrl: Wiki URL
+  exportSuccess: A modcsomag sikeresen exportálva
+  exportFailed: Nem sikerült exportálni a modcsomagot
+  skippedReasonEperm: Hozzáférés megtagadva (a rendszer vagy más folyamat zárolta)
+  skippedReasonEbusy: A fájlt egy másik program használja
+  skippedReasonEnoent: A fájl nem található vagy sérült
+  skippedFilesNotice: A többi fájl sikeresen bekerült a modcsomagba. A fenti fájlok kihagyásra kerültek rendszerkorlátozások vagy jogosultsági hibák miatt.
+  openExportFolder: Modcsomag mappa megnyitása
+  closeDialog: Értem
+  expandAll: Minden mappa kibontása
+  collapseAll: Minden mappa összecsukása
+  modpackVersionHint: Szemantikus verziószám (pl. 1.0.0). Használd a + jelet a növeléshez
+  selectDefaultFiles: Alapértelmezett fájlok kiválasztása
+  selectAllFiles: Minden fájl kiválasztása
+  deselectAllFiles: Összes kijelölés törlése
+  publishCategories: Kategóriák (vesszővel elválasztva)
+  publishLicense: Licenc azonosító
+  publishProjectUrl: Projekt URL (opcionális)
+  publishProjectSaved: A projekt részletei frissültek.
+  publishSummary: Rövid összefoglaló
+  publishSummaryMinWords: Az összefoglalónak legalább 3 szóból kell állnia.
+  publishVersionTitle: Verzió címe
+  publishVisibility: Láthatóság
+  visibilityPrivate: Privát
+  visibilityPublic: Nyilvános
+  visibilityUnlisted: Nem listázott
+modpackImportConfirm:
+  description: |-
+    Detektálja, hogy egy fájlt dobjon be az indítóba.
+    Modpackot próbál importálni?
+  title: Modpackot próbál importálni?
+modpackUpdateOrCreate:
+  createNew: Új létrehozása
+  description: Már létezik egy "{name}" nevű példány ehhez a modpackhez. Szeretnéd frissíteni, vagy újat létrehozni?
+  title: A példány már létezik
+  update: Meglévő frissítése
+modrinth:
+  otherVersions: További verziók
+  browseUrl: Megnyitás böngészőben {url}
+  categories:
+    128x: 128x
+    16x: 16x
+    256x: 256x
+    32x: 32x
+    48x: 48x
+    512x+: 512x+
+    64x: 64x
+    8x-: 8x-
+    adventure: Kaland
+    atmosphere: Hangulat
+    audio: Hang
+    blocks: Blokkok
+    bloom: Bloom
+    bukkit: Bukkit
+    bungeecord: Bungeecord
+    canvas: Vászon
+    cartoon: Rajzfilm
+    categories: Kategóriák
+    challenging: Kihívás
+    colored-lighting: Színes világítás
+    combat: Harc
+    core-shaders: Core-shaderek
+    cursed: Elátkozott
+    datapack: Adatcsomag
+    decoration: Dekoráció
+    economy: Gazdaság
+    entities: Entitások
+    environment: Környezet
+    equipment: Felszerelés
+    fabric: Fabric
+    fantasy: Fantázia
+    features: Funkciók
+    folia: Folia
+    foliage: Foliage
+    fonts: Betűtípusok
+    food: Étel
+    forge: Forge
+    game-mechanics: Játékmechanikák
+    gui: Gui
+    high: Magas
+    iris: Iris
+    items: Tárgyak
+    kitchen-sink: Mosogató
+    library: Könyvtár
+    lightweight: Pehelysúlyú
+    liteloader: Liteloader
+    locale: Nyelv
+    low: Alacsony
+    magic: Varázslatos
+    management: Kezelés
+    medium: Közepes
+    minecraft: Minecraft
+    minigame: Mini játékok
+    misc: Különféle
+    mobs: Ellenségek
+    modded: Modolt
+    models: Modellek
+    modloader: Mod betöltő
+    multiplayer: Többjátékos
+    name: Kategóriák
+    neoforge: NeoForge
+    optifine: Optifine
+    optimization: Optimalizálás
+    paper: Paper
+    path-tracing: Útvonal követés
+    pbr: PBR
+    performance impact: Teljesítmény hatás
+    potato: Krumpli
+    purpur: Purpur
+    quests: Küldetések
+    quilt: Quilt
+    realistic: Valósághű
+    reflections: Visszatükröződések
+    resolutions: Felbontások
+    rift: Rift
+    screenshot: Képernyőkép
+    semi-realistic: Félig valósághű
+    shadows: Árnyékok
+    simplistic: Egyszerű
+    social: Közösségi
+    spigot: Spigot
+    sponge: Sponge
+    storage: Tárolás
+    technology: Technológia
+    themed: Tematikus
+    transportation: Közlekedés
+    tweaks: Módosítások
+    utility: Segédprogram
+    vanilla: Vanilla
+    vanilla-like: Vanilla-like
+    velocity: Velocity
+    waterfall: Waterfall
+    worldgen: Világ generálás
+  clientSide: Kliens oldali
+  copyTitle: '{title} címe másolása vágólapra'
+  createAt: Létrehozva
+  createCollection: Készítsen gyűjteményt
+  description: Leírás
+  downloads: Letöltések
+  environments:
+    all: Mind
+    default: Alapértelmezett
+    name: Környezet
+    optional: Opcionális
+    required: Szükséges
+    unsupported: Nem támogatott
+  externalResources: Külső források
+  featuredVersions: Kiemelt verziók
+  followedProjects: Követett projektek
+  followers: Követők
+  gallery: Galéria
+  gameVersions:
+    name: Játék verziók
+    snapshots: Pillanatképek
+    releases: Kiadások
+    oldVersions: Alfa- / bétaverziók (1.0 előtt)
+  headers:
+    status: Statisztika
+    support: Támogatás
+    version: Verziók
+  issueUrl: Problémák
+  license: Licenc
+  licenses:
+    name: Licencek
+  loginHint: |-
+    A művelethez a modrint elvégzéséhez szükséges.
+    Az indító megnyitja a böngészőablakot a Modrinth bejelentkezéséhez.
+  loginTitle: Bejelentkezés a Modrinthbe
+  modLoaders:
+    name: Mod betöltők
+  modpackSource:
+    source: Forrás
+  projectId: Projekt Id
+  projectMembers: Projekt tagok
+  projectType:
+    mod: Mod
+    modpack: Modcsomag
+    resourcepack: Forráscsomag
+    shader: Shader
+    datapack: Adatcsomag
+    plugin: Plugin
+  projects: '{count} projektek'
+  serverSide: Szerver oldali
+  sort:
+    downloads: Letöltések
+    follows: Követések
+    newest: Nemrégiben létrehozva
+    relevance: Releváns
+    title: Rendezés
+    updated: Nemrég frissítve
+  sourceUrl: Forrás
+  technicalInformation: Technikai információk
+  updateAt: Frissítve
+  versions: Verziók
+  wikiUrl: Wiki
+modrinthCard:
+  currentVersion: Jelenlegi verzió
+multiplayer:
+  joinDiscord: Csatlakozás a Discordhoz
+  openConsumerPortal: Ügyfélportál megnyitása
+  refundHint: Visszatérítést szeretnél? Rendeléseid és előfizetéseid kezeléséhez keresd fel a Waffo ügyfélportálját.
+  togetherSupportHint: Ha a többjátékos mód nem működik, csatlakozz a Discordunkhoz, és lépj kapcsolatba a fejlesztőcsapattal. Segítünk megoldani a problémát.
+  autoShareAmbiguous: Több játék is fut. Válaszd ki a LAN-világot futtató példányt, hogy az XMCL megoszthassa.
+  editSharingScope: Megosztási kör szerkesztése
+  gameAvailable: LAN-játék érhető el
+  joinGame: Csatlakozás a játékhoz
+  noRunningInstanceToShare: A megosztási kör szerkesztése előtt indíts el egy játékot
+  updateSharedInstanceConfirm: Frissítés és indítás
+  updateSharedInstanceDescription: A megosztott modok eltérnek a(z) {instance} modjaitól. Frissíted ezt a példányt, hogy indítás előtt megegyezzen a gazdagépével? A meglévő módosított fájlokról biztonsági másolat készül.
+  updateSharedInstanceTitle: Megosztott példány frissítése?
+  addFunds: Egyenleg feltöltése
+  availableBalance: Elérhető egyenleg
+  balanceHint: XMCL Together-szolgáltatásokhoz használható
+  billing: Számlázás
+  billingDescription: Kezeld a relay-hozzáférést, a Together Home-csomagodat és a fizetéseidet.
+  billingError: A Together számlázása nem tölthető be. Próbáld újra egy pillanat múlva.
+  topUpBelowMinimum: "A minimális feltöltési összeg 5,00 $."
+  buyTogether: Together megvásárlása
+  cancelTogether: Csomag lemondása
+  checkout: Waffo fizetés megnyitása
+  connectionTogetherWarning: Egy szobatag egy ideje nem tud kapcsolódni hozzád. Próbáld ki az XMCL Together szolgáltatást, hogy mindenki számára javuljon a kapcsolat a szobában. Csak a szobamesternek van szüksége Togetherre.
+  masterPurchaseHint: Csak a szobamesternek van szüksége Together Home-ra, hogy mindenki számára javuljon a kapcsolat a szobában.
+  natTogetherWarning: Lehet, hogy az útválasztód nehezen tud kapcsolódni a szobamesterhez. Ha a kapcsolatok sikertelenek, próbáld ki az XMCL Togethert, hogy javuljon a kapcsolat közted és a barátaid között. A szobához csak a szobamesternek kell megvásárolnia a Togethert.
+  togetherName: Minecraft Together
+  trialDescription: Egy 7 napos próbaidőszak 1 GB relay-forgalommal.
+  trialTitle: Kapcsolati próbaidőszak
+  tryTogether: Together kipróbálása
+  month: hónap
+  orderStatus: 'Waffo-rendelés: {status}'
+  planDescription: Havonta 20 GB kezelt relay-forgalom, valamint AI-alapú hibaelhárítás a modcsomagodhoz.
+  waffoHint: A fizetések biztonságosan a Waffo Pancake-en keresztül zajlanak. Az XMCL soha nem kapja meg a kártyaszámodat.
+  subscription:
+    active: Aktív
+    cancelled: Lemondva
+    payment_due: Fizetés esedékes
+  trial:
+    active: A próbaidőszak aktív
+    available: Ingyenes próbaidőszak érhető el
+    expired: A próbaidőszak felhasználva
+    unavailable: A próbaidőszak nem érhető el
+  loginRequiredDescription: A P2P többjátékos mód az XMCL online szolgáltatásait használja. A folytatáshoz jelentkezzen be egy XMCL-fiókba.
+  loginRequiredTitle: Bejelentkezés a P2P többjátékos módhoz
+  complete: Kész
+  confirm: Megerősítés
+  connections: Kapcsolatok
+  copied: Másolva!
+  copy: Másolás
+  copyGroupToFriendHint: Engedd meg barátaidnak, hogy csatlakozzanak a csoporthoz ezzel az azonosítóval
+  copyLocalHint: |
+    "Kérjük, másolja a helyi SDP szövegét, és küldje el az objektumának, hogy az objektum ezt a szöveget adja meg a csatlakozási kapcsolatba <span>Egy token csak <span style="color: red; font-weight: bold;">egy partner</span> számára használható!   Ugyanazt a tokent nem küldheti el több peer-nek!</span> <br> <span class="hint-text" style="font-style: italic;">Ha több peerhez kell csatlakoznia, akkor a létrehozni <span style="font-weight: bold; color: rgba(245, 158, 11)"> több</span> kapcsolatot.</span>"
+  createLocalToken: Helyi token létrehozása
+  currentIpTitle: Nyilvános IP érzékelése
+  currentNatTitle: 'Jelenlegi hálózat (NAT):'
+  difficultyLevelHint: A nehézségi szint, hogy létrehozzanak egy peer kapcsolatot más
+  disconnect: Lecsatlakozás
+  disconnectDescription: Biztos, hogy a {user}({id}) felhasználóval akarod megszakítani a kapcsolatot?
+  disconnected: lecsatlakozva
+  enterRemoteToken: Távoli token megadása
+  enterRemoteTokenHint: Miután a társad beírta a jelszavadat, neked is be kell írnod a jelszavát az alábbi szöveges területre. Kattints a megerősítésre a csatlakozáshoz.
+  exposedPortDescription: A port, amelyet a többi társnak tettél közzé
+  exposedPorts: Továbbított portok
+  gatheringIce: |
+    "Kérjük, várjon, amíg az ICE-kiszolgáló elegendő információt gyűjt az Ön a hálózatáról. Ha türelmetlen, és van elég információ, akkor adjon az aktuális SDP-t a másik félnek előre, és kattintson a Next Please send the <span class="v-chip v-chip--label v-size--small" style="text-font: bold"> Local Token</span> a partnerének, a partner megadja a tokenjét a <span class="v-chip v-chip--label v-size--small" style="text-font: bold"> Join Kapcsolat </span> szakaszban. <br> Az ICE-kiszolgálónak időre lehet szüksége ahhoz, hogy összegyűjti az adatait, hogy létrehozza a <span class="v-chip v-chip--label v-size--small" style="text-font: bold">Lokális token</span>. <br> Nem kell várnia. amíg az ICE státusz befejeződik. Ha az alábbi token változatlanul marad, akkor a másolja le és küldje el a partnerének."
+  groupId: Csoport Id
+  illegalTokenDescription: Hibás token, kérlek győződj meg róla, hogy a partneredtől kapott token helyes-e
+  initiateConnection: Kapcsolat kezdeményezése
+  joinConnection: Ha a társad már kezdeményezett kapcsolatot, akkor a Csatlakozáshoz csatlakozni kell.
+  joinManual: Csatlakozás
+  joinOrCreateGroup: Csatlakozás / Csoport létrehozása
+  joinOrCreateGroupHint: Csoport azonosító kérése barátaidtól vagy csoport létrehozása
+  kernel: P2P kernel
+  kernelDescription: |-
+    Használjon natív WebRTC-t vagy node-datachannel-t.
+    Csak akkor váltsa ezt, ha a p2p kapcsolata valamikor összeomlik az indítóablakban.
+  leaveGroup: Csoport elhagyása
+  localToken: Helyi token
+  manualConnect: Manuális csatlakozás
+  name: Together
+  networkInfo: Hálózati információk
+  next: Következő
+  otherExposedPortDescription: 'A port előszava: {user}'
+  placeholder: Csatlakozz más felhasználókhoz, hogy Minecraftot játszhass LAN-on!
+  previous: Előző
+  receiveHint: Miután a másik fél megadja a jelszavát, a kapcsolat automatikusan létrejön. Most már bezárhatod a párbeszédpanelt.
+  receiveRemoteTokenHint: Kérlek, add meg itt a partneredtől kapott tokent.
+  remoteToken: Távoli token
+  routerInfo: Router információ
+  sendTokenToRemote: Token küldése a távolra
+  share: Példány konfigurációjánask megosztása
+  sharing: Fájlok megosztása...
+  start: Indítás
+  startNewP2PConnection: Kattints az Indítás gombra egy új kapcsolat létrehozásához.
+  connectionError: Kapcsolódási hiba
+  connectionFailedHint: Nem sikerült kapcsolatot létesíteni. Ellenőrizze, hogy mindkét fél kompatibilis NAT-típussal rendelkezik-e.
+  connectedToMaster: Csatlakozva a szobagazdához
+  directConnection: Közvetlen
+  master: Gazda
+  masterHostsGameHint: A szobagazda a kapcsolati csomópont, neki kell megosztania a Minecraft LAN világot. Add át a gazda szerepet, mielőtt gazdát váltasz.
+  member: Tag
+  joinCreatesMissingRoomHint: Ha a szoba nem létezik, te hozod létre és te leszel a gazdája.
+  relayConnection: Relé
+  relayAllowanceSummary: '{remaining} maradt a(z) {total} keretből ebben az időszakban'
+  relayServiceAvailable: XMCL Together relészolgáltatás elérhető
+  waitingForMaster: Várakozás a szobagazda újracsatlakozására
+  togetherTagline: "Játssz Minecraftot barátokkal"
+  p2pSettingsSubtitle: "WebRTC átvitel, relé és helyi porttovábbítás"
+  subscriptionsTitle: "Előfizetések"
+  notSubscribed: "Nincs előfizetés"
+  openP2p: "P2P megnyitása"
+  openServers: "Szerverek megnyitása"
+  billingServersCount: "{count} aktív"
+  billingServersMonthlySpend: "{amount} / hó alapdíj + óránkénti futásidejű számlázás"
+  billingServersNone: "Még nincs aktív felhőszerver."
+  billingAiTroubleshootingTitle: "AI hibaelhárítás"
+  billingAiTroubleshootingRemaining: "{remaining} / {included} ingyenes maradt"
+  billingAiTroubleshootingHint: "Korlátlan üzenet egy problémához. A további esetek az egyenlegből kerülnek levonásra."
+  p2pQuickDiagLabel: "Gyors AI diagnosztika:"
+  p2pDiagCantConnect: "A P2P nem csatlakozik"
+  p2pDiagFriendCantJoin: "Barát nem tud csatlakozni"
+  p2pDiagHighPingRelay: "Magas ping / Relay"
+  billingSourceWaffo: "Waffo Auto-Renew"
+  billingSourceWallet: "Wallet"
+  cancelsAtPeriodEnd: "Cancels at period end"
+  reactivateTogether: "Reactivate"
+  subscribeAutoRenew: "Subscribe ({price}/mo Auto-Renew)"
+  autoRenewMethodsHint: "Card, Apple Pay, or Google Pay. Cancel anytime."
+  oneTimePassLabel: "One-Time Pass"
+  passOptionLabel: "{months} mo · {price}"
+  buyOneTimePassCta: "Buy Pass ({price})"
+  oneTimePassMethodsHint: "Supports WeChat Pay & Card — no $5 wallet minimum."
+  payFromWallet: "Pay from wallet ({price})"
+myStuff: Dolgaid
+natType:
+  blocked: Blokkolva
+  fullCone: Teljes cone
+  openInternet: Nyílt internet
+  restrictNat: NAT korlátozása
+  restrictPortNat: NAT-port korlátozása
+  symmetricNat: Szimmetrikus NAT
+  symmetricUDPFirewall: Szimmetrikus UDP tűzfal
+  unknown: Ismeretlen
+neoForgedVersion:
+  disable: NeoForged letiltása
+  empty: NeoForged nem támogatja a {version} verziót
+news:
+  name: Hírek
+  readMore: Bővebben
+  sourceAll: Mind
+  sourceMinecraft: Minecraft
+  sourceXmcl: XMCL Blog
+optifineVersion:
+  disable: Optifine letiltása
+  empty: Optifine nem támogatja a {version} verziót
+optional: Opcionális
+peerConnectionState:
+  closed: Zárt
+  connected: Csatlakozva
+  connecting: Csatlakozás
+  disconnected: Lecsatlakozva
+  failed: Sikertelen
+  name: Csatlakozás állapota
+  new: Új
+peerGroupState:
+  closed: Nem a csoportban
+  closing: Zárt
+  connected: Csoport csatlakozott
+  connecting: Csatlakozás
+peerIceGatheringState:
+  gathering: Ice Szerver gyűjtése
+peerSignalingState:
+  have-local-offer: Várakozó peer leírása
+presence:
+  instance: Tétlen a példányban {instance}
+  instanceSetting: 'Példa beállításainak szerkesztése: {instance}'
+  mod: Modok megtekintése a {instance}-ban
+  modrinthProject: '{name} megtekintése Modrinth-ban'
+  resourcePack: Forráscsomagok megtekintése a {instance}-ben
+  save: Mentés megtekintése a {instance}-ben
+  setting: Beállítások megtekintése
+  shaderPack: Shader csomagok megtekintése {instance}-ben
+  away: Nincs a gépnél
+  offline: Offline
+  online: Online
+  playing: 'Játszik: {game}'
+  playingGeneric: Játszik
+proxy:
+  host: Hoszt
+  port: Port
+quiltVersion:
+  disable: Quilt letiltása
+  empty: Quilt nem támogatja a {version} verziót
+resourcepack:
+  linkShared: Erőforráscsomagok megosztása példányok között
+  linkSharedHint: Kösse össze ennek a példánynak a resourcepacks mappáját a globális megosztott mappával, hogy minden példány ugyanazokat az erőforráscsomagokat használja. A meglévő csomagok a megosztott mappába kerülnek.
+  compatible: Kompatibilis formátum {format} a {version}-vel
+  defaultDescription: A Minecraft alapértelmezett megjelenése
+  delete:
+    content: Ez eltávolítja az forráscsomag-fájlt a meghajtóról, és nem tudod visszacsinálni. Biztos vagy benne, hogy ezt akarod csinálni?
+    title: Forráscsomag törlése
+  dropHint: Húzd ide a forráscsomag zip-jét/mappá-ját az importáláshoz
+  enable: '{count} forráscsomag engedélyezve'
+  incompatible: Nem kompatibilis forráscsomag formátum({format}). Elfogadott {accept}. Jelenlegi {actual}.
+  name: Forráscsomag | Forráscsomagok
+  searchHint: Keresés az erőforráscsomagokban
+  selected: Kiválasztott forráscsomagok
+  showDirectory: Nyissa meg az erőforrás csomagokat tartalmazó mappát
+  showFile: '{file} megjelenítése fájlkezelőben'
+  unselected: Nem kiválasztott forráscsomagok
+  noPacks: Nem található erőforráscsomag
+  search: Erőforráscsomagok keresése...
+  noLocalPacksFound: Nem található a keresésnek megfelelő helyi erőforráscsomag.
+  noPacksInstalled: Nincsenek telepített erőforráscsomagjaid.
+save:
+  resetView: Nézet visszaállítása
+  mapHintPan: Húzással mozgathatod a nézetet
+  map:
+    tabTitle: Világtérkép
+  progress:
+    zoomIn: Nagyítás
+    zoomOut: Kicsinyítés
+    loading: Előrehaladás betöltése…
+    noData: Nincs előrehaladás
+    noDataHint: Játssz ebben a világban az előrelépések, statisztikák és küldetések állapotának rögzítéséhez.
+    quests: Küldetések
+    advancements: Előrelépések
+    done: Kész
+    inProgress: Folyamatban
+    all: Összes
+    treeView: Fa nézet
+    filterPlaceholder: Szűrés név alapján…
+    root: Kezdőpont
+    exitFullscreen: Kilépés a teljes képernyőből
+    locked: Zárolva
+  linkShared: Mentések megosztása példányok között
+  linkSharedHint: Kösse össze ennek a példánynak a saves mappáját a globális megosztott mappával, hogy minden példány ugyanazokat a világokat használja. A meglévő mentések a megosztott mappába kerülnek.
+  allowCheats: Csalások engedélyezése
+  copy:
+    name: Másolás
+  createNew: Új világ létrehozása
+  createdWorlds: '{count} db világod van'
+  deleteHint: Ezt a műveletet nem lehet visszaállítani. A mentett adatokat örökre elveszted. Biztos, hogy törölni szeretnéd ezt a mentést?
+  deleteTitle: Mentés törlése
+  difficulty: Nehézség
+  dropHint: Húzz ide egy zipet az importáláshoz
+  export: Mentés exportálása
+  exportMessage: Mentés exportálása zip-ként
+  exportTitle: Mentés exportálása
+  gameMode: játék mód
+  independent: Példány használjon független mentési mappát
+  levelName: Szint neve
+  loadMap: Térkép betöltése
+  mapError: Térkép hiba
+  mapInfo: 'Interaktív 3D világ előnézet:'
+  mapLoaded: Térkép betöltve
+  mapPreview: Térkép előnézet
+  name: Mentés | Mentések
+  properties: Világ tulajdonságai
+  search: Keresés Mentés
+  seed: Seed
+  selected: helyi archívum
+  shared: Példány megosztott mentési mappa használata
+  showDirectory: Mentés könyvtár megjelenítése
+  unselected: megosztott archívum
+  useCurrent: Használja a jelenlegi világot
+  useMouseRotate: Egér használata a nézet forgatásához
+  useScrollZoom: Görgetés a nagyításhoz
+  openFolder: Mappa megnyitása
+  searchHint: Mentések keresése…
+  searchSaves: Mentések keresése
+  empty: Nem található világ
+  datapack:
+    packFormat: 'Csomagformátum: {format}'
+    imported: 'Adatcsomag importálva ide: {save}'
+    noSaveHint: Először hozz létre vagy válassz ki egy világot az adatcsomag telepítéséhez
+    name: Adatcsomag | Adatcsomagok
+  chunkSelected: '{count} chunk kiválasztva'
+  chunkSelectMode: Chunk kiválasztási mód
+  clearSelection: Kijelölés törlése
+  copyChunks: Chunkok másolása
+  pasteChunks: '{count} chunk beillesztése'
+  pasteChunksPlaceHint: Mozgasd az egeret a(z) {count} chunk pozicionálásához, majd kattints a beillesztéshez. A meglévő chunkok felülíródnak. Nyomd meg az Esc gombot a megszakításhoz.
+  deleteChunks: Chunkok törlése
+  deleteChunksHint: Törlöd a(z) {count} kiválasztott chunkot? Ez a művelet nem vonható vissza. A chunkok újragenerálódnak, amikor a területet betöltik a játékban.
+  noLocalSavesFound: Nem található a keresésnek megfelelő helyi mentés.
+  noSavesFound: Nincsenek mentéseid.
+  panMode: Mozgatási mód
+  duplicate: Mentés duplikálása
+  mapHintSelect: Kijelölés
+  mapHintDeselect: Kijelölés törlése
+  toggleGrid: Régiórács be/ki
+  heightTop: Teteje
+  pasteChunksCancel: Mégse
+  deleteChunksTitle: Kijelölt chunkok törlése
+  mapLoading: Térkép betöltése…
+  noRegions: Ennek a világnak nincsenek generált régiói az előnézethez.
+  dimOverworld: Felszín
+  dimNether: Nether
+  dimEnd: End
+  noSavesInstalled: Nincsenek mentéseid.
+  world: Világ
+screenshots:
+  showInFolder: Megjelenítés a mappában
+  empty: Nincsenek képernyőképeid
+  playRandom: Játék véletlenszerűen
+  playSequence: Játék sorrendben
+  gallery: Képernyőkép-galéria
+  hint: A játékban nyomd meg az F2-t képernyőképhez
+  openFolder: Képernyőképek mappájának megnyitása
+  title: Képernyőképek és fotók
+  manage: Képernyőkép-kezelő
+  emptyTitle: Még nincsenek képernyőképek
+  emptyDescription: Nyomd meg az F2 billentyűt a játékban a képernyőkép készítéséhez. Automatikusan meg fognak jelenni itt.
+  importSuccess: '{count} fotó sikeresen importálva'
+  exportSuccess: A képernyőkép sikeresen exportálva
+  exportSelectedSuccess: '{count} képernyőkép sikeresen exportálva'
+  deleteSuccess: A képernyőkép sikeresen törölve
+  deleteConfirmTitle: Törlöd a képernyőképeket?
+  deleteConfirmMessage: Biztosan törölni szeretnél {count} képernyőképet? Ez a művelet nem vonható vissza.
+  selectedCount: 'Kiválasztva: {count}'
+  countLabel: '{count} képernyőkép'
+  selectAll: Összes kijelölése
+  edit: Szerkesztés
+  saveCopy: Másolat mentése
+  saveCopySuccess: A másolat sikeresen mentve
+  saveSuccess: A módosítások sikeresen mentve
+  undo: Visszavonás
+  redo: Újra
+  textPlaceholder: Írj be szöveget…
+  fontFamily: Betűtípus
+  fontBold: Félkövér
+  fontItalic: Dőlt
+  toolSelect: Kijelölés
+  toolCrop: Körbevágás
+  toolText: Szöveg
+  layers: Rétegek
+  layerAdd: Réteg hozzáadása
+  layerDelete: Réteg törlése
+  layerDuplicate: Réteg duplikálása
+  layerCopy: '{name} másolata'
+  layerOpacity: Átlátszatlanság
+  zoomIn: Nagyítás
+  zoomOut: Kicsinyítés
+  backToHome: Vissza a kezdőlapra
+  setIcon: Beállítás példányikonként
+  setIconSuccess: Sikeresen beállítva példányikonként
+  strokeWidth: Vonalszélesség
+  dropHint: Húzz ide képeket a galériához adáshoz
+  import: Fotók hozzáadása
+  images: Képek
+  copy: Kép másolása
+  copied: Vágólapra másolva!
+  setWallpaper: Beállítás háttérképként
+  setWallpaperSuccess: Beállítva példány háttérképeként!
+  export: Fájl mentése
+  exportSelected: Kijelöltek exportálása
+  exportSelectedTitle: Exportálási mappa kiválasztása
+  clearSelection: Kijelölés törlése
+  searchPlaceholder: Keresés név szerint…
+  noSearchResults: Nincs találat
+  noSearchResultsHint: Próbáld meg módosítani a keresési kifejezést
+  sort: Rendezés
+  sortDateDesc: Legújabb elöl
+  sortDateAsc: Legrégebbi elöl
+  sortSizeDesc: Legnagyobb elöl
+  sortSizeAsc: Legkisebb elöl
+  sortNameAsc: Név (A–Z)
+  sortNameDesc: Név (Z–A)
+  viewGrid: Nagy rács
+  viewGridCompact: Kompakt rács
+  viewList: Listanézet
+  editorTitle: Képernyőkép szerkesztése
+  layer: Réteg
+  dragToMove: Húzd a mozgatáshoz
+  transformHint: Húzd a kijelölést a mozgatáshoz • Húzd a fogantyúkat az átméretezéshez • Enter a véglegesítéshez
+  customColor: Egyéni szín
+  fill: Kitöltés
+  brushPreview: Ecsetméret előnézete
+  fontPreview: Betűméret előnézete
+  textBgNone: Nincs
+  textBgShadow: Árnyék
+  textBgBox: Keret
+  cropHint: Húzd a keretet a vágási terület kiválasztásához.
+  textPlacementHint: Enter az elhelyezéshez • Esc a megszakításhoz
+  layerMoveUp: Mozgatás feljebb
+  layerMoveDown: Mozgatás lejjebb
+  pixels: px
+  saveOverwrite: Felülírás
+  toolMove: Mozgatás és átméretezés (Ctrl+T / V)
+  toolPan: Mozgatás (Szóköz+Húzás)
+  transformLayer: Szabad átalakítás
+  applyTransform: Átalakítás alkalmazása (Enter)
+  cancelTransform: Mégse (Esc)
+  layerBackground: Háttér
+  layerPaint: Rajz
+  layerText: Szöveg
+  layerBlur: Homályosítás
+  toolPen: Toll
+  toolArrow: Nyíl
+  toolRect: Téglalap
+  toolCircle: Kör
+  toolLine: Vonal
+  toolHighlighter: Kiemelő
+  toolBlur: Pixelizálás / Homályosítás
+  applyCrop: Kivágás alkalmazása
+  cancelCrop: Kivágás megszakítása
+  fontSize: Betűméret
+  color: Szín
+  clear: Minden törlése
+  textApply: Szöveg elhelyezése
+  textBg: Háttér
+  resetZoom: Nagyítás visszaállítása
+search:
+  favorate: Gyűjtemény
+  local: Telepített
+  market: Piac
+  emptyInstalled: Még nincs semmi telepítve
+  browseMarket: Piac böngészése
+  noResults: Nincs találat
+  pageSize: Találatok oldalanként
+server:
+  launch: Szerver indítása
+  stop: Szerver leállítása
+  acceptingMinecraftVersion: Minecraft verzió elfogadása
+  addServer: Szerver hozzáadása
+  address: Szerver címe
+  addressHint: pl. mc.hypixel.net
+  bindUpstream: Összekapcsolás forrásként (upstream)
+  boundUpstream: Forrásszerver összekapcsolva
+  boundUpstreamHint: Ez a példány a csatlakoztatott szerver Minecraft verzióját követi.
+  creationHint: Kérlek, töltsd ki a szerver címét és pingeld a szervert
+  editServer: Szerver szerkesztése
+  emptyHint: Még nincsenek szerverek a példány servers.dat fájljában. Adj hozzá egyet a kezdéshez.
+  entryCount: '{count} szerver'
+  expectedVersions: Támogatott verziók
+  export: Exportáló szerver
+  exportNoFilesHint: Nincs kiszolgáló fájl. Egyszerre futtathatja a kiszolgálót a Local -on, hogy néhány fájlt generáljon.
+  exportOption: Szerver exportálási beállítások
+  exportSSHAuthenticationFailed: Az összes hitelesítési módszer sikertelen. Kérjük, ellenőrizze a felhasználónevet/jelszót vagy a privát kulcsot.
+  exportSSHOptions: SSH opciók
+  exportSSHPrivateKeyPath: SSH privát kulcs elérési útja
+  exportSSHRemotePath: Távoli kiszolgáló elérési útja
+  exportToFolder: Exportálás a mappába
+  filterVersion: Szűrő szerver válaszolt Minecraft verzió
+  host: Kiszolgáló
+  hostHint: A kiszolgáló állomáshelye (porttal együtt)
+  hostRequired: Kérjük, írja be a szerver IP -címét
+  ipAddress: IP cím
+  launchClient: Kliens indítása helyette
+  launchPinned: Rögzítve
+  launchTargetHint: Ez a példány közvetlenül a rögzített szerverhez csatlakozik. Visszaváltasz a kliensre?
+  maxPlayers: Maximális játékosokg
+  motd: Szerver MOTD
+  nameHint: A többjátékos listában megjelenő név
+  nogui: Nincs Server Gui
+  onlineMode: Online mód
+  pin: Szerver rögzítése
+  pinAfterSave: Mentés után rögzítés alapértelmezett indítási célként
+  ping: Ping
+  pings: Pingek
+  pinnedHeader: 'Rögzítve: {name}'
+  players: Játékosok
+  port: Port
+  clearLog: Napló törlése
+  log: Szervernapló
+  logWaiting: A szerver kimenete az indítás után itt jelenik meg.
+  remoteActionSuccess: Done.
+  remoteAdmin: Távoli szerver adminisztráció
+  remoteAuthMethod: Hitelesítés
+  remoteAuthPassword: Jelszó
+  remoteAuthPrivateKey: Privát kulcs
+  remoteBuildOfflinePackage: Offline csomag összeállítása
+  remoteConnected: Csatlakozva
+  remoteConnection: Kapcsolat
+  remoteDeployment: Telepítés
+  remoteDeploy: Telepítés
+  remoteDisk: Lemez
+  remoteConfigFiles: Konfigurációs fájlok
+  remoteExtraFiles: További fájlok
+  remoteForgetCredentials: Mentett adatok elfelejtése
+  remoteInstallService: Szolgáltatás telepítése
+  remoteLoad: Átlagos terhelés
+  remoteLog: Távoli napló
+  remoteMemory: Memória
+  remoteMods: Modok
+  remoteNoWorldSelected: Nincs kiválasztva példányvilág
+  remoteJavaRequired: A Java nem érhető el a távoli Linux gépen.
+  remoteLinuxRequired: Csak Linux SSH célpontok támogatottak.
+  remoteNotConfiguredHint: Töltsd ki a fenti kapcsolat adatait az állapot, vezérlés és naplózás engedélyezéséhez.
+  remotePathNotWritable: A távoli szerverkönyvtár nem írható.
+  remotePathWritable: A könyvtár írható
+  remotePolicyInitialize: Egyszeri inicializálás
+  remotePolicyMirror: Tükrözés (Mirror)
+  remotePolicyOverlay: Ráhelyezés (Overlay)
+  remotePolicyPreserve: Megőrzés
+  remotePreview: Módosítások előnézete
+  remotePhase:
+    connect: Connecting
+    error: Reconciliation failed
+    idle: Ready to reconcile
+    inspect: Inspecting target
+    install: Installing server
+    logs: Attaching console
+    ready: Desired state applied
+    service: Ensuring systemd service
+    start: Starting server
+    sync: Syncing desired state
+    world: Applying world policy
+  remoteRememberCredentials: Adatok megjegyzése (OS kulcstartó)
+  remoteReconcileReady: A célpont megegyezik a példánnyal, a konzol csatlakoztatva.
+  remoteRestartService: Újraindítás
+  remoteSavedCredentialsHint: Mentett adatok érvényben — hagyd üresen a megtartáshoz, vagy írd át a módosításhoz.
+  remoteService: systemd szolgáltatás
+  remoteServiceActive: Fut
+  remoteServerInstalled: Szerverfájlok telepítve
+  remoteServiceName: Szolgáltatás neve
+  remoteServiceNameHint: systemd --user egységnév, pl. mc-server
+  remoteSelectedFiles: '{count} szerverfájl kiválasztva'
+  remoteSelectFiles: Fájlok kiválasztása
+  remoteStartCommand: Indítási parancs
+  remoteStartCommandHint: pl. java -jar server.jar nogui
+  remoteStartService: Indítás
+  remoteStatus: Állapot
+  remoteSystemdRequired: A systemd felhasználói szolgáltatások nem érhetők el a távoli gépen.
+  remoteTargetName: Célpont neve
+  remoteStopService: Leállítás
+  remoteStopWatchLog: Követés leállítása
+  remoteTestConnection: Kapcsolat tesztelése
+  remoteTestConnectionSuccess: Sikeres kapcsolat.
+  remoteUninstallConfirmMessage: Ez letiltja és eltávolítja a systemd egységet a távoli gépen. A szerverfájlok megmaradnak.
+  remoteUninstallService: Szolgáltatás eltávolítása
+  remoteRunInstall: Telepítés vagy javítás
+  remoteWatchLog: Élő napló megtekintése
+  remoteWorldAlways: Csere minden szinkronizáláskor
+  remoteWorldDeployment: Példányvilág telepítése
+  remoteWorldDeploymentHint: A rutinszerű szinkronizálás soha nem tölt fel világot, hac穎k ez a szabály megengedi.
+  remoteWorldFirstInstall: Csak akkor inicializáljon, ha a célon nincs még világ
+  remoteWorldNever: Soha ne töltsön fel világot
+  remoteWorldPresent: Célállomás világa
+  remoteWorld: Világ
+  remoteWorldWillDeploy: A kiválasztott világ feltöltésre kerül ebben a szinkronizálásban.
+  serverName: Szerver neve
+  serviceInstall: Szolgáltatás telepítése
+  serviceManagedLaunch: Használja az OS szolgáltatást az indításhoz és leállításhoz
+  serviceManager: Rendszerszolgáltatás
+  serviceName: Szolgáltatás neve
+  serviceNameHint: Azonosító betűkkel, számokkal, pontokkal vagy kötőjelekkel
+  serviceNotInstalled: Nincs telepítve
+  serviceStartCommand: Indítási parancs
+  serviceSystemd: systemd --user
+  serviceWindows: Windows szolgáltatás
+  serviceWindowsCommandHint: A Java parancs ebből a példányból generálódik.
+  serversListTitle: Szerverlista
+  target: Szerver cél
+  targetLocal: localhost
+  targetLocalHint: Telepítse és futtassa a szervert ezen a számítógépen.
+  targetRemote: SSH cél
+  targetRemoteHint: Csatlakozás, telepítés, indítás és figyelés SSH-n keresztül.
+  unbindUpstream: Szétkapcsolás
+  unknown: Ismeretlen szerver
+  unknownDescription: Ismeretlen szerver. Frissítsd újra
+  unpin: Unpin
+  upload: Feltöltő szerver
+  upstreamUpToDate: A példányod verziója megegyezik a szerverével ({version}).
+  upstreamUpToDateHint: Nincs szükség frissítésre. Kattints az újraellenőrzéshez.
+  upstreamUpdateAvailable: A szerveren már a Minecraft {version} fut. Kattints az alkalmazáshoz.
+  upstreamUpdateHint: A szerver Minecraft verziójának beállítása erre a példányra.
+  useAsUpstreamHint: A példány a szerver által jelentett verziót fogja követni.
+  version: A szerver verzióigénye
+  versionHint: A Minecraft verzió a Pinghez
+  worldPreserve: Célvilág megőrzése
+  targetTogether: "XMCL Together"
+  targetTogetherHint: "Kezelt felhőszerver az XMCL Together segítségével — telepítsd ennek a példánynak a modpackját, és csak futás közben fizess."
+serverStatus:
+  nohost: Nem található a kiszolgáló!
+  ping: Pingelés...
+  refuse: A szerver elutasítot!
+  timeout: Szerver csatlakozási időtúllépés!
+agent:
+  bubbleQuickReply: "Válasz"
+  bubbleQuickReplyPlaceholder: "Gyors válasz… (Enter: küldés, Esc: bezárás)"
+  bubbleQuickReplySend: "Válasz küldése"
+  bubbleReply: "Csevegés megnyitása"
+  createSkinTitle: "Kinézet tervezése AI-val"
+  createSkinDesc: "Írd le a kívánt stílust, vagy alakítsd át a jelenlegi kinézetedet — Classic (4px) és Slim (3px) 3D rétegekkel."
+  createSkinCta: "Tervezés AI-val"
+  createSkinPrompt: "Segíts egyedi Minecraft kinézetet tervezni. Kérdezd meg a témát, karmodellt (Classic vagy Slim), színeket és ruházatot."
+  createSkinChipNew: "Új kinézet"
+  createSkinChipRemix: "Saját kinézet átalakítása"
+  createSkinRemixPrompt: "Töltsd be a jelenlegi Minecraft kinézetemet, hogy külön rétegen ruhákat vagy kiegészítőket adhassunk hozzá."
+  createBlueprintTitle: "Tervrajz építése AI-val"
+  createBlueprintDesc: "Írj le egy házat, tornyot vagy jelenetet, és az AI 3D voxel tervrajzot készít hozzá."
+  createBlueprintCta: "Létrehozás AI-val"
+  createBlueprintPrompt: "Segíts egyedi Minecraft voxel tervrajzot építeni. Kérdezd meg, milyen épületet, stílust és méretet szeretnék."
+  createBlueprintChipHouse: "Hangulatos kunyhó"
+  createBlueprintHousePrompt: "Készíts egy hangulatos középkori fa-kő kunyhó tervrajzot nyeregtetővel, lámpásos tornáccal és bútorokkal."
+  createBlueprintChipTower: "Őrtorony"
+  createBlueprintTowerPrompt: "Készíts egy középkori kő őrtorony tervrajzot csigalépcsővel, bástyával és világító lámpásokkal."
+  createResourcePackTitle: "Modellek és textúrák AI-val"
+  createResourcePackDesc: "Tervezz egyedi 3D blokkokat, tárgyakat vagy textúrákat, és exportáld azonnal engedélyezett erőforráscsomagként."
+  createResourcePackCta: "Létrehozás AI-val"
+  createResourcePackPrompt: "Segíts 3D modelleket vagy pixeltextúrákat tartalmazó Minecraft erőforráscsomagot készíteni. Kérdezd meg, mit szeretnék tervezni."
+  createResourcePackChipModel: "Egyedi 3D tárgy"
+  createResourcePackModelPrompt: "Segíts egyedi 3D Minecraft tárgy- vagy blokkmodellt tervezni és erőforráscsomagként exportálni."
+  createResourcePackChipRetexture: "Alap textúra átrajzolása"
+  createResourcePackRetexturePrompt: "Segíts megvizsgálni és átrajzolni egy alap Minecraft blokk vagy tárgy textúráját egy új erőforráscsomagba."
+  createDatapackTitle: "Adatcsomagok és építmények AI-val"
+  createDatapackDesc: "Készíts egyedi tárgyakat, interaktív blokkokat vagy természetesen generálódó építményeket a világodhoz."
+  createDatapackCta: "Létrehozás AI-val"
+  createDatapackPrompt: "Segíts egyedi Minecraft adatcsomagot vagy világépítményt készíteni a mentésemhez. Kérdezd meg, mit szeretnék."
+  createDatapackChipItem: "Tárgy és recept"
+  createDatapackItemPrompt: "Segíts készíteni egy adatcsomagot egyedi 3D tárggyal és barkácsrecepttel a világomhoz."
+  createDatapackChipStructure: "Világépítmény"
+  createDatapackStructurePrompt: "Segíts építmény-tervrajzot készíteni és természetesen generálódó adatcsomaggá csomagolni a világomhoz."
+  accessRequiredHint: Vásárolj XMCL előfizetést, vagy konfigurálj saját MI-szolgáltatót a beállításokban.
+  subscribeXmcl: XMCL előfizetés
+  notConfiguredHint: Állítson be egy API-kulcsot, modellt és OpenAI-kompatibilis végpontot a Beállítások → Általános → AI ügynök alatt. Használhat például OpenAI-t vagy Claude-kompatibilis átjárót.
+  abort: Generálás leállítása
+  callingTool: '{name} meghívása…'
+  confirmAccept: Folytatás
+  confirmAllowAll: Mindent engedélyez
+  confirmCancel: Mégse
+  confirmPending: Megerősítésre vár
+  confirmTitle: Asszisztens műveletének megerősítése
+  disabledPlaceholder: Az MI-asszisztens le van tiltva. Állíts be egy szolgáltatót a beállításokban.
+  emptyHint: Tegyél fel egy kérdést az összeomlásokról, modokról vagy a konfigurációról.
+  errorTitle: Hiba történt az asszisztens futtatásakor
+  inputPlaceholder: Kérdezz összeomlásokról, naplófájlokról vagy modokról…
+  notConfiguredTitle: Az asszisztens nem érhető el
+  openSettings: Beállítások megnyitása
+  passiveGameCrashed: A játék összeomlott
+  passiveGameExitCode: 'Kilépési kód: {code}'
+  passiveGameExited: A játék bezárult
+  passiveGameExitSignal: 'Szignál: {signal}'
+  passiveGameExitSummary: '{duration} · {result}'
+  passiveGameExitUnknown: Nincs kilépési állapot
+  reasoning: Gondolatmenet
+  toolArguments: Argumentumok
+  toolResult: Eredmény
+  toolRunning: Várakozás az eredményre…
+  marketConfirmMessage: Telepíted a(z) {name} elemet az aktuális példányba?
+  marketConfirmTarget: 'Cél: {instance}'
+  marketConfirmTitle: '{type} telepítése'
+  marketInstall: Telepítés
+  marketInstalled: Telepítve
+  marketInstallFailed: Nem sikerült telepíteni a(z) {type} elemet
+  marketType:
+    datapack: adatcsomag
+    mod: mod
+    modpack: modcsomag
+    resourcepack: erőforráscsomag
+    shader: shader csomag
+  marketResultCount: '{count} találat'
+  preview3dBlock: "Blokk"
+  preview3dGui: "GUI"
+  preview3dThirdPerson: "3. szem."
+  preview3dFirstPerson: "1. szem."
+  passiveGameStarted: A játék elindult
+  passiveGameStartedSummary: Minecraft {minecraft} · {version} · PID {pid}
+  passiveModDiagnosis: Modkompatibilitási jelentés
+  passiveModDiagnosisError: Kompatibilitás-ellenőrzési hiba
+  passiveModDiagnosisSummary: '{checked} mod ellenőrizve · {incompatibilities} inkompatibilitás · {duplicates} duplikáció'
+  passiveModDuplicate: 'Duplikált {mod}: {files}'
+  passiveModInstalled: '{version} telepítve'
+  title: XMCL Asszisztens
+  statusDisabled: Letiltva — jelentkezz be vagy állíts be szolgáltatót
+  reset: Új beszélgetés
+  thinking: Gondolkodás…
+  setupGuide: Beállítási útmutató
+  statusReady: Kész
+  statusWorking: Folyamatban…
+  suggestion1: Frissítsd ezt a példányt újabb Minecraft verzióra és igazítsd hozzá a modokat
+  suggestion2: A modjaim összeomlanak — keresd meg az okát és mondd el, hogyan javítsam meg
+  suggestion3: 'Modcsomag készítése: keress modokat egy adott funkcióhoz és telepítsd őket ide'
+  toggleHint: a váltáshoz
+  aiBalanceInsufficient: "Nincs elegendő XMCL Together egyenleged további AI hibaelhárításhoz. Töltsd fel az egyenleged a Többjátékos → Számlázás menüben."
+setting:
+  aboutLauncherNotice: NEM HIVATALOS MINECRAFT TERMÉK. NEM HAGYTA JÓVÁ A MOJANG VAGY A MICROSOFT, ÉS NEM KAPCSOLÓDIK HOZZÁJUK.
+  aiAgentApiKeyDescription: Állítson be OpenAI-kompatibilis szolgáltatót, például OpenAI-t vagy Claude-hoz használható átjárót. A kulcs helyileg, ezen az eszközön lesz tárolva.
+  aiAgentApiKeyPlaceholder: Illeszd be az API-kulcsot…
+  aiAgentEndpointPlaceholder: https://api.openai.com/v1/chat/completions
+  aiAgentModelPlaceholder: gpt-5.6 vagy claude-sonnet-4-5
+  themeStore:
+    name: Téma tár
+    description: Globális témák mentése és kezelése
+    savedThemes: Mentett témák
+    noSavedThemes: Még nincs mentett téma
+    saveToStore: Mentés a tárba
+    saveDialogTitle: Téma mentése
+    themeName: Téma neve
+    themeNameHint: A téma mentéséhez használt név
+    loadConfirmTitle: Lecseréled az aktuális témát?
+    loadConfirmMessage: A mentett téma betöltése lecseréli az aktuális témát. Készíts biztonsági mentést.
+    loadTheme: Téma betöltése
+  about: Körülbelül
+  aboutBmclDescription: A BMCL API kényelmes letöltéseket biztosít a Kínai Kontinensen lévő felhasználók számára
+  aboutContributors: 🧑‍💻 Közreműködők 🧑‍💻
+  aboutDenoDescription: Az XMCL a Deno Deploy egyszerű platformját használja kiszolgáló nélküli JavaScript alkalmazásokhoz
+  aboutLicense: MIT LICENSE
+  aboutLicenseInfo: Ingyenes kódaláírás Windows alatt a SignPath.io által biztosított, SignPath Foundation által tanúsított
+  aboutSponsors: 😇 Szponzorok 😇
+  advancedJavaOptions: Haladó Java beállítások
+  advancedSettings: Speciális beállítások
+  advancedSettingsHint: Veszélyes zóna - indító adatok visszaállítása vagy kezelése
+  apiSets:
+    auto: Automatikus (hálózat által meghatározott)
+    official: Eredeti (Mojang)
+  appearance: Megjelenés
+  appearanceDescription: Az indító megjelenésének testreszabása
+  appxUpdateHint: A Launcher letölti és futtatja a telepítőt. Ha a felugró telepítő nem sikerült, kérlek futtasd manuálisan.
+  authenticationSettings: Hitelesítés
+  backdropBlur: Háttérkép elmosódás
+  backgroundColorAbove: Háttérszín megjelenítése fedvényként
+  backgroundColorAboveDescription: Ezzel a háttérszín jelenik meg a háttérkép vagy a videó felett.
+  backgroundImage: Háttérkép
+  backgroundImageClear: törlés
+  backgroundImageDescription: Válassz ki egy képet háttérként vagy töröld
+  backgroundImageFit:
+    contain: Tartalmazza
+    cover: Elfedje
+    name: Illeszkedjen
+  backgroundImageUrl: Kép URL-je
+  backgroundImageUrlPlaceholder: Adja meg a kép HTTP/HTTPS URL-jét
+  backgroundMusic: Téma Háttérzene
+  backgroundMusicUrl: Zenei URL
+  backgroundMusicUrlPlaceholder: Írja be a zenéhez tartozó HTTP/HTTPS URL-t
+  backgroundType: Háttérkép típusa
+  backgroundTypeDescription: Speciális hatás megjelenítése a háttérben (Ez befolyásolhatja a teljesítményt)
+  backgroundTypes:
+    halo: Halo
+    image: Kép
+    none: Nincs
+    particle: Részecskék
+    video: Videó
+  backgroundVideo: Háttér videó
+  backgroundVideoDescription: válassz vagy törölj videót
+  backgroundVideoUrl: Videó URL-je
+  backgroundVideoUrlPlaceholder: Adja meg a videó HTTP/HTTPS URL-címét
+  backgroundVideoVolume: Videó hangereje
+  backgroundVideoVolumeDescription: Húzd el a csúszkát a videó hangerejének beállításához
+  changeRootLocation: Módosítás
+  checkUpdate: Frissítés keresése
+  colorTheme:
+    appBarColor: Alkalmazássáv színe
+    borderColor: Szegély színe
+    backgroundColor: Háttér színe
+    cardColor: Lap színe
+    dialogColor: Párbeszédablak színe
+    fontColor: Betűszíne
+    description: A téma színeinek módosítása
+    errorColor: Hiba színe
+    name: Téma színe és elmosódása
+    primaryColor: Elsődleges szín
+    sideBarColor: Oldalsáv színe
+    warningColor: Figyelmeztetés színe
+  darkTheme: Téma
+  darkThemeDescription: Válaszd a sötét vagy világos témát
+  developerMode: Fejlesztői mód
+  developerModeDescription: Fejlesztői mód a saját írt mod tesztelésére irányul
+  apiEnvironment: API-környezet
+  apiEnvironmentDescription: 'Válaszd ki, melyik XMCL háttérkörnyezethez csatlakozzon az indító. A Staging elkülönített tesztszervereket és külön fiók-munkameneteket használ; az alkalmazáshoz újraindítás szükséges.'
+  apiEnvironmentOverriddenDescription: Ebben a munkamenetben az XMCL_API_ENV környezeti változó vezérli.
+  apiEnvironmentProduction: Éles (xmcl.app)
+  apiEnvironmentStaging: 'Staging (*-staging.xmcl.app)'
+  apiEnvironmentStagingBadge: STAGING
+  apiEnvironmentStagingTooltip: Csatlakozva az XMCL Staging API-khoz (api/ai/signaling-staging.xmcl.app). Kattints a Beállítások megnyitásához.
+  apiEnvironmentRestartHint: Indítsd újra az XMCL-t az új API-környezet alkalmazásához.
+  apiEnvironmentRestartNow: Újraindítás most
+  disableTelemetry: Telemetria kikapcsolása
+  disableTelemetryDescription: Az XMCL összegyűjti a játékindítási és a felhasználói bejelentkezési eseményeket.
+  enableDedicatedGPUOptimization: Dedikált GPU hozzárendelése
+  enableDedicatedGPUOptimizationDescription: Ez az opció dedikált GPU-t rendel a Minecraft folyamathoz.
+  enableDiscord: Discord státusz engedélyezése
+  enableDiscordDescription: Ez folyamatosan frissíti az launcher állapotát a discordra.
+  enableSandbox: Folyamat-homokozó engedélyezése
+  enableSandboxDescription: A Minecraft folyamatainak elkülönítése operációs rendszer szintű homokozóval (AppContainer / Seatbelt / Bubblewrap) az érzékeny fájlok védelme érdekében.
+  enterUrl: Írja be az URL-t
+  exportSettings: Beállítások exportálása
+  exportSettingsHint: Jelenlegi beállítások mentése fájlba
+  general: Általános
+  githubRelease: Github kiadás
+  globalJava: Előnyben részesített Java
+  globalJavaHint: Automatikus módban először ezt a Java-t próbálja meg, és csak akkor tér vissza az automatikus felismeréshez, ha az nem kompatibilis a játékverzióval.
+  globalSetting: Globális példány beállítás
+  globalSettingHint: Az példány alapértelmezés szerint ezeket a beállításokat fogja használni.
+  importSettings: Beállítások importálása
+  importSettingsHint: Beállítások betöltése korábban exportált fájlból
+  installJava: Java telepítése
+  instanceTheme:
+    activeDescription: |-
+      Ez a példány egyéni témát használ.
+      A globális téma használatához törölheti.
+    description: |-
+      Egyéni téma engedélyezése ehhez a példányhoz.
+      Ezzel létrejön az aktuális globális téma másolata.
+    name: Példány téma
+  java: Java-beállítások
+  javaInstaller:
+    noCompatibleBuilds: Nem található kompatibilis Java-build.
+    retry: Újrapróbálkozás
+    preferredVendor: Előnyben részesített Java-szolgáltató
+    preferredVendorDescription: Automatikus Java-telepítéskor ezt a szolgáltatót részesíti előnyben a program.
+    showAllVersions: Összes verzió
+  javaProfiles: Java-profilok
+  language: Nyelv
+  languageDescription: A megjelenített nyelv
+  latestVersion: Legújabb verzió
+  layout:
+    default: Alap elrendezés
+    focus: Fókusz elrendezés
+  layoutDescription: Válaszd ki az indító felületének elrendezését.
+  layoutTitle: Elrendezési stílus
+  expandNewInstances: 'Új példányok megnyitása kibontott nézetben'
+  expandNewInstancesDescription: 'Az új példányok kibontott irányítópulttal nyílnak meg. A meglévő példányok elrendezése nem változik.'
+  modrinthLayout: 'Modrinth-stílusú példánynézet'
+  modrinthLayoutDescription: 'A példányok megjelenítése a Modrinth alkalmazás stílusú fejléccel és fülsávval az alapértelmezett irányítópult helyett.'
+  modrinthLayoutOverview: 'Áttekintés'
+  linuxEnableDedicatedGPUOptimization: Dedikált GPU engedélyezése Linuxon
+  linuxEnableDedicatedGPUOptimizationDescription: A játékot dedikált videokártyás környezeti változókkal indítja (DRI_PRIME=1, __NV_PRIME_RENDER_OFFLOAD=1).
+  linuxTitlebar: Saját címsáv
+  linuxTitlebarDescription: A natív linuxos címsor használata az launcherhez
+  location: Tárolási hely
+  linkedDirectoriesPrimary: Elsődleges
+  linkedDirectoriesDescription: Kezeld az elsődleges játékmappádat, és csatolj további Minecraft mappákat, hogy azok példányait, modjait és mentéseit másolás nélkül, közvetlenül tölthesd be
+  linkedDirectoriesAdd: Mappa hozzáadása
+  linkedDirectoriesScanAll: Összes újravizsgálata
+  linkedDirectoriesScan: Mappa újravizsgálata
+  linkedDirectoriesRename: Mappa átnevezése
+  linkedDirectoriesCount: '{count} példány'
+  linkedDirectoriesUnlink: Mappa leválasztása
+  linkedDirectoriesUnlinkHint: Mappa leválasztása az indítóról (a lemezen lévő fájlok NEM törlődnek)
+  linkedDirectoriesAdded: '"{name}" csatolva ({count} példány található)'
+  linkedDirectoriesScanned: Vizsgálat kész ({count} aktív példány)
+  linkedDirectoriesManagedError: Ez a mappa már be van állítva elsődleges játékkönyvtárként
+  linkedDirectoriesAddError: Nem sikerült csatolni a kiválasztott mappát
+  linkedDirectoriesConflictTitle: Duplikált példányok találhatók
+  linkedDirectoriesConflictDescription: Ugyanaz a példány több mappában is megtalálható. Válaszd ki, melyik mappa verzióját jelenítsük meg (a lemezen lévő fájlok nem törlődnek).
+  linkedDirectoriesConflictKeepBoth: Mindkét példány megjelenítése
+  linkedDirectoriesConflictApply: Kijelölés alkalmazása
+  manualUpdateHint: Kattints ide a frissítések kézi kereséséhez.
+  maunalUpdateHint: A verzió nem frissíthető automatikusan. Kérlek, töltsd le újra az launchert a weboldalról!
+  maxSockets: Kiszolgálónként
+  maxSocketsDescription: Korlátozza a maximálisan engedélyezhető foglalatok számát állomásonként vagy az összes állomáson összesen. A 0 azt jelenti, hogy nincs korlátozás.
+  maxSocketsTitle: Max HTTP foglalatok
+  memoryAssignment: Memória hozzárendelés
+  migrateFromOther: Importálás másik indítóból
+  minecraftOptions: Minecraft beállítások
+  name: Globális beállítás | Globális beállítások
+  network: Hálózati beállítások
+  newsPosition: Hírek elhelyezkedése
+  officialWebsite: Hivatalos weboldal
+  particleMode:
+    bubble: Buborék
+    name: Részecske mód
+    push: Tolás
+    remove: Eltávolítás
+    repulse: Visszaverődés
+  particleModeDescription: Jelöld ki a részecske kattintási viselkedését
+  quickLaunchSettings: Gyors indítás
+  replaceNative: Natív könyvtárak helyettesítése
+  replaceNativeDescription: Cserélje ki a natív könyvtárakat a számítógép archívumának megfelelően.
+  replaceNatives:
+    all: Összes
+    legacy: Csak a Legacy verzió
+  resetAllSettings: Minden beállítás visszaállítása
+  resetAllSettingsConfirmMessage: Ez véglegesen törli az összes beállítást, fiókot, példányt, csoportot és gyorsítótárazott adatot. Ez a művelet nem vonható vissza. Biztos vagy benne?
+  resetAllSettingsConfirmTitle: Visszaállítja az összes beállítást?
+  resetAllSettingsHint: Az indító visszaállítása gyári alapértelmezésre (mindent töröl)
+  resetAllSettingsSuccess: Minden beállítás sikeresen visszaállt az alapértelmezettre.
+  resetSettingsError: 'Hiba a beállítások visszaállításakor: {error}'
+  resetToDefault: Visszaállítás alapértelmezettre
+  resetTheme: Téma visszaállítása
+  resetThemeConfirm: Visszaállítod a téma színeit és elmosási beállításait az alapértelmezett értékekre? A többi témabeállítás nem változik.
+  select: kiválasztás
+  settingsExported: A beállítások sikeresen exportálva.
+  settingsImportError: Hiba a beállítások importálásakor.
+  settingsImported: A beállítások sikeresen importálva.
+  settingsReloadHint: Az indító újraindítása szükséges a változtatások érvénybe lépéséhez.
+  showNewsHeader: Hírszalag megjelenítése
+  showRootLocation: Megjelenítés
+  sidebarAlign: Oldalsáv igazítása
+  sidebarAutoHide: Oldalsáv automatikus elrejtése
+  sidebarAutoHideHint: Az oldalsáv automatikus elrejtése, amikor az egér eltávozik
+  sidebarClassic: Klasszikus
+  sidebarNotch: Bevágás
+  sidebarPosition: Oldalsáv pozíciója
+  sidebarScale: Oldalsáv méretezése
+  sidebarShowOnlyPinned: Csak rögzítettek megjelenítése
+  sidebarShowOnlyPinnedHint: Csak a rögzített példányok megjelenítése az oldalsávon
+  sidebarStyle: Oldalsáv stílusa
+  sidebarStyleHint: Válassza ki az oldalsáv megjelenési stílusát
+  sidebarTabLayout: Elrendezés
+  sidebarTabItems: Elemek és sorrend
+  sidebarTabTools: Extra eszközök
+  sidebarPosLeft: Balra
+  sidebarPosRight: Jobbra
+  sidebarPosTop: Felül
+  sidebarPosBottom: Alul
+  sidebarIconShape: Ikon alakja
+  sidebarShapeRounded: Lekerekített
+  sidebarShapeCircle: Kör
+  sidebarShapeSquare: Négyzet
+  sidebarCompact: Kompakt mód
+  sidebarCompactHint: Keskenyebb oldalsáv használata szorosabb ikontávolsággal
+  sidebarShowDividers: Elválasztók megjelenítése
+  sidebarShowDividersHint: Elválasztóvonalak megjelenítése az oldalsáv szakaszai között
+  sidebarShowInstances: Példánylista megjelenítése
+  sidebarShowInstancesHint: A példányok és mappák megjelenítése közvetlenül az oldalsávon
+  sidebarShowAddInstance: Példány hozzáadása gomb megjelenítése
+  sidebarShowAddInstanceHint: A gyors példánylétrehozó (+) gomb megjelenítése az oldalsávon
+  sidebarNotchStyle: Bevágás dokkolási stílusa
+  sidebarNotchFloating: Lebegő
+  sidebarNotchAttached: Szélhez dokkolt
+  sidebarNotchShowTrigger: Széljelző megjelenítése
+  sidebarNotchShowTriggerHint: Finom széljelző megjelenítése, amikor a bevágás stílusú oldalsáv rejtve van
+  sidebarNotchHideDelay: Automatikus elrejtés késleltetése
+  sidebarNotchMaxInstances: Látható példányok
+  sidebarAlwaysVisible: Mindig látható
+  sidebarDragHint: Húzza ide vagy közvetlenül az oldalsávra az elemeket az átrendezéshez vagy szakaszok közötti áthelyezéshez. A Beállítások mindig látható marad.
+  sidebarDragNotchHint: Húzza a szabad mozgatáshoz, vagy engedje el egy szél közelében a dokkoláshoz
+  sidebarSectionTop: Felső szakasz
+  sidebarSectionBottom: Alsó szakasz
+  sidebarMoveUp: Mozgatás fel
+  sidebarMoveDown: Mozgatás le
+  sidebarSwapSection: Áthelyezés másik szakaszba
+  sidebarHideItem: Elrejtés az oldalsávról
+  sidebarCustomize: Oldalsáv testreszabása
+  sidebarLockLayout: Elrendezés zárolása
+  sidebarUnlockLayout: Elrendezés feloldása
+  sidebarLayoutLocked: Elrendezés zárolva
+  sidebarLayoutUnlocked: Húzd és ejtsd aktív
+  sidebarFlipOrientation: Tájolás megfordítása
+  sidebarDockToEdge: Dokkolás a szélhez
+  sidebarIconSize: Ikonméret
+  sidebarItemGap: Ikontávolság
+  sidebarCornerRadius: Saroklekerekítés
+  sidebarIndicatorStyle: Aktív jelző
+  sidebarIndicatorPill: Kapszula
+  sidebarIndicatorGlow: Ragyogás
+  sidebarIndicatorBar: Szélsáv
+  sidebarIndicatorNone: Nincs
+  sidebarHoverEffect: Rámutatási animáció
+  sidebarHoverNone: Nincs
+  sidebarHoverScale: Nagyítás
+  sidebarHoverLift: Megemelés
+  sidebarShowBorder: Üvegkeret
+  sidebarShowBorderHint: Finom, félig áttetsző keret hozzáadása az oldalsáv köré
+  sidebarAutoHideShortcutHint: Automatikus elrejtés, ha nincs rajta az egér (Alt+S a megtekintéshez)
+  sidebarExport: Exportálás
+  sidebarExportCopied: Másolva
+  sidebarImport: Importálás
+  sidebarImportPlaceholder: Illessze be az exportált oldalsáv JSON-konfigurációt...
+  sidebarImportHint: Illesszen be egy korábban exportált JSON-konfigurációt az alkalmazásához
+  sidebarImportInvalid: Érvénytelen oldalsáv JSON-konfiguráció
+  sidebarImportApply: Alkalmazás
+  sidebarCategoryAll: Összes
+  sidebarCategoryInstance: Példány
+  sidebarCategoryUtility: Eszközök
+  streamerMode: Közvetítés mód
+  streamerModeDescription: Ez elrejti a személyes adatait, például az e-mail címét az launcherben.
+  theme:
+    dark: Sötét téma
+    light: Világos téma
+    system: Rendszer téma használata
+  themeExport: Téma exportálása
+  themeBorderRadius: Lekerekített sarkok
+  themeBorderRadiusDescription: A kártyák, párbeszédablakok, menük és panelek lekerekített sarkainak be- vagy kikapcsolása.
+  themeFont: Betűtípus
+  themeFontDescription: Módosítsa az indító betűtípusát.
+  themeFontUrl: Betűtípus URL-je
+  themeFontUrlPlaceholder: Írja be a HTTP/HTTPS URL-t a betűtípushoz
+  themeImport: Téma importálása
+  themeResetFont: Betűtípus visszaállítása
+  themeSelectFont: Válassza a Betűtípus lehetőséget
+  themeSettings: Téma
+  themeShare: Téma megosztása
+  themeShareDescription: Megoszthatja a témát a barátjával.
+  update: Frissítés
+  useBmclAPI: BMCL API használata
+  useBmclAPIDescription: Használd a BMCLAPI-t a Minecraft letöltéséhez, ha a kínai kontinensen tartózkodsz. (Ez nem befolyásolja, ha nem a kínai kontinensen tartózkodik.)
+  useProxy: HTTP Proxy
+  useProxyDescription: A http-kérés proxy-kiszolgálójának címe
+  viewBackgroundMusic: Zenék megtekintése
+  setAsBackground:
+    global: Beállítás indító háttereként
+    instance: Beállítás példány háttereként
+    successGlobal: Háttérkép frissítve.
+    successInstance: Példány háttérképe frissítve.
+    failed: Nem sikerült beállítani a háttérképet
+  multiplayerTransport: Together adatátvitel
+  multiplayerTransportDescription: Válaszd ki a Together által használt WebRTC implementációt. A módosítás lekapcsolja az aktív résztvevőket.
+  aiAgentApiKey: MI-asszisztens API-kulcs
+  aiAgentApiKeyNotNeeded: Nincs szükség API-kulcsra
+  aiAgentApiKeyNotNeededHint: Ehhez a modellhez vagy végponthoz nincs szükség API-kulcsra.
+  aiAgentCustom: Egyéni szolgáltató
+  agentControl: Ügynökvezérlés
+  agentControlDescription: Loopback MCP-kiszolgáló ezen a számítógépen. Nem jelentkezik be, és nem olvassa a fióktokeneket. Egy helyi kliens használhatja az indító példányait, és szerkesztheti a bennük lévő fájlokat.
+  agentControlEnabled: Ügynökvezérlés engedélyezése
+  agentControlEnabledDescription: A 127.0.0.1 címen figyel, amíg az indító fut. Kikapcsolása leállítja a kiszolgálót.
+  agentControlEnabledEnv: Az XMCL_AGENT_CONTROL_ENABLED felülírja ezt a kapcsolót.
+  agentControlPort: Port
+  agentControlPortDescription: A 0 szabad portot kér az operációs rendszertől. A kötött URL lent látható.
+  agentControlPortEnv: Az XMCL_AGENT_CONTROL_PORT a(z) {port} portot használja.
+  agentControlEndpoint: Végpont
+  agentControlEndpointOff: Nem figyel
+  aiAgentEndpoint: API végpont
+  aiAgentModel: Modell neve
+  customCss:
+    globalToggle: Egyéni CSS engedélyezése
+    advancedDescription: Felülírhatod az indító jelenlegi stílusát saját CSS-sel.
+    assistantHint: Írd le a kívánt megjelenést, és megírom a CSS-t neked.
+    assistantSuggestion1: Tedd az oldalsávot félig áttetszővé
+    assistantSuggestion2: Adj finom átmenetes hátteret a kártyáknak
+    assistantTitle: CSS Asszisztens
+    dropHint: Húzz ide egy .css fájlt a betöltéséhez
+    editorPlaceholder: /* Ide írd a saját CSS kódodat */
+    openInDialog: Megnyitás az asszisztens ablakban
+    title: Egyéni CSS
+    warning: Az egyéni CSS lehetővé teszi az indító bármely részének testreszabását. Légy óvatos az ismeretlen forrásból származó CSS beillesztésekor.
+  aiAgentApiKeyClear: Kulcs törlése
+  aiAgentApiKeyEmpty: Illeszd be az API-kulcsodat
+  aiAgentApiKeySaved: Mentve
+  aiAgentApiKeyStored: Kulcs elmentve — írj a cseréhez
+  aiAgentBuiltin: Beépített
+  aiAgentEndpointDescription: Chat completions végpont URL címe.
+  aiAgentModelDescription: A chat completion kérésekben küldendő modell neve.
+  useDesktopBackground: Jelenlegi asztali háttérkép használata
+  devModeLabel: Fejlesztői mód
+  livePreview: Élő előnézet
+  appImageUpdateMode: AppImage frissítéskezelés
+  appImageExternalMode: Külső kezelő / kézi csere (alapértelmezett)
+  appImageSelfMode: XMCL által kezelt (én kezelem ezt az AppImage-et)
+  appImageAutoDownload: Frissítések automatikus letöltése
+  appImageAutoInstall: Letöltött frissítések telepítése kilépéskor
+  appImageExternalUpdateHint: Ha alkalmazáskezelővel telepítette, ott frissítse, és tartsa meg a külső módot. Ellenkező esetben maga cserélje le az AppImage fájlt a meglévő elérési útján. Külső módban az XMCL nem tölt le és nem telepít frissítéseket, és nem módosítja az alkalmazáskezelő bejegyzéseit vagy az asztali indítókat.
+  appImageSelfUpdateHint: Csak olyan AppImage esetén válassza az önálló kezelést, amelyet maga kezel, nem pedig egy alkalmazáskezelő. A beépített frissítésekhez az AppImage abszolút elérési útja szükséges, amelynek fájlneve nem tartalmaz verziószámot (például xmcl.AppImage). Ha a név verziószámot tartalmaz, például 0.73.0, zárja be az XMCL-t, nevezze át maga a fájlt, módosítsa az asztali indítóját erre az állandó elérési útra, majd indítsa újra az alkalmazást. Addig a frissítéseket kézzel kell elvégezni. Az XMCL nem nevezi át ön helyett a fájlokat. A mód megváltoztatása után keressen újra frissítéseket.
+settingLabel:
+  global: Globális
+  globalHint: Ez a beállítás követi a globális beállítást
+  local: Helyi
+  localHint: Ezt a beállítást az aktuális példány módosítja
+setup:
+  layout:
+    description: Based on your previous launcher and playstyles, here is the layout we recommend. You can pick any option below.
+    items:
+      lightweight:
+        badge: Lightweight
+        desc: Pin Mods, Resource Packs and Saves directly on the sidebar for instant access without multi-instance clutter.
+        title: Lightweight Shortcuts
+      modrinth_pro:
+        badge: Modpack / Modrinth Style
+        desc: Multi-instance sidebar paired with the Modrinth-style banner and tabs for heavy modpacks and authors.
+        title: Heavy Modpack Mode
+      multi_instance:
+        badge: Classic Multi-Instance
+        desc: Switch instances in the sidebar with a clean Focus Home for everyday play.
+        title: Multi-Instance Focus
+    name: Layout Preview
+    recommended: Recommended
+    storyTitle: Recommended layout for you
+  welcome:
+    name: Welcome
+    subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
+    title: Welcome to X Minecraft Launcher
+  intent:
+    multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
+    profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
+    selectedCount: '{count} selected'
+    dashboardLayout: Dashboard Layout
+    focusLayout: Focus Layout
+    livePreview: Live Preview
+    storyTitle: Tailor your launcher
+    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    items:
+      builder:
+        desc: Blueprints, shaders, resource packs and creative worlds
+        title: Building
+      full:
+        desc: Keep all features and panels visible
+        title: Full Mode
+      modded_play:
+        desc: Play mods and modpacks from Modrinth or CurseForge
+        title: Mods & Modpacks
+      modpack_author:
+        desc: Create, maintain and export modpacks
+        title: Modpack Author
+      pvp:
+        desc: Fast launch, servers and PvP resource packs
+        title: PvP
+      redstone_tech:
+        desc: Technical Minecraft, blueprints and mods
+        title: Redstone & Tech
+      server_host:
+        desc: Manage servers, multiplayer and instances
+        title: Server Host
+      vanilla_play:
+        desc: Clean and simple vanilla Minecraft experience
+        title: Vanilla Play
+    name: Your Playstyle
+    reconfigureHint: This only sets your initial layout. You can customize any sidebar or home item anytime in Settings.
+  source:
+    chooseFolder: Choose Folder
+    selectFolderPrompt: Select your {launcher} folder to import instances (optional)
+    selectFolderTitle: Select {launcher} Folder
+    willImportOnFinish: Instances from this folder will be imported after setup completes
+    freshStartHint: Starting fresh! We will get everything ready for you automatically.
+    storyTitle: Returning player, or brand new to Minecraft?
+    description: Tell us which launcher you used before so we can help you migrate your instances.
+    items:
+      curseforge:
+        desc: Import CurseForge modpacks and instances
+        title: CurseForge
+      hmcl:
+        desc: Migrate from HMCL
+        title: HMCL
+      modrinth:
+        desc: Import Modrinth App profiles
+        title: Modrinth App
+      new_player:
+        desc: First time playing Minecraft or starting fresh
+        title: New to Minecraft
+      other:
+        desc: Another launcher or custom setup
+        title: Other
+      pcl2:
+        desc: Migrate from PCL2
+        title: PCL2
+      prism_mmc:
+        desc: Import Prism Launcher or MultiMC instances
+        title: Prism / MultiMC
+      vanilla:
+        desc: Import from the official Minecraft Launcher
+        title: Official Launcher
+    migrateHint: You can import existing instances and data from your previous launcher now or later in Settings.
+    name: Previous Launcher
+    openMigrate: Open Migration Wizard
+  account:
+    storyTitle: Who is joining the adventure?
+    description: Jelentkezz be a játékfiókodba. Ha nincs, most kihagyhatod.
+    name: Játékfiók hozzáadása
+    skip: Most kihagyom
+  appearance:
+    name: '@:setting.appearance'
+  dataRoot:
+    change: Change
+    compactLabel: Game data will be stored at {path}
+    description: Az adatgyökér nem egy közös .minecraft könyvtár. Mivel az XMCL adatok könyvtárszerkezet különbözik a vanilla könyvtárszerkezettől, nem javasoljuk, hogy a a közös .minecraft könyvtárat adatgyökérként használni.
+    drives: Ajánlott helyek
+    name: Adatmappa beállítása
+  defaultLayoutDescription: Az alapértelmezett elrendezés a játék "példány" koncepcióját próbálja erősíteni. Úgy néz ki, mint az olyan alkalmazások, mint a Discord. Más játékindító alkalmazások, mint a Steam stb. is inspirálták.
+  defaultPath: Alapértelmezett útvonal
+  error:
+    badDataRoot: Érvénytelen könyvtár az indítóadatokhoz! Kérjük, próbálkozzon más könyvtárral!
+    exists: A kiválasztott könyvtár nem üres. Ez rendben van, de kérjük, készítsen biztonsági mentést az adatokról.
+    invalidChar: |-
+      Az elérési út érvénytelen karaktereket tartalmaz!
+      Ez okozhatja, hogy a Minecraft nem kezdődik!
+      A plakán csak angol karaktereket és szimbólumot használ!
+    noPermission: Az launchernek nincs jogosultsága a kiválasztott könyvtárhoz! Kérlek, próbálj meg egy másikat.
+    nonDictionary: A kiválasztott útvonal egy fájl! Kérlek válasszon ki egy könyvtárat!
+  focusLayoutDescription: A fókusz elrendezés a Minecraft Launcher régi elrendezése. Ezt úgy tervezték egyetlen példány vagy néhány példány használatára tervezték.
+  game:
+    name: Létező játék beimportálása
+  locale:
+    description: Válaszd ki a kívánt nyelvet, ha van! Ha nem látod az anyanyelvedet, és segíteni szeretnél, akkor látogass el a Githubra, hogy pull requesteket küldj a fordításhoz!
+    language: Nyelv
+    name: Nyelv beállítása
+  path: Jelenlegi útvonal
+shaderPack:
+  linkShared: Árnyékolócsomagok megosztása példányok között
+  linkSharedHint: Kösse össze ennek a példánynak a shaderpacks mappáját a globális megosztott mappával, hogy minden példány ugyanazokat az árnyékolócsomagokat használja. A meglévő csomagok a megosztott mappába kerülnek.
+  disabled: Shader pack kikapcsolása
+  dropHint: Shader pack importálása
+  empty: Nincs kijelölt shader csomag
+  enable: '{name} shader pack használata'
+  enabled: Engedélyezett Shader Pack
+  manage: Shader packek kezelése
+  name: Shader Pack
+  noShaderMod: Nincs telepítve Shader Mod
+  noShaderModHint: A shader nem használható shader mod nélkül
+  noShaderModInstallHint: A shader csomag betöltéséhez telepítenie kell a következő modok egyikét.
+  searchHint: Shader Pack keresése
+  selectSearchHint: Keresés és Shader Pack kiválasztása
+  showDirectory: Shader pack könyvtár megjelenítése
+  showFile: Shader pack megjelenítése a mappában
+  market: Shaderpiac
+  noPacks: Nincs shadercsomag telepítve
+  search: Shadercsomagok keresése...
+  'off': Ki
+  noLocalPacksFound: Nem található a keresésnek megfelelő helyi shader csomag.
+  noPacksInstalled: Nincsenek telepített shader csomagjaid.
+  translate:
+    badge: "Fordított"
+    dirInstance: "ebben a példányban"
+    dirShared: "ebben a példányban és a megosztott mappában"
+    shareLinkedHint: "Ez a példány már megosztja a shaderpacks mappáját; a másolat közvetlenül oda kerül."
+    shareLocalHint: "Nincs bejelölve — a másolat csak ennek a példánynak a shaderpacks mappájába kerül mentésre."
+    shareNotLinkedHint: "Bejelölve — egy további másolat is készül a megosztott mappába a többi példány számára; ez a példány továbbra is listázza."
+    shareTitle: "Fordított shader csomag megosztása"
+    writtenTo: "{file} létrehozva ({dir}), {count} új fordítással"
+    disclosure: "Az indítás elküldi a shader csomag hiányzó nyelvi bejegyzéseit a beállított AI szolgáltatódnak. Az eredeti fájl változatlan marad. Használathoz válaszd ki a lefordított ZIP fájlt a játékban. Újrafordításkor az azonos nevű másolat felülíródik."
+shared:
+  collapse: Összecsukás
+  expand: Kibontás
+  showInFolder: Megjelenítés a mappában
+  defaultOption: Alapértelmezett
+  close: Bezárás
+  pressKeyCombination: Nyomjon meg egy billentyűkombinációt...
+  add: Új
+  author: Készítő
+  back: Vissza
+  browse: Böngészés
+  cancel: Mégsem
+  checkUpgrade: Frissítések ellenőrzése
+  client: Kliens
+  description: Leírás
+  disable: Letiltás
+  download: Letöltés
+  edit: Szerkesztés
+  enable: Engedélyezés
+  filter: Szűrő
+  install: Telepítés
+  installed: Telepítve
+  keepSelected: Tartsa kiválasztva
+  manage: Modok kezelése
+  more: "Továbbiak"
+  name: Név
+  next: Következő
+  'no': Nem
+  ok: Oké
+  openFolder: Mappa megnyitása
+  previous: Előző
+  refresh: Frissítés
+  remove: Eltávolítás
+  search: Keresés
+  select: "Kiválasztás"
+  server: Szerver
+  skipForNow: Most hagyd ki
+  upgrade: Frissítés
+  'yes': Igen
+  delete: Törlés
+  reset: Visszaállítás
+  missing: hiányzik
+  copy: Másolás
+  copied: Másolva
+  save: Mentés
+  healthy: Rendben
+  unused: nem használt
+  copyFailed: A másolás sikertelen
+  copyFailedHint: Nem sikerült a vágólapra másolni
+  failed: Sikertelen
+  view: Megtekintés
+  loading: 'Betöltés...'
+sidebar:
+  pin: Rögzít
+  unpin: Rögzítés feloldása
+sortBy:
+  alphabetAsc: Rendezés ábécé szerint (emelkedő)
+  alphabetDesc: Rendezés ábécé szerint (csökkenő)
+  timeAsc: Rendezés módosítási idő szerint (növekvő)
+  timeDesc: Rendezés módosítási idő szerint (csökkenő)
+  name: Rendezés
+store:
+  popularity: Népszerűség / követések
+  discover: Fedezze fel
+  latestMinecraft: Legfrissebb Minecraft verzió
+  name: Modcsomag piac
+  searchResult: Keresés eredménye
+  trending: Felkapott
+  empty: Nem található modpack
+  emptyHint: Próbáld módosítani a szűrőket vagy a keresést.
+  searchHint: Modpackok keresése...
+tag:
+  create: Címke létrehozása
+  createSelected: Címke létrehozása a kiválasztotthoz
+task:
+  running: Folyamatban...
+  succeed: Befejezve
+  eta: kb. {time} van hátra
+  remaining: '{size} van hátra'
+  totalRemaining: '{size} maradt'
+  op:
+    update: Frissítés
+    export: Exportálás
+    duplicate: Kettőzés
+  cancelled: Törölt
+  clear: Befejezett folyamatok törlése
+  connection:
+    connected: csatlakoztatva
+    free: Ingyenes
+    pending: Függőben levő
+    queued: Sorban
+    running: Futó kapcsolat
+    size: teljes számlálás
+    hosts: Kapcsolati kiszolgálók
+    speed: Sebesség
+  connections: Hálózati kapcsolatok
+  empty: Nincs futó folyamat
+  failed: Sikertelen
+  manager: Folyamatkezelő
+  nTaskRunning: '{count} folyamat fut'
+  name: Folyamat | Folyamatok
+  pause: Szüneteltetés
+theme:
+  selectImage: Válassza a Kép lehetőséget
+  selectMusic: Válassza a Zene lehetőséget
+  selectVideo: Válassza a Videó lehetőséget
+  title: XMCL
+title: XMCL
+transportType:
+  host: Kiszolgáló jelölt
+  prflx: Peer Reflexív jelölt
+  relay: Relay jelölt
+  srflx: Kiszolgáló Reflexív jelölt
+turnRegion:
+  fr: Franciaország
+  guangzhou: Kuangcsou, Kína
+  hk: Hong Kong
+  liaoning: Liaoning, Kína
+  po: Lengyelország
+tutorial:
+  feedbackDescription: Ha bármilyen probléma merül fel, kérlek, kattints erre a gombra, hogy visszajelzést küldj!
+  hideNewsHeaderDescription: Kattints ide a hírszalag elrejtéséhez.
+  instance:
+    appearanceThemeDescription: Egyéni háttérkép, színek és vizuális stílus beállítása ehhez a példányhoz.
+    appearanceThemeTitle: Példány megjelenése
+    iconDescription: Kattints az ikon megváltoztatásához.
+    iconTitle: Példány ikonja
+    javaDescription: Válassz vagy válts Java verziót.
+    javaImportDescription: Importálj Java futtatókörnyezetet helyi tárhelyről.
+    javaImportTitle: Java importálása
+    javaTitle: Java lista
+    modpackExportDescription: Építsd fel és csomagold be a konfigurált példányt megosztható modpackké.
+    modpackExportTitle: Modpack exportálása
+    modpackFilesDescription: Válaszd ki a klienshez és szerverhez csomagolandó konfigurációkat, modokat és erőforrásokat.
+    modpackFilesTitle: Mellékelt fájlok
+    modpackMetaDescription: Add meg a modpack verzióját, készítőjét, leírását és weboldalát.
+    modpackMetaTitle: Modpack részletei
+    modpackOptionsDescription: Válaszd ki a célmappát és a formátumot (pl. Modrinth vagy CurseForge modpack).
+    modpackOptionsTitle: Exportálási beállítások
+    serverLaunchDescription: Indítsd el vagy állítsd le a példány dedikált szerverét közvetlenül a fejlécre kattintva.
+    serverLaunchTitle: Szerver indítása / leállítása
+    serverPropertiesDescription: Állítsd be a portot, nehézséget, MOTD-t, játékoskorlátot és játékszabályokat.
+    serverPropertiesTitle: Szerver konfigurációja
+    serverServiceDescription: Kezeld a szervert háttérben futó rendszerszolgáltatásként (systemd vagy Windows szolgáltatás).
+    serverServiceTitle: Rendszerszolgáltatás
+    serverTargetDescription: Válassz a helyi futtatás vagy a távoli Linux szerver SSH-n keresztüli kezelése között.
+    serverTargetTitle: Szerver célpontja
+    versionDescription: Válassz Minecraft verziót és Forge, Fabric, Quilt vagy NeoForge betöltőt.
+    versionTitle: Minecraft és Betöltő verzió
+  instanceAddDescription: Erre a gombra kattintva importálhatsz létező Minecraftot vagy hozhatsz létre egy újat a vagy modcsomagot.
+  instanceSelectDescription: Válassz ki egy példányt a kezeléshez vagy indításhoz.
+  launchDescription: Kattints erre a gombra a játék telepítéséhez vagy elindításához.
+  mod:
+    defaultSourceDescription: Itt kiválaszthatja a modok forrását. Vannak a Modrinth és a CurseForge által közzétett modok. Ha váltani akarsz e két tartalomszolgáltató között. Itt módosíthatod az értéket.
+    defaultSourceTitle: Mod tartalom forrásának kiválasztása
+    detailDescription: Amikor kiválaszt egy elemet a bal oldalon. Látni fogja a mod részleteit. A tartalom származhat Modrinth, CurseForge vagy elemzett mod tartalmából.
+    detailTitle: Mod részletek
+    listDescription: Megjelenítjük a telepített modokat, ha nincs inputja. A keresett modokat akkor fogja látni, ha a kulcsszó vagy a kategória kiválasztása megtörtént.
+    listTitle: Installed or Searched Mod
+    searchDescription: A Modrinth, CurseForge vagy a helyi gyorsítótár modjait keresheted ezzel a keresőmezővel.
+    searchTitle: Modok keresése
+  recentPlayDescription: |-
+    A létrehozott játékok itt lesznek felsorolva.
+    Itt váltogathatja a nézeteket, hogy megtekinthesse a telepített verziókat és a letöltött modpackokat is.
+  storePoupularModpackDescription: Ebben a részben láthatja a CurseForge és Modrinth legnépszerűbb modpackjait.
+  storeSearchCategoryDescription: Itt is válthat a kategóriák és a szűrők között.
+  storeSearchDescription: |-
+    Ebbe a szövegmezőbe beírva kereshet a Modpack között.
+    Nyomja meg az Entert a kereséshez.
+  storeSearchResultDescription: Itt láthatók a keresési eredmények.
+  userAccountDescription: Erre az ikonra kattintva adhatod hozzá vagy kezelheted Minecraft-fiókodat.
+  tooltip: Súgó és Vezetés
+  done: Értem!
+  helpDescription: Interaktív útmutató az indítóhoz és az aktuális oldalhoz.
+  blueprint:
+    searchTitle: Tervrajzok keresése
+    searchDescription: Keress helyi és közösségi tervrajzokat név vagy címke alapján.
+    listTitle: Tervrajzok listája
+    listDescription: Tekintsd meg és kezeld a mentett példány-tervrajzokat és sablonokat.
+    detailTitle: Tervrajz részletei
+    detailDescription: Ellenőrizd a tervrajz tartalmát, a modokat, és hozz létre új példányokat.
+  me:
+    instancesTitle: Példányok kezelése
+    instancesDescription: Tekintsd meg az összes telepített példányt, rendezd mappa vagy dátum szerint, és indítsd el.
+    profileTitle: Fiók és Profil
+    profileDescription: Válts fiókjaid között és kezeld a bejelentkezési adatokat.
+    skinTitle: Kinézet és Köpeny testreszabása
+    skinDescription: Tekintsd meg karaktered 3D-ben, válts kinézetet és ölts köpenyt.
+  multiplayer:
+    railTitle: Hálózat és Navigáció
+    railDescription: Ellenőrizd a NAT típust, hálózati állapotot, és válts kapcsolatok és beállítások között.
+    groupTitle: Csatlakozás vagy Szoba létrehozása
+    groupDescription: Adj meg egy szobakódot a csatlakozáshoz, vagy hagyd üresen saját szoba nyitásához.
+    joinDescription: Kattints meglévő szobához csatlakozáshoz vagy új készítéséhez.
+    contentTitle: Csatlakozott tagok és Tartalom
+    contentDescription: Kezeld a tagokat, figyeld a késleltetést és oszd meg a futó játékot.
+    manualDescription: Közvetlen kézi P2P kapcsolat ismerősökkel SDP adatcsere révén.
+  resourcepack:
+    searchTitle: Erőforráscsomagok keresése
+    searchDescription: Keress erőforráscsomagokat a Modrinth-en, CurseForge-on vagy helyi fájlokban.
+    listTitle: Erőforráscsomagok listája
+    listDescription: Böngészd a telepített csomagokat, kapcsold be/ki őket és állítsd be a prioritást.
+    detailTitle: Csomag részletei
+    detailDescription: Képernyőképek, leírások, kompatibilis Minecraft verziók és fájlok megtekintése.
+  save:
+    searchTitle: Világok keresése
+    searchDescription: Szűrd és keresd a jelenlegi példány világait név szerint.
+    listTitle: Világok listája
+    listDescription: Minden mentett világ játékmóddal, utolsó játékidővel és fájlmérettel.
+    detailTitle: Világ részletei és Műveletek
+    detailDescription: Készíts biztonsági mentést, exportáld, vizsgáld a level.dat-ot vagy módosítsd a beállításokat.
+  settings:
+    javaDescription: Állítsd be az alapértelmezett Java futtatókörnyezetet, a preferált Java-szolgáltatót, a memóriakiosztást és a JVM indítási argumentumait. Itt különböző szolgáltatóktól is telepíthetsz Java-t.
+    navDescription: Váltás az Általános, Megjelenés, Globális játékbeállítások és Hálózat között.
+    generalDescription: Nyelv, adatmappa, frissítési csatornák és indítási beállítások konfigurálása.
+    appearanceDescription: Téma, háttérképek, kiemelő színek és felületi elrendezés testreszabása.
+    globalDescription: Alapértelmezett Java verzió, memóriakiosztás és JVM argumentumok megadása.
+    networkDescription: Letöltési tükrök, proxy beállítások és párhuzamos feladatok határértékei.
+  shaderpack:
+    searchTitle: Shader csomagok keresése
+    searchDescription: Keress shadereket a Modrinth-en, CurseForge-on vagy a helyi gyorsítótárban.
+    listTitle: Shader csomagok listája
+    listDescription: Böngészd a telepített shadereket és válts közöttük gyorsan.
+    detailTitle: Shader részletei
+    detailDescription: Tekintsd meg a készítőt, felbontási követelményeket, profilokat és opciókat.
+universalDrop:
+  unknownResource: Ismeretlen
+unresolvedFiles:
+  description: Ezeket a fájlokat nem sikerült letölteni a telepítés során. Keress megfelelő forrást, telepítsd a találatokat, vagy hagyj figyelmen kívül fájlokat az indításhoz.
+  empty: Minden fájl feloldva.
+  ignoreSelected: '{count} mellőzése'
+  install: '{count} találat telepítése'
+  matched: Találat
+  noMatch: Nem található
+  search: Források keresése
+  source:
+    curseforge-name: CurseForge
+    dependency: Függőség
+    modrinth-hash: Modrinth hash
+    modrinth-name: Modrinth
+  title: Feloldatlan fájlok
+  via: '{source} révén'
+upstream:
+  downgrade: Visszaváltás
+  onlyShowCurrentVersion: Csak az aktuális Minecraft verzió megjelenítése
+  update: Frissítés
+user:
+  demo: "Demó"
+  demoHint: "Vásárold meg a Minecraftot, hogy ezzel a Microsoft-fiókkal a teljes verziót játszhasd. Addig a játék Demó módban indul el."
+  demoSubtitle: "Kérjük, vásárold meg a Minecraftot"
+  demoLoginBody: "Ez a Microsoft-fiók nem rendelkezik Minecrafttal. A játék Demó módban indul el. Vásárlás után frissítsd a fiókodat a teljes verzió feloldásához."
+  demoLoginTitle: "Bejelentkezve Demó fiókkal"
+  accessToken: Hozzáférési token
+  authMode: Auth szolgáltatás
+  authService: Szolgáltatás engedélyezése
+  email: Email Cím
+  id: Felhasználó Id
+  name: Felhasználónév
+  nameHint: A játékban megjelenő név
+  profile: Profil
+  tokenExpired: Lejárt
+  tokenValidUntil: Token Érvényes addig
+userAccount:
+  add: Fiók hozzáadása
+  removeDescription: Ez törli a fiók összes adatát. Biztos vagy benne?
+  removeTitle: Fiók eltávolítása
+userCape:
+  changeTitle: Köpeny változtatása
+  description: 'A köpenyek különleges jutalmak, amelyeket a játékosok különböző eseményeken keresztül oldhatnak fel, kampányok és más vidám események során. Itt választhatsz a köpenyek közül amelyek jelenleg a tulajdonodban vannak:'
+  noCape: Nincs köpeny
+userService:
+  add: További szolgáltatás hozzáadása
+  authlibInjectorMetadata: Authlib-Injector metaadatok
+  baseUrlHint: Az egyéni szolgáltatás alap URL címe
+  homepage: Kezdőlap
+  implementation: Implementáció
+  manageServices: Szolgáltatások kezelése
+  register: Regisztráció
+  server: Szerver
+  skinDomains: Skin domainek
+  title: Harmadik fél felhasználói szolgáltatásai
+  version: Verzió
+userServices:
+  microsoft:
+    account: Microsoft Fiók
+    deviceCode: Eszközkód
+    deviceCodeHint: Az eszközkód a bejelentkezés gombra kattintás után generálódik
+    name: Microsoft
+    password: Jelszó megadása a böngészőben
+    useDeviceCode: Bejelentkezés eszközkóddal
+  mojang:
+    account: Email cím
+    name: Mojang
+    password: Jelszó
+  offline:
+    account: Felhasználónév
+    name: Offline
+    password: Nincs jelszó
+    uuid: Felhasználó UUID (Opcionális)
+userSkin:
+  import: Kinézet importálása
+  importFile: Megnyitás fájlból
+  importLink: Megnyitás linkről
+  placeUrlHere: Rakj ide egy kinézet URL-t az importáláshoz
+  reset: Törlés
+  save: Mentés
+  saveTitle: Kinézet letöltése
+  skinType: Kinézet típusa
+  upload: Kinézet feltöltése
+  urlNotEmpty: Kinézet URL nem lehet üres
+  urlNotValid: Kinézet URL érvénytelen
+  useSlim: Vékony modell használata
+  classic: Klasszikus
+  slim: Vékony
+  saveSuccess: A kinézet lemezre mentve!
+  saveFailed: Nem sikerült lemezre menteni a kinézetet
+  uploadFailed: Nem sikerült feltölteni a kinézetet
+  libraryTitle: Helyi ruhatár
+  librarySubtitle: Válaszd ki, kezeld és mentsd helyben a kinézeteidet
+  manage: Kezelés
+  all: Mind
+  currentSkin: Jelenlegi kinézet
+  savedCount: mentett kinézet
+  newSkin: Új kinézet
+  addNewSkin: Új kinézet hozzáadása
+  editSkin: Kinézet szerkesztése
+  skinName: Kinézet neve
+  skinNamePlaceholder: pl. A kedvenc kinézetem
+  localFile: Helyi fájl
+  urlOrPlayer: URL / Játékosnév
+  urlOrPlayerPlaceholder: Add meg a kép URL-jét vagy a Minecraft-felhasználónevet
+  urlOrPlayerHint: Adj meg egy közvetlen PNG-kép URL-t vagy játékosnevet a kinézet Mojangtól való lekéréséhez
+  dropFileHere: Húzd ide a kinézet PNG-fájlját, vagy kattints a tallózáshoz
+  supportedFormats: 'Támogatott formátum: 64x64 vagy 64x32 méretű PNG-kép'
+  preview: Kinézet előnézete
+  previewPlaceholder: Nem érhető el előnézet
+  saveToLibrary: Mentés a ruhatárba
+  saveAndEquip: Mentés és használat
+  equip: Használat
+  equipToAccount: Használat a Minecraft-fiókban
+  equipped: Használatban
+  noSkinSelected: Nincs kiválasztott kinézet
+  saveCurrent: Jelenlegi mentése
+  officialPreset: Hivatalos készlet
+  mySkins: Saját kinézetek
+  presets: Készletek
+  noSkinsFound: Nem találhatók kinézetek
+  tryAddingOne: Adj hozzá egy új kinézetet a fenti gombbal!
+  skinUpdated: A kinézet frissítve!
+  skinDeleteFailed: Nem sikerült eltávolítani a kinézetet a ruhatárból
+  edit: Szerkesztés
+  fetch: Betöltés
+  invalidImage: Válassz érvényes Minecraft skin képet.
+  invalidImageTitle: Érvénytelen skin kép
+  uploadRejected: A Minecraft elutasította a skin feltöltését. Kérjük, próbáld újra később.
+version:
+  checkIntegrity: Integritás ellenőrzése
+  name: Verzió | Verziók
+  notInstalled: A verzió nincs telepítve
+versionType:
+  alpha: Alfa
+  beta: Béta
+  name: Állapot
+  release: Kiadás
+downloadModMetadataDb:
+  name: Mod metaadat-adatbázis letöltése
+duplicateInstance:
+  name: Példány duplikálása
+exportModpack:
+  name: Modpack exportálása
+installProfile:
+  name: 'Profil telepítése: {version}'
+installQuilt:
+  name: 'Quilt telepítése: {version}'
+instanceLauncher:
+  search: Példányok keresése...
+  showAll: Összes példány megjelenítése
+  title: Összes példány
+migrateMinecraft:
+  name: Minecraft-fájlok migrálása
+reinstall:
+  name: 'Újratelepítés: {version}'
+blueprint:
+  name: Tervrajz | Tervrajzok
+  count: '{count} tervrajz'
+  searchLocal: Tervrajzok keresése...
+  searchOnline: Keresés online...
+  market: Piac
+  provider: Forrás
+  import: Importálás
+  openFolder: Mappa megnyitása
+  refresh: Frissítés
+  empty: Nem találhatók tervrajzok. Importálj .litematic / .schem / .nbt fájlt, vagy böngéssz a piacon.
+  dropHint: Húzd ide a tervrajzfájlokat (.litematic / .schem / .nbt) az importáláshoz.
+  selectHint: Válassz ki egy tervrajzot az előnézethez.
+  blocks: '{count} blokk'
+  materials: Anyagok
+  findMod: Mod keresése ehhez a névtérhez
+  compatible: Kompatibilis
+  incompatible: Hiányzó modok
+  missingNamespaces: 'Hiányzó modok ehhez: {namespaces}'
+  install: Telepítés
+  goTo: Webhely
+  byAuthor: 'szerző: {author}'
+  noDescription: Nincs leírás.
+  mixedSources: Az eredmények minden forrásból származnak. Néhány csak böngészhető — letöltéshez nyisd meg a webhelyét.
+  preview:
+    loading: Előnézet betöltése...
+    empty: Ez a tervrajz nem tartalmaz megjeleníthető blokkokat.
+    hint: '{count} blokk · {x}×{y}×{z}'
+    controls: 'WASD: mozgás · Szóköz/Shift: fel/le · Húzás: nézés · Görgetés: zoom'
+    title: Előnézet
+  convert:
+    title: Formátum átalakítása
+    hint: Alakítsd át ezt a tervrajzot más formátumra. Új fájl jön létre.
+    target: Célformátum
+    action: Átalakítás
+  replace:
+    title: Blokkok cseréje
+    simple: Egyszerű csere
+    precise: Pontos csere
+    simpleHint: Egy típus minden blokkjának cseréje.
+    preciseHint: Csak a megadott tulajdonságoknak megfelelő blokkok cseréje.
+    from: Erről
+    to: Erre
+    addRule: Szabály hozzáadása
+    newFile: Új fájl
+    action: Csere
+  formats:
+    structure: Vanilla struktúra
+  local: Helyi
+  allNamespaces: Összes
+  delete: Törlés
+  cancel: Mégse
+  cmsBrowseOnly: Csak böngészés
+  loadMore: Továbbiak betöltése
+gamepad:
+  detectedTitle: Vezérlő észlelve
+  connected: Vezérlő csatlakoztatva
+  guideTitle: Vezérlő irányítás
+  enableSwitchLabel: Vezérlő irányítás
+  enabledState: Engedélyezve
+  disabledState: Letiltva
+  toggle: Átkapcsolás
+  disabledNotify: Vezérlő irányítás letiltva.
+  enabledNotify: Vezérlő irányítás engedélyezve! Használd az iránygombokat vagy a bal kart a navigáláshoz, a(z) {btnA} gombot a kiválasztáshoz, a(z) {btnB} gombot a visszalépéshez.
+  guide:
+    confirm: Kiválasztás
+    navigate: Navigálás
+    tabs: Lapok váltása
+    sections: Szekciók váltása
+    launch: Játék indítása
+    instanceSettings: Példány beállításai
+  modSuggestTitle: Vezérlő mod
+  modSuggestBody: A vezérlő Minecrafton belüli használatához vezérlő mod ajánlott. Szeretnéd telepíteni a modbetöltődhöz megfelelő modot?
+  modInstall: Mod telepítése
+  modSkip: Kihagyás
+  modDone: Kész
+  modInstalled: A vezérlő mod sikeresen telepítve! A Minecraft következő indításakor aktív lesz.
+  modInstalledNotify: '{name} telepítve a játékbeli vezérlőtámogatáshoz.'
+  modNotFound: Nem található kompatibilis verzió a(z) {loader} betöltőhöz Minecraft {version} verzióra.
+  modMidnightControlsDesc: Teljes vezérlőtámogatás képernyőn megjelenő tippekkel Fabric és Quilt esetén.
+  modControllableDesc: Xbox és PlayStation vezérlőtámogatás Forge és NeoForge esetén.
+  autoEnableLabel: Irányítás automatikus engedélyezése
+  autoEnableHint: Automatikusan engedélyezi a vezérlővel való navigálást, ha vezérlőt észlel.
+  autoOpenKeyboardLabel: Steam billentyűzet automatikus megnyitása
+  autoOpenKeyboardHint: Megnyitja a Steam képernyő-billentyűzetet szövegbeviteli mezők fókuszálásakor.
+  focusTooltipsLabel: Eszköztippek megjelenítése fókuszkor
+  focusTooltipsHint: Megjeleníti az eszköztippeket, amikor vezérlővel navigálsz az elemek között.
+  disableModPromptLabel: Vezérlő mod javaslatok letiltása
+  disableModPromptHint: Ne ajánlja fel vezérlő modok telepítését vezérlővel való indításkor.
+  settingSteamTitle: Indító hozzáadása a Steamhez
+  steamAddedNotify: Az indító sikeresen hozzáadva a Steam könyvtárhoz! A megjelenítéshez indítsd újra a Steamet.
+  steamAlreadyAddedNotify: Az indító már szerepel a Steam könyvtáradban.
+  steamDeckTitle: Steam Deck észlelve
+  steamDeckDesc: Észleltük, hogy Steam Decken futtatod az alkalmazást. Szeretnéd hozzáadni az XMCL-t nem Steam játékként a Steam könyvtáradhoz a teljes Steam átfedés és vezérlőintegráció érdekében Játék módban?
+  steamDeckAddBtn: Hozzáadás a Steamhez ({btn})
+  steamDeckCancelBtn: Mégse ({btn})
+  disconnected: Vezérlő leválasztva
+bigPicture:
+  title: Big Picture mód
+  description: Teljes képernyős, kanapéra és vezérlőre tervezett felület a Steam Big Picture ihletésével.
+  enter: Belépés Big Picture módba
+  exit: Kilépés a Big Picture módból
+  launchByDefault: Indítás alapértelmezetten Big Picture módban
+  launchByDefaultHint: Indításkor automatikusan Big Picture módban nyitja meg az indítót.
+  autoOnGamepad: Automatikus belépés vezérlő csatlakoztatásakor
+  autoOnGamepadHint: Átvált Big Picture módra, ha vezérlőt észlel.
+  library: Könyvtár
+  discover: Felfedezés
+  multiplayer: Többjátékos
+  settings: Beállítások
+  play: Játék
+  launching: Indítás...
+  running: Fut
+  stop: Leállítás
+  manage: Kezelés
+  instanceSettings: Beállítások
+  openFolder: Mappa megnyitása
+  addInstance: Példány hozzáadása
+  noInstances: Nem találhatók példányok
+  createFirstInstance: Hozz létre vagy importálj egy példányt a kezdéshez
+  recentInstances: Példányok
+  controllerConnected: Vezérlő csatlakoztatva
+  noController: Billentyűzet és egér
+  virtualKeyboard: Virtuális billentyűzet
+  switchTab: Lapok váltása
+  quickMenu: Gyorsmenü
+  quickMenuDesc: Gyors hozzáférés a játékokhoz, beállításokhoz és az indító műveleteihez
+  quickActions: Gyorsműveletek
+  mods: Modok és bővítmények
+  noRunningTasksHint: Minden letöltés, telepítés és háttérfeladat befejeződött.
+  tasks: Feladatok
+  battery: Akkumulátor
+  charging: Töltés
+  desktopMode: Asztali mód
+  testRumble: Rezgés tesztelése
+  testRumbleSuccess: Rezgésjel elküldve a vezérlőnek!
+  filterCompatibleOnly: 'Kompatibilis ezzel: {version}'
+  showAllVersions: Összes verzió
+  installedSuccess: '{title} sikeresen telepítve!'
+  noVersionsFound: Nem található kompatibilis verzió ehhez az elemhez.
+  joinRoom: Csatlakozás szobához
+  shareGame: Játék hosztolása és megosztása
+  changeBackground: Háttér módosítása
+  backgroundDialogTitle: Játék háttérbeállításai
+  bgModeAuto: Alapértelmezett (Automatikus)
+  bgModeTheme: Példány téma háttere
+  bgModeThemeSubtitle: A példány témájában beállított háttérkép használata
+  bgModeScreenshots: Játékbeli képernyőképek
+  bgModeScreenshotsSubtitle: Diavetítés vagy konkrét képernyőkép a játékból
+  bgModeIcon: Példány ikonja
+  bgModeIconSubtitle: A játék ikonjának használata finom háttérként
+  bgModeCustom: Egyéni kép
+  bgModeCustomSubtitle: Egyéni kép kiválasztása a számítógépről
+  selectImageFile: Fájl kiválasztása...
+  slideshowAll: Az összes képernyőkép diavetítése
+  noScreenshotsAvailable: Nem találhatók képernyőképek ebben a példányban
+  noThemeBgAvailable: Nincs beállítva témaháttér ehhez a példányhoz
+  resetDefaultBg: Visszaállítás alapértelmezettre
+  newInstanceTitle: Játékpéldány létrehozása
+  newInstanceDesc: Válassz modbetöltőt és verziót az új játékhoz
+  editionToggle: Játék kiadása
+  loaderTitle: Modbetöltő
+  mcVersion: Minecraft verzió
+  createGame: Játék létrehozása
+  creatingGame: Létrehozás…
+  accountSwitcherTitle: Fiókok
+  accountSwitcherHint: Válassz aktív fiókot vagy adj hozzá újat
+  currentAccount: Jelenlegi
+  tokenExpired: A munkamenet lejárt
+  addAccount: Új fiók hozzáadása
+  connectedRoom: P2P szoba
+  roomMembers: Szoba tagjai
+  copyRoomCode: Szobakód másolása
+  roomCodeCopied: A szobakód vágólapra másolva!
+  tagMap: TÉRKÉP
+  tagDatapack: ADATCSOMAG
+  tagModpack: MODCSOMAG
+  tagResourcepack: FORRÁSCSOMAG
+  tagShader: SHADER
+  tagMod: MOD
+  allInstances: Összes példány
+  folder: Mappa
+  ungrouped: Csoportosítatlan
+  stopGame: Játék leállítása
+  forceKill: Kényszerített bezárás
+  forceKillHint: A játékfolyamat azonnali kényszerített leállítása (Vészleállítás)
+  gameStopped: Játék leállítva
+  gameKilled: Játék leállítva
+  gameKilledBody: A játékfolyamat kényszerítetten be lett zárva.
+  clickToViewGame: 'Fut: {name} (Kattints a megtekintéshez)'
+  createFolder: Mappa létrehozása
+  folderName: Mappa neve
+  folderColor: Mappa színe
+  folderNone: Csoportosítatlan
+  removeFromFolder: Eltávolítás a mappából
+  editFolder: Mappa stílusának szerkesztése
+  folderSettingTitle: Példány mappája
+  qaLaunchDesc: Játék indítása
+  qaLaunchInstance: '{name} indítása'
+  qaAddInstanceDesc: Új Minecraft példány létrehozása
+  qaTasksDesc: Letöltések és kapcsolatok megtekintése
+  qaModsDesc: Telepített modok kezelése
+  qaInstanceSettingsDesc: Memória, felbontás, verziók
+  qaFolderDesc: Mappa megnyitása fájlkezelőben
+  qaBackgroundDesc: Háttérkép testreszabása
+  qaAccountDesc: Felhasználói profil váltása vagy hozzáadása
+  qaDiscoverDesc: Modok, forráscsomagok és térképek böngészése
+  qaHelpDesc: Vezérlő irányítás és útmutató
+  qaFeedbackDesc: Hiba jelentése vagy visszajelzés küldése
+  qaExitDesc: Visszatérés asztali módba
+  helpTitle: Súgó és vezérlő irányítás
+  helpSubtitle: Konzolszerű navigáció és vezérlőparancsok
+  helpConfirmDesc: Játék indítása vagy a kijelölt elem aktiválása
+  helpBackDesc: Az aktuális ablak bezárása vagy visszalépés az előző nézetre
+  helpSwitchTabDesc: Váltás a Könyvtár, Felfedezés, Többjátékos és Beállítások között
+  helpNavigateDesc: Fókusz mozgatása a vezérlőelemek között
+  helpEscDesc: Ablak bezárása vagy visszatérés a Könyvtárba
+  helpF11Desc: Teljes képernyő váltása
+  keyboardShortcuts: Billentyűparancsok
+  dpad: Iránygombok
+  dpadAndStick: Iránygombok / Bal kar
+  launchingGame: 'Indítás: {name}'
+  stopGameFailed: Nem sikerült leállítani a játékot
+  defaultVersion: Alapértelmezett
+  deleteInstanceSuccess: '{name} törölve'
+  deleteInstanceFailed: Nem sikerült törölni a példányt
+  playtimeHoursMinutes: '{hours} ó {minutes} p'
+  playtimeMinutes: '{minutes} p'
+  folderCreated: 'Mappa létrehozva: {name}'
+  folderNumbered: '{number}. mappa'
+  unnamedInstance: Példány
+  screenshotsCount: '{count} képernyőkép'
+  screenshotNumber: '{number}. képernyőkép'
+  imageFileFilter: Kép
+  createInstanceFailed: Nem sikerült létrehozni a példányt
+  instanceCreatedSuccess: '{title} sikeresen létrehozva!'
+  removeAccount: Fiók eltávolítása
+  removeAccountConfirm: 'Eltávolítod a(z) „{name}” fiókot ebből az indítóból? Később újra bejelentkezhetsz.'
+  quickMenuSearchPlaceholder: Műveletek vagy példányok keresése...
+  modsEnabledSummary: '{enabled} / {total} engedélyezve'
+  modToggleFailed: Nem sikerült átkapcsolni a modot
+  worldsCount: '{count} világ ebben a példányban'
+  noWorldsHint: Még nincsenek világok ebben a példányban.
+  launchWorldFailed: Nem sikerült elindítani a világot
+  shaderEngineActive: '{name} aktív'
+  shaderEngineRecommended: Iris vagy OptiFine ajánlott
+  shaderEngineRequiredHint: Telepítsd az Iris, Oculus vagy OptiFine modot ebbe a példányba a shader csomagok aktiválásához.
+  installedCount: '{count} telepítve'
+  shaderOffDesc: Külső shaderek letiltása
+  blueprintsCount: '{count} tervrajz és séma ebben a példányban'
+  blocksCount: '{count} blokk'
+  byAuthor: 'készítette: {author}'
+  downloadsCount: '{count} letöltés'
+  marketEmpty: Nem található megfelelő találat
+  targetInstance: Célpéldány
+  noJavaInstanceSelected: Nincs elérhető Java Edition példány
+  targetWorld: Célvilág
+  noWorldsForDatapack: Hozz létre vagy nyiss meg egy világot ebben a példányban adatcsomag telepítése előtt.
+  loadingVersions: Verziók betöltése…
+  loadVersionsFailed: Nem sikerült betölteni a projekt verzióit
+  datapacks: Adatcsomagok
+  sortDownloads: Legtöbb letöltés
+  sortPopularity: Népszerűség
+  sortNewest: Legújabb
+  sortUpdated: Frissítve
+  searchFailed: Nem sikerült keresni a projektek között
+  installFailed: A telepítés sikertelen
+  togetherP2P: Együtt P2P
+  noServersTitle: Még nincsenek szerverek
+  serverLaunchFailed: Nem sikerült elindítani a szervert
+  invalidServerAddress: Érvénytelen szervercím
+  serverAdded: Szerver hozzáadva
+  serverAddFailed: Nem sikerült hozzáadni a szervert
+  joinRoomFailed: Nem sikerült frissíteni a P2P szobát
+  copyFailed: Nem sikerült a vágólapra másolni
+  joinLanFailed: Nem sikerült csatlakozni a LAN játékhoz
+  testRumbleHint: Rövid rezgésimpulzus küldése az aktív vezérlőre
+  testRumbleUnavailable: Nem észlelhető rezgést támogató vezérlő
+xmclAccount:
+  accountSummary: Fiók
+  confirmMerge: Fiókok egyesítésének megerősítése
+  createdAt: 'Létrehozva: {date}'
+  description: A jelszavas vagy jelszó nélküli XMCL fiókod, amely független a Minecraft játékfiókoktól.
+  gameAccountsSeparate: A játékfiók törlése nem választja le az XMCL bejelentkezési módot.
+  guest: Vendég
+  identityConflict: Ez a(z) {provider} bejelentkezési mód már egy másik XMCL fiókhoz tartozik. A fiókok soha nem egyesülnek automatikusan.
+  linkAccountWith: 'Fiók összekapcsolása:'
+  mergePreview: A megerősítés előtt tekintsd át az átvitelre kerülő elemeket.
+  mergeNeedsSession: Jelentkezz be abba az XMCL fiókba, amelyet meg szeretnél tartani az egyesítés előtt.
+  mergeQueued: A fiókok egyesítése folyamatban van.
+  requestFailed: Az XMCL fiókszolgáltatás nem tudta teljesíteni a kérést. A játékfiókod változatlan maradt.
+  reviewMerge: Egyesítés áttekintése
+  session: Munkamenet
+  sessionActive: Aktív
+  sessionExpired: Lejárt
+  signOutAll: Kijelentkezés minden eszközről
+  signOutDevice: Kijelentkezés erről az eszközről
+  status:
+    active: Aktív
+    deleted: Törölve
+    deletion_pending: Törlésre vár
+    merged: Egyesítve
+  expiresAt: 'Lejárat: {date}'
+  title: XMCL Fiók
+minecraftFriends:
+  accept: Elfogadás
+  add: Barát hozzáadása
+  addPlaceholder: Minecraft felhasználónév
+  title: Barátok
+  addedRelative: 'Hozzáadva: {time}'
+  errors:
+    cannotAddSelf: Nem küldhetsz barátfelkérést magadnak.
+    duplicate: Ez a játékos már a listádon van.
+    friendsDisabled: A Minecraft-fiókodban a barátok funkció le van tiltva. Engedélyezd a fiókbeállításokban, majd próbáld újra.
+    generic: Valami hiba történt. Kérjük, próbáld újra.
+    invalidName: A Minecraft felhasználónévnek 3 és 16 karakter között kell lennie.
+    inviteRejected: A játékos letiltotta a barátokat, vagy nem fogad meghívásokat.
+    tokenExpired: A Microsoft munkameneted lejárt. Kérjük, jelentkezz be újra.
+    unknownProfile: Nem találtunk ilyen nevű játékost.
+  expiresRelative: 'Lejárat: {time}'
+  friends: Barátok
+  heroEmptyHint: Adj hozzá egy Minecraft játékost a felhasználónevével felül barátfelkérés küldéséhez.
+  heroEmptyTitle: A barátlistád üres
+  incoming: Beérkező felkérések
+  incomingHint: 1 beérkező felkérés | {count} beérkező felkérés
+  notifyAdded: 'Barátfelkérés elküldve neki: {name}'
+  outgoing: Kimenő felkérések
+  privacy:
+    acceptInvites: Barátmeghívások elfogadása
+    acceptInvitesHint: Kikapcsolt állapotban más játékosok nem küldhetnek neked felkérést.
+    friendsEnabled: Barátlista engedélyezve
+  reconnectAction: Újracsatlakozás
+  requiresMicrosoft: Jelentkezz be egy Microsoft-fiókkal a barátok használatához.
+  scopedTo: Bejelentkezve mint {name}
+  send: Küldés
+  unsupported: A barátok funkció csak Microsoft-fiókokhoz érhető el.
+modCategory:
+  optimization: Optimalizáció és teljesítmény
+  libraries: Könyvtárak és API-k
+  utilities: Felület és segédeszközök
+  gameplay: Játékmenet
+  world: Világ és dimenziók
+  visual: Grafika és animációk
+  miscellaneous: Egyéb
+relative:
+  daysAgo: '{count} napja | {count} napja'
+  hoursAgo: '{count} órája | {count} órája'
+  justNow: épp most
+  minutesAgo: '{count} perce | {count} perce'
+  secondsAgo: '{count} másodperce | {count} másodperce'
+resourceError:
+  body: A(z) "{path}" fájl feldolgozása sikertelen ({code}). A fájl sérült, zárolt vagy hiányos lehet. Próbáld meg újra letölteni vagy eltávolítani.
+  title: A(z) {file} fájl nem olvasható
+localCollection:
+  title: Indító gyűjtemények
+  newCollection: Új gyűjtemény
+  namePlaceholder: Gyűjtemény neve
+  empty: Még nincsenek gyűjtemények
+  installAll: Összes telepítése
+  exportCollection: Gyűjtemény exportálása
+  importCollection: Gyűjtemény importálása
+  saveCurrentMods: Jelenlegi modok mentése gyűjteményként
+  saveCurrentModsSuccess: '{count} mod elmentve a(z) "{name}" gyűjteménybe'
+  addModsTo: Modok hozzáadása a(z) "{name}" gyűjteményhez
+  addedModsSuccess: '{count} mod hozzáadva a gyűjteményhez'
+  addSelectedMods: '{count} mod hozzáadása'
+  incompatibleAlert: '1 projekt nem kompatibilis a jelenlegi példánnyal, ezért kihagyva: | {count} projekt nem kompatibilis a jelenlegi példánnyal, ezért kihagyva:'
+  projects: Nincsenek projektek | {count} projekt | {count} projekt
+  modrinthSection: Modrinth fiók
+  viewMods: Modok megtekintése
+  editCollection: Gyűjtemény szerkesztése
+  collectionDescription: Gyűjtemény leírása
+  noModsInCollection: Még nincsenek modok ebben a gyűjteményben
+  removeEntryConfirm: Eltávolítás a gyűjteményből
+  addMods: Modok hozzáadása
+  addModsHint: Adj hozzá telepített modokat a példányodból, vagy kattints a könyvjelző gombra az Áruházban.
+  addModsDialogDesc: Válaszd ki a példányból azokat a modokat, amelyeket a gyűjteménybe szeretnél foglalni.
+  addAllCurrent: Összes jelenlegi mod hozzáadása
+  searchMods: Modok keresése…
+  selectAll: Összes kijelölése
+  deselectAll: Kijelölés törlése
+  selected: kiválasztva
+  alreadyInCollection: Már hozzáadva
+  noMatchingMods: Nem található a keresésnek megfelelő mod
+  addToCollection: Hozzáadás a gyűjteményhez
+  corrupted: A mentett gyűjtemények nem voltak olvashatók és visszaállításra kerültek. Egy biztonsági mentés készült az adatfájl mellé.
+instanceRepair:
+  disabledDependency: 'Egy lehetséges függőség telepítve van, de le van tiltva: {file}. Ellenőrizd a verzióját, mielőtt engedélyezed a Modoknál.'
+  heapOomAdvice: 'Ez a jelentés Java heap memóriahiányra (OOM) utal. Ha megismétlődik, növelés előtt ellenőrizd a memóriabeállításokat.'
+  title: 'Automatikus build-javítás'
+  statusScanning: 'Vizsgálat...'
+  statusRepairing: 'Javítás...'
+  statusIssues: '{count} hiba'
+  statusHealthy: 'Rendben'
+  checking: 'Fájlok és beállítások ellenőrzése...'
+  repairingStep: 'Fájlok javítása és visszaállítása...'
+  checkCore: 'Minecraft alap és Modloader'
+  checkLibraries: 'Könyvtárak és játékerőforrások'
+  checkJava: 'Java futtatókörnyezet'
+  checkFiles: 'Modcsomag-fájlok és jegyzék'
+  checkMods: 'Modok, függőségek és ütközések'
+  checkCrash: 'Legutóbbi összeomlási jelentés elemzése'
+  coreHealthy: 'Verzióprofil ellenőrizve ({version})'
+  coreIssuesFound: '{count} alap- vagy modloader-összetevő javítása szükséges'
+  issueUnresolvedVersion: 'Feloldatlan verzió: {version}'
+  issueCorruptedVersionJar: 'Sérült verzió JAR: {version}'
+  librariesHealthy: 'Minden könyvtár és játékerőforrás ellenőrizve'
+  librariesIssuesFound: '{libs} könyvtár- és {assets} erőforráshiba található'
+  issueLibrariesCount: '{count} hiányzó vagy sérült könyvtár'
+  issueAssetsCount: '{count} hiányzó vagy sérült erőforrás'
+  javaHealthy: 'Kompatibilis Java aktív ({version})'
+  javaIssuesFound: 'Java {major} szükséges vagy hibásan van beállítva'
+  issueJavaRequired: 'Java {major} futtatókörnyezet szükséges'
+  issueMemoryConfig: 'Érvénytelen vagy túl alacsony RAM-kiosztás'
+  filesHealthy: 'Minden modcsomag-jegyzékfájl ép'
+  filesIssuesFound: '{count} befejezetlen vagy sérült modcsomag-fájl'
+  modsHealthy: '{count} engedélyezett mod ütközés nélkül ellenőrizve'
+  modsIssuesFound: '{deps} hiányzó függőség, {conflicts} modütközés'
+  missingDepLabel: 'Hiányzó függőség'
+  duplicateModLabel: 'Duplikált mod'
+  incompatibleModLabel: 'Inkompatibilis betöltő'
+  versionConflictLabel: 'Verzióütközés'
+  crashHealthy: 'Nem észlelhető friss összeomlás'
+  crashIssuesFound: '{count} összeomlási ok azonosítva a legutóbbi jelentésben'
+  deepReinstallTitle: 'Alap és Modloader teljes újratelepítése'
+  deepReinstallDesc: 'Verzióprofil és modloader kényszerített újratelepítése, valamint minden alapfájl ellenőrzése'
+  rescan: 'Újravizsgálat'
+  fixSingle: 'Javítás'
+  copyReport: 'Jelentés másolása'
+  activityLog: 'Javítási napló'
+  logScanStarted: 'Átfogó build-diagnosztika elindítva'
+  logScanFinished: 'Diagnosztika kész ({count} hiba található)'
+  logStepDone: '{step} javítva ({count} elem)'
+  logStepFailed: 'Hiba a(z) {step} javítása közben'
+  logMemoryBoosted: 'Példány RAM-korlátja növelve: {memory} MB'
+  repairNow: 'Kijelöltek javítása ({count})'
+  forceRepair: 'Build javításának kényszerítése'
+  bannerSuccess: 'Az automatikus javítás befejeződött ({count} elem visszaállítva). A build indításra kész!'
+  bannerPartial: 'A javítás befejeződött, de {remaining} hiba még figyelmet igényel.'
+  repairSuccessNotify: 'A(z) "{name}" build sikeresen javítva és ellenőrizve.'
+  repairPartialNotify: 'A javítás befejeződött, {remaining} fennmaradó hibával.'
+
+shareProfile:
+  actionTooltip: 'Modpack-hivatkozás megosztása'
+  title: 'Modpack-profil megosztása'
+  loginRequiredTitle: 'Jelentkezz be a modpack megosztásához'
+  loginRequiredDescription: 'Jelentkezz be az XMCL-fiókoddal, hogy megosztható modpack-hivatkozást hozhass létre és frissíthess a barátaidnak.'
+  scanningMods: 'Modok vizsgálata ebben a profilban...'
+  whatWillBeUploadedTitle: 'Mi kerül feltöltésre'
+  uploadDestinationNotice: 'Egy könnyű, egyszerű szöveges JSON-profil kerül tárolásra az XMCL felhőben ({host}).'
+  uploadIncludes: 'Tartalmazza: profil neve, Minecraft {mc} / modbetöltő verziók és {count} letölthető Modrinth / CurseForge modhivatkozás.'
+  uploadExcludes: 'Nem tartalmazza: mentések, konfigurációs fájlok, erőforráscsomagok és csak helyi modok.'
+  publicReadNotice: 'Bárki, aki rendelkezik a hivatkozással, bejelentkezés nélkül importálhatja és szinkronizálhatja a frissítéseket.'
+  includedModsCount: '{count} letölthető mod'
+  skippedModsNotice: '{count} csak helyi mod nem tölthető le a Modrinth/CurseForge oldalról, ezért ki lesz hagyva'
+  linkReadyTitle: 'A megosztható hivatkozás elkészült'
+  revisionLabel: 'Verzió #{revision}'
+  copyLink: 'Hivatkozás másolása'
+  copied: 'Másolva'
+  friendPasteHint: 'Küldd el ezt a hivatkozást a barátodnak — ha kimásolja és átvált az XMCL-re (vagy beilleszti az XMCL-be), automatikusan megnyílik az importálás, és szinkronban marad.'
+  createLink: 'Megosztási hivatkozás létrehozása'
+  updateLink: 'Hivatkozás frissítése'
+  stopSharing: 'Megosztás leállítása'
+  confirmStopSharing: 'Leállítás megerősítése'
+  previewFailed: 'Nem sikerült átvizsgálni a profil modjait.'
+  publishFailed: 'Nem sikerült közzétenni a megosztott profilhivatkozást.'
+  deleteFailed: 'Nem sikerült törölni a megosztott profilhivatkozást.'
+  upstreamUpdateAvailable: 'Frissítés érhető el a megosztott profilhoz (Verzió #{revision})'
+  upstreamUpdateHint: 'Kattints a modváltozások megtekintéséhez és a profil szinkronizálásához.'
+  upstreamUpToDate: 'Naprakész a megosztott profillal (Verzió #{revision})'
+  upstreamUpToDateHint: 'Kattints a frissítések ellenőrzéséhez vagy az újraszinkronizáláshoz.'
+  manageMyShares: 'Megosztott profiljaim'
+  togetherTabTitle: 'Megosztott profilok'
+  togetherTabDescription: 'Kezeld a barátaiddal megosztott modpack-profilok hivatkozásait.'
+  noSharedLinksTitle: 'Még nincs megosztott profil'
+  noSharedLinksHint: 'Használd bármely profil jobb felső sarkában a Megosztás gombot egy hivatkozás létrehozásához.'
+  updatedAtLabel: 'Frissítve: {time}'
+  linkedInstanceLabel: 'Kapcsolva ehhez: {name}'
+  overwriteWithCurrent: 'Frissítés innen: „{name}”'
+  listFailed: 'Nem sikerült betölteni a megosztott profiljaidat.'
+dedicatedServer:
+  remoteModsCount: "{count} CDN mod"
+  bundleSize: "Könnyű csomag {size}"
+  syncModpack: "Modcsomag telepítése"
+  syncDone: "Szinkronizálva: {remote} CDN mod (szerver tölti le) · {bundled} csomagolt fájl ({size})."
+  syncError: "Nem sikerült telepíteni a modcsomagot a dedikált szerverre."
+  tabTitle: "Dedikált szerverek"
+  title: "Dedikált szerverek"
+  previewBadge: "Előnézet"
+  description: "Indíts dedikált felhős VM-et játékhoz, majd állítsd le a világ mentéséhez és az óradíj szüneteltetéséhez."
+  availableOffers: "Elérhető dedikált csomagok"
+  perMonth: "/ hó"
+  perHourShort: "/óra"
+  hourlyRate: "+ {hourly} / futási óra · indításonként min. {hours} óra"
+  weeklyValuePitch: "Játssz heti {hours} órát — csak ~{price}/hó"
+  valuePropEyebrow: "Fizess a játékidőért"
+  valuePropTitle: "Csak azokért az órákért fizess, amikor tényleg játszotok"
+  valuePropDescription: "A hagyományos havi szerverszolgáltatókkal ellentétben, amelyek 0–24-ben számláznak akkor is, ha senki nincs fent, az alacsony havi díj biztonságban tartja a világot, az óradíj pedig csak játék közben ketyeg — heti pár óránál sokkal kedvezőbb."
+  valuePropStart: "Indítás igény szerint"
+  valuePropPause: "Automatikus szünet és számlázás leállítása"
+  valuePropWorld: "Világ biztonságban mentve"
+  weeklySavings: "~{savings}/hó megtakarítás a tipikus havi hostokhoz képest"
+  tierPitchCamp: "Vanilla és könnyű–közepes modpackek baráti társaságoknak"
+  tierPitchLodge: "Kiegyensúlyozott teljesítmény népszerű modpackekhez"
+  tierPitchVillage: "Nehéz modpackek és nagyobb csoportok bőséges tartalékkal"
+  tierRecommendedBadge: "Legnépszerűbb"
+  lodgeBrandTitle: "Together Lodge"
+  lodgeBrandSubtitle: "Pay-as-you-play dedicated cloud server with saved worlds & one-click modpack deployment."
+  expectedPlayersLabel: "Expected players"
+  expectedPlayersHint: "Pick your group size — specs scale automatically"
+  expectedPlayersRange: "{range} players"
+  playerTierCampShort: "Vanilla & light mods"
+  playerTierLodgeShort: "Modded & standard"
+  playerTierVillageShort: "Heavy modpacks"
+  viewDistanceReady: "Up to {chunks}-chunk view"
+  maxPlayersReady: "Up to {count} max slots"
+  selectLodgeCta: "Configure Together Lodge"
+  namePlaceholder: "Szerver neve (opcionális)"
+  create: "Szerver létrehozása"
+  start: "Szerver indítása"
+  stop: "Leállítás és mentés"
+  generation: "{count}. gen."
+  address: "Szerver címe"
+  lastSaved: "Utolsó világmentés: {size} · {time}"
+  noSnapshotYet: "Az első indításkor új világ jön létre."
+  signInRequired: "Jelentkezz be XMCL-fiókoddal a dedikált szerverek kezeléséhez."
+  unavailable: "A dedikált szerverek nincsenek engedélyezve ezen az API-környezeten."
+  loadError: "Nem sikerült betölteni a dedikált szervereket."
+  createError: "Nem sikerült létrehozni a dedikált szervert."
+  startError: "Nem sikerült elindítani a dedikált szervert."
+  startRateLimited: "Túl sok szerverindítási kísérlet. Kérjük, várj néhány percet, mielőtt újra próbálkozol."
+  stopError: "Nem sikerült leállítani a dedikált szervert."
+  stage:
+    idle: "Szüneteltetve"
+    creating: "VM létrehozása"
+    bootstrapping: "Futtatókörnyezet telepítése"
+    enrolled: "Minecraft indítása"
+    ready: "Online"
+    stopping: "Leállítás és mentés"
+    saved: "VM felszabadítása"
+    releasing: "Elszámolás"
+    released: "Szüneteltetve"
+    failed: "Figyelmet igényel"
+  stageHint:
+    idle: "A világ biztonságban archiválva van a felhőben. Az óradíj szünetel."
+    creating: "Dedikált felhős VM lefoglalása a kiválasztott régióban…"
+    bootstrapping: "Védett futtatókörnyezet és szerverügynök telepítése és ellenőrzése…"
+    enrolled: "Szerverfájlok betöltése és a legutóbbi világmentés visszaállítása…"
+    ready: "A dedikált szerver online. Másold ki az alábbi címet a csatlakozáshoz."
+    stopping: "A Minecraft biztonságos leállítása és az ellenőrzött mentés feltöltése…"
+    saved: "Világmentés ellenőrizve. Felhős VM felszabadítása…"
+    releasing: "VM felszabadításának megerősítése és futási díj elszámolása…"
+    released: "A világ biztonságban archiválva van a felhőben. Az óradíj szünetel."
+    failed: "Az indítás nem fejeződött be. A zárolt összeg automatikusan visszatérítésre kerül."
+  regionLabel: "Szerver régió"
+  nearestBadge: "Legközelebbi"
+  autoSelectedNearest: "A legközelebbi régió automatikusan kiválasztva"
+  switchToNearest: "Váltás a legközelebbire ({region})"
+  regionMapHint: "Válassz a játékosaidhoz közeli régiót a legalacsonyabb késleltetés érdekében."
+  comingSoon: "Hamarosan"
+  regionUnavailableHint: "Ez a régió jelenleg előkészítés alatt áll, és hamarosan megnyílik."
+  myServers: "Szervereim"
+  railSummaryTitle: "Szerverek összegzése"
+  railActiveCount: "Fut"
+  railRunningRatio: "{running} / {total}"
+  railMonthlyBase: "Havi alapdíj"
+  railRunningHourly: "Aktuális díj"
+  railTopUpOrBilling: "Feltöltés / Számlázás"
+  cpuLabel: "CPU"
+  memoryLabel: "RAM"
+  storageQuota: "{size} GiB világtárhely"
+  selectPlan: "Csomag választása"
+  createDialogTitle: "Szerver beállítása"
+  nameLabel: "Szerver neve"
+  subdomainLabel: "Szerver domain"
+  subdomainPlaceholder: "sajat-szerver"
+  subdomainDialogHint: "A barátaid ezzel a címmel csatlakozhatnak, amint a szerver online lesz."
+  subdomainEdit: "Domain szerkesztése"
+  subdomainSet: "Domain beállítása"
+  subdomainSave: "Mentés"
+  subdomainCancel: "Mégse"
+  subdomainTaken: "Ez az aldomain már foglalt (érkezési sorrendben). Kérjük, válassz másikat."
+  subdomainReserved: "Ez az aldomain fenntartott. Kérjük, válassz másikat."
+  subdomainInvalid: "Az aldomain 3–32 karakter hosszú lehet, kisbetűket, számokat vagy kötőjeleket tartalmazhat."
+  subdomainUpdateError: "Nem sikerült frissíteni a szerver domainjét."
+  connectionAddressLabel: "Szervercím / IP"
+  addressPendingHint: "Még nincs egyéni domain beállítva — indítás után megjelenik egy IP, vagy állíts be most fix domaint."
+  directIpShort: "Közvetlen IP:"
+  signInTitle: "Bejelentkezés az XMCL Togetherbe"
+  goToTogether: "Ugrás a Togetherhez"
+  deployInstanceTitle: "Példány telepítése az XMCL Together szolgáltatásba"
+  deployInstanceDescription: "Válassz csomagot dedikált felhőszerver létrehozásához és a példány modcsomagjának közvetlen telepítéséhez."
+  linkExistingServer: "Vagy csatolj egy meglévő, hozzá nem rendelt szervert:"
+  linkExistingServerAction: "Szerver csatolása"
+  unbindInstance: "Leválasztás a példányról"
+  selectServer: "Szerver kiválasztása"
+  manageInTogether: "Kezelés a Togetherben"
+  configureInInstance: "Beállítás a példányban"
+  console: "Konzol"
+  consoleTitle: "Élő konzol"
+  onlineCount: "{count} online"
+  onlinePlayersLabel: "Online játékosok:"
+  consoleLoading: "Szervernaplók betöltése…"
+  consoleEmpty: "Még nincs konzol kimenet."
+  consoleQuickCommands: "Gyorsparancsok:"
+  consoleCommandPlaceholder: "Parancs megadása (pl. /op <játékos>, /whitelist add <játékos>, /say …)"
+  consoleSend: "Küldés"
+  consoleLoadError: "Nem sikerült betölteni a konzolnaplókat."
+  consoleCommandSent: "Parancs elküldve: {command}"
+  consoleCommandError: "Nem sikerült elküldeni a parancsot."
+  inspectLogs: "Naplók megtekintése"
+  settings: "Beállítások"
+  settingsTitle: "Szerverbeállítások"
+  settingsNextStartHint: "A játékmenet-beállítások módosításai a szerver következő indításakor lépnek életbe."
+  settingsSave: "Beállítások mentése"
+  settingsSaveError: "Nem sikerült menteni a szerverbeállításokat."
+  idleAutoStopLabel: "Automatikus leállítás tétlenségkor (perc)"
+  idleAutoStopHint: "A szerver automatikus leállítása és a világ mentése, ha üres. 0 a kikapcsoláshoz."
+  idleAutoStopOff: "Ki"
+  idleAutoStopPreset: "{minutes} p"
+  motdLabel: "MOTD"
+  motdPlaceholder: "Egy Minecraft szerver"
+  maxPlayersLabel: "Max. játékosok"
+  viewDistanceLabel: "Látótávolság"
+  difficultyLabel: "Nehézség"
+  gamemodeLabel: "Játékmód"
+  onlineModeLabel: "Online mód"
+  pvpLabel: "PvP"
+  whitelistLabel: "Fehérlista"
+  difficulty:
+    peaceful: "Békés"
+    easy: "Könnyű"
+    normal: "Normál"
+    hard: "Nehéz"
+  gamemode:
+    survival: "Túlélő"
+    creative: "Kreatív"
+    adventure: "Kaland"
+    spectator: "Szemlélő"
+  downloadWorld: "Világ letöltése"
+  downloadWorldError: "Nem sikerült létrehozni a világ letöltési linkjét."
+  downloadWorldRateLimited: "Túl sok világletöltési kérés. Kérjük, várj néhány percet, mielőtt újra próbálkozol."
+  resetWorld: "Világ visszaállítása"
+  resetWorldConfirmTitle: "Visszaállítod a szerver világát?"
+  resetWorldConfirmBody: "Ez törli a(z) „{name}” archivált világpillanatképét. A következő indításkor egy teljesen új világ jön létre."
+  resetWorldConfirmAction: "Világ visszaállítása"
+  resetWorldError: "Nem sikerült visszaállítani a szerver világát."
+  cancelServer: "Szerver lemondása"
+  cancelServerConfirmTitle: "Lemondod ezt a szervert?"
+  cancelServerConfirmBody: "Ez véglegesen lemondja a(z) „{name}” szervert, és leállítja az ismétlődő alapdíjas számlázást."
+  cancelServerConfirmAction: "Szerver lemondása"
+  cancelServerError: "Nem sikerült lemondani a szervert."
+  skippedClientMods: "{count} csak kliensoldali mod automatikusan kizárva: {mods}"
+  moreActions: "További műveletek"
+  progressStartingTitle: "Felhőszerver indítása"
+  progressStoppingTitle: "Leállítás és világ archiválása"
+  elapsedLabel: "Eltelt idő: {time}"
+  stepProvisionHost: "Hoszt kiosztása"
+  stepProvisionHostSub: "Konténer és IP lefoglalása"
+  stepSyncFiles: "Fájlok szinkronizálása"
+  stepSyncFilesSub: "Modcsomag és világarchívum"
+  stepBootMinecraft: "Minecraft indítása"
+  stepBootMinecraftSub: "Modok és chunkok betöltése"
+  stepBindDomain: "Domain hozzárendelése"
+  stepBindDomainSub: "DNS-rekord frissítése"
+  stepSaveWorld: "Világ mentése"
+  stepSaveWorldSub: "Chunkok kiírása és feltöltése"
+  stepVerifyArchive: "Archívum ellenőrzése"
+  stepVerifyArchiveSub: "SHA-256 sértetlenség ellenőrzése"
+  stepReleaseHost: "Hoszt felszabadítása"
+  stepReleaseHostSub: "Felhőkonténer törlése"
+  stepSettleBilling: "Számlázás lezárása"
+  stepSettleBillingSub: "Óradíj szüneteltetése"
+  showDirectIp: "Tartalék IP"
+  hideDirectIp: "IP elrejtése"
+  addToServersList: "Hozzáadás a szerverlistához"
+  inServersList: "A szerverlistában"
+  playAndJoin: "Indítás és csatlakozás"
+  metricPlan: "Csomag"
+  metricPlayers: "Játékosok"
+  noPlayersOnline: "Nincs online játékos"
+  metricOffline: "Szerver szüneteltetve"
+  metricSession: "Munkamenet ideje"
+  metricPausedBilling: "Szüneteltetve nincs óradíj"
+  metricEstimatedCost: "Becsült {amount} (min. 1 órával)"
+  metricAutoStop: "Üresjárati automatikus leállás"
+  idleCountdown: "Leállás ennyi múlva: {time}"
+  idleDisabledSub: "Csak kézi leállítás"
+  idleActivePlayersSub: "Szünetel, amíg játékosok vannak fent"
+  idleEmptySub: "Üres szerver automatikus archiválása"
+  idleStandbySub: "Automatikus mentés üresen"
+  consoleLiveBadge: "Élő"
+  consoleAutoScroll: "Automatikus görgetés váltása"
+  modpackCardTitle: "Modcsomag és világarchívum"
+  cloudRuntimeLabel: "Szerverre telepítve"
+  localInstanceLabel: "Helyi példány"
+  notDeployedYet: "Még nincs telepítve"
+  localModsCount: "{count} engedélyezett mod"
+  deployBeforeStartHint: "Indítás előtt telepítsd ennek a példánynak a modcsomagját, hogy a felhőben lévő modok egyezzenek a klienseddel."
+  runtimeMismatchHint: "A felhős futtatókörnyezet ({cloud}) eltér a helyi példányétól ({local}). A szinkronizáláshoz telepítsd újra."
+  syncStopFirstHint: "A modcsomag módosításainak újratelepítése előtt állítsd le a szervert."
+  worldArchiveTitle: "Felhős világarchívum"
+  settingsSaved: "Szerverbeállítások elmentve."
+  valuePropAiTroubleshooting: "Havi {count} ingyenes AI hibaelhárítás · korlátlan üzenet esetenként · további az egyenlegből"
+  quickDiagLabel: "Gyors AI diagnosztika:"
+  quickDiagStartFailed: "Nem indul"
+  quickDiagCrash: "Szerver összeomlott"
+  quickDiagLagConnection: "Lag / Kapcsolat"
+  quickDiagDiagnoseError: "Diagnosztika AI-val"
+  insufficientBalanceError: "Insufficient balance to start this server. Please add funds first."
+  topUpNow: "Top up now"
+  starterPackWaitingTitle: "Waiting for Waffo payment..."
+  starterPackWaitingHint: "Complete checkout in your browser. Your server will be created automatically once payment settles."
+  starterPackReopenCheckout: "Re-open Checkout"
+  starterPackModeHint: "Paying via one-step Waffo Starter Pack"
+  walletModeHint: "Paying from wallet balance ({balance})"
+  useWalletBalance: "Pay from wallet"
+  useStarterPack: "Use Starter Pack"
+  starterPackTitle: "One-Step Starter Pack"
+  starterPackRecommendedBadge: "Recommended"
+  starterPackDescription: "Includes your first month base fee plus runtime credit so you can start playing immediately."
+  starterPackTotalShort: "Total {total}"
+  hoursShort: "hrs"
+  payAndCreateServer: "Pay {total} & Create Server"
+  starterPackFailed: "Starter Pack payment or server provisioning failed. Please try again."
+  friendPoolLabel: "Server Friend Pool"
+  friendPoolShort: "Friend Pool"
+  friendContributionsTotal: "{amount} from {count} chip-ins"
+  shareChipInLink: "Share Chip-In Link"
+  copyChipInLink: "Copy Chip-In Link"
+  rotateChipInLink: "Rotate Link"
+  disableChipInLink: "Disable Link"
+  enableChipInLink: "Enable Chip-In Link"
+  fundingShareTitle: "Friend Chip-In Link"
+  fundingShareDescription: "Share this link with friends so they can chip in runtime credit directly to this server."
+  fundingShareDisabledHint: "Chip-in link is currently disabled. Enable it to generate a shareable link for your friends."
+  gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
+  pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
+  advancedBadge: "Advanced"
+  localNudgeTitle: "Local server ready? Move it to XMCL Together in one click"
+  localNudgeDescription: "Bring your selected server mods, configs, and world straight to the cloud—pay only while playing, no port forwarding needed."
+  localNudgeDescriptionWithAssets: "Ready to migrate: {assets}. Keep your exact setup in the cloud—pay only while playing, no port forwarding needed."
+  localNudgeAction: "Move to XMCL Together"
+  migrationModsShort: "{count} server mods"
+  migrationConfigsShort: "{count} config files"
+  migrationLocalWorldShort: "Local server world"
+  migrationCardTitle: "Local server setup ready to migrate"
+  migrationReadyBadge: "Auto-carry over"
+  migrationModsLabel: "Mods & Runtime"
+  migrationModsSelected: "Using {count} local selected server mods"
+  migrationModsAuto: "Auto-syncing {count} mods (client-only skipped)"
+  migrationConfigsLabel: "Configs & Settings"
+  migrationConfigsSummary: "{count} config files + local server.properties"
+  migrationEulaLabel: "Minecraft EULA"
+  migrationEulaAccepted: "Accepted locally (applied automatically)"
+  migrationEulaAuto: "Applied automatically on cloud launch"
+  migrationIncludeWorldLabel: "Upload local world archive"
+  localServerWorldChoice: "Local server world (server/world · {size})"
+  localSaveWorldChoice: "Instance save: {name} ({size})"
+  linkExistingAndMigrateAction: "Bind & Migrate Now"
+  createDialogMigrationNotice: "Will auto-migrate after creation: {summary}"
+  migrationStepModpack: "Step {step}/{total}: Packing & syncing server mods and configs..."
+  migrationStepWorld: "Step {step}/{total}: Archiving & uploading local world..."
+  migrationComplete: "Local mods & configs migrated! Click Start Server when ready to play."
+  migrationCompleteWithWorld: "Local mods, configs, and world uploaded! Click Start Server to play."
+  startNow: "Start Server"
+  usingLocalModSelection: "Syncing with your {count} locally selected server mods"
+  editLocalModSelection: "Edit Mod Selection"
+  uploadWorld: "Upload Local World"
+  uploadWorldDialogTitle: "Upload Local World to Cloud"
+  uploadWorldDialogDescription: "Choose a local server world or instance save to archive (.tar.gz) and upload as this server's cloud world."
+  selectLocalWorldLabel: "Local world source"
+  uploadWorldOverwriteWarning: "Uploading will replace the current cloud world snapshot on next start."
+  uploadWorldConfirm: "Archive & Upload"
+  uploadWorldSuccess: "Local world uploaded ({size}). Start the server to play in this world."
+  uploadWorldError: "Failed to upload local world archive. Please try again."
+  uploadWorldRequiresStopped: "Stop the server before uploading a local world archive."
+  uploadWorldExceedsQuota: "The archived world exceeds this server's storage quota."
+  uploadWorldRateLimited: "Too many world upload attempts. Please wait a bit before trying again."
