@@ -38,7 +38,7 @@ jobs:
             // are redundant for the current launcher download/update flows.
             const redundant = release.assets.filter(({ name }) =>
               name === 'builder-debug.yml' ||
-              /^Veloce-0\\.76\\.2-.*\\.(?:exe|dmg|AppImage|deb|rpm|pacman|tar\\.xz)\\.sha256$/i.test(name)
+              (name.startsWith('Veloce-0.76.2-') && name.endsWith('.sha256'))
             )
 
             core.info(`Found ${release.assets.length} release assets.`)
