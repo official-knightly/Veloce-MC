@@ -76,15 +76,15 @@ agent:
   preview3dGui: "GUI"
   preview3dThirdPerson: "3-е лицо"
   preview3dFirstPerson: "1-е лицо"
-  accessRequiredHint: Оформите подписку XMCL, чтобы использовать встроенный Agent, или настройте собственного поставщика ИИ в настройках.
-  subscribeXmcl: Оформить подписку XMCL
-  title: XMCL Agent
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
+  subscribeXmcl: Configure AI provider
+  title: Veloce Assistant
   statusReady: Готов
   statusWorking: Работаю…
   statusDisabled: Отключено — нет API-ключа
   reset: Сбросить диалог
   notConfiguredTitle: Agent не настроен
-  notConfiguredHint: >-
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
     Укажите API-ключ, модель и OpenAI-совместимый endpoint в Настройки → Общие → AI Agent.
     Например, используйте OpenAI или gateway, совместимый с Claude.
   openSettings: Открыть настройки
@@ -99,7 +99,7 @@ agent:
   inputPlaceholder: Спросите агента… (Enter — отправить, Shift+Enter — новая строка)
   disabledPlaceholder: Agent отключен
   toggleHint: переключить
-  aiBalanceInsufficient: "Недостаточно средств на балансе XMCL Together для дополнительной ИИ-диагностики. Пополните баланс в разделе «Мультиплеер → Оплата»."
+  aiBalanceInsufficient: "Недостаточно средств на балансе Veloce Together для дополнительной ИИ-диагностики. Пополните баланс в разделе «Мультиплеер → Оплата»."
 ago:
   day: '{duration} день назад | {duration} дней назад'
   hour: '{duration} час назад | {duration} часов назад'
@@ -392,7 +392,7 @@ importModpack:
   selectVersionDescription: 'Выберите версию {name} для установки:'
   pmcProtected: Planet Minecraft защищён Cloudflare. Скопируйте со страницы прямую ссылку на скачивание или ссылку на зеркало.
   netdiskTitle: Скачивание с облачного диска
-  netdiskDescription: Эта версия сборки размещена на внешнем облачном диске. Нажмите ниже, чтобы открыть страницу скачивания в браузере, затем перетащите скачанный файл .zip или .mrpack в XMCL.
+  netdiskDescription: Эта версия сборки размещена на внешнем облачном диске. Нажмите ниже, чтобы открыть страницу скачивания в браузере, затем перетащите скачанный файл .zip или .mrpack в Veloce.
   openNetdisk: Открыть облачный диск
   netdiskOpened: Ссылка на облачный диск открыта в браузере и скопирована в буфер обмена.
   noReleasesFound: В этом репозитории не найдены выпуски сборок модов в формате .mrpack или .zip.
@@ -580,7 +580,7 @@ instances:
     Вам необходимо выбрать корневую папку данных Modrinth.
   addVanilla: Создать из стандартного Minecraft
   addVanillaDescription: >-
-    Импортировать из обычной папки (.minecraft). Это дублирует оригинальный профиль экземпляра в XMCL.
+    Импортировать из обычной папки (.minecraft). Это дублирует оригинальный профиль экземпляра в Veloce.
   fix: Исправить
   folder: Папка
   folderSetting: Настройки папки
@@ -612,7 +612,7 @@ java:
   importedJavaHint: Импортирована вручную из файла
   importFromFile: Импортировать Java из файла
   internalJava: Внутренняя Java
-  internalJavaHint: Установлена через XMCL
+  internalJavaHint: Установлена через Veloce
   invalid: Неверное расположение Java
   location: Расположение Java
   maxMemory: Максимальная память
@@ -1125,7 +1125,7 @@ multiplayer:
   openConsumerPortal: Открыть портал клиента
   refundHint: Нужен возврат средств? Перейдите на клиентский портал Waffo, чтобы управлять заказами и подписками.
   togetherSupportHint: Если многопользовательский режим не работает, присоединитесь к нашему Discord и свяжитесь с командой разработчиков. Мы поможем решить проблему.
-  autoShareAmbiguous: Запущено несколько игр. Выберите сборку, в которой открыт мир для локальной сети, чтобы XMCL мог поделиться ею.
+  autoShareAmbiguous: Запущено несколько игр. Выберите сборку, в которой открыт мир для локальной сети, чтобы Veloce мог поделиться ею.
   editSharingScope: Изменить область общего доступа
   gameAvailable: Доступна игра в локальной сети
   joinGame: Присоединиться к игре
@@ -1135,7 +1135,7 @@ multiplayer:
   updateSharedInstanceTitle: Обновить общую сборку?
   addFunds: 'Пополнить баланс'
   availableBalance: 'Доступный баланс'
-  balanceHint: 'Доступно для сервисов XMCL Together'
+  balanceHint: 'Доступно для сервисов Veloce Together'
   billing: 'Оплата'
   billingDescription: 'Управляйте доступом к ретранслятору, планом Together Home и платежами.'
   billingError: 'Не удалось загрузить данные об оплате Together. Повторите попытку через некоторое время.'
@@ -1143,9 +1143,9 @@ multiplayer:
   buyTogether: 'Купить Together'
   cancelTogether: 'Отменить план'
   checkout: 'Открыть оплату Waffo'
-  connectionTogetherWarning: 'Один из участников комнаты уже некоторое время не может подключиться к вам. Попробуйте XMCL Together, чтобы улучшить соединение для всех участников комнаты. Together нужен только владельцу комнаты.'
+  connectionTogetherWarning: 'Один из участников комнаты уже некоторое время не может подключиться к вам. Попробуйте Veloce Together, чтобы улучшить соединение для всех участников комнаты. Together нужен только владельцу комнаты.'
   masterPurchaseHint: 'Together Home нужен только владельцу комнаты, чтобы улучшить соединение для всех участников комнаты.'
-  natTogetherWarning: 'У вашего роутера могут возникать проблемы с подключением к владельцу комнаты. Если подключения не работают, попробуйте XMCL Together, чтобы улучшить соединение между вами и друзьями. Купить Together для комнаты должен только её владелец.'
+  natTogetherWarning: 'У вашего роутера могут возникать проблемы с подключением к владельцу комнаты. Если подключения не работают, попробуйте Veloce Together, чтобы улучшить соединение между вами и друзьями. Купить Together для комнаты должен только её владелец.'
   togetherName: 'Minecraft Together'
   trialDescription: 'Один 7-дневный пробный период с 1 GB ретрансляционного трафика.'
   trialTitle: 'Пробный период подключения'
@@ -1153,7 +1153,7 @@ multiplayer:
   month: 'месяц'
   orderStatus: 'Заказ Waffo: {status}'
   planDescription: '20 GB управляемого ретрансляционного трафика в месяц, а также устранение неполадок модпака с помощью ИИ.'
-  waffoHint: 'Платежи безопасно обрабатываются через Waffo Pancake. XMCL никогда не получает номер вашей карты.'
+  waffoHint: 'Платежи безопасно обрабатываются через Waffo Pancake. Veloce никогда не получает номер вашей карты.'
   subscription:
     active: 'Активна'
     cancelled: 'Отменена'
@@ -1163,7 +1163,7 @@ multiplayer:
     available: 'Доступен бесплатный пробный период'
     expired: 'Пробный период использован'
     unavailable: 'Пробный период недоступен'
-  loginRequiredDescription: Для сетевой игры P2P используются онлайн-сервисы XMCL. Войдите в аккаунт XMCL, чтобы продолжить.
+  loginRequiredDescription: Для сетевой игры P2P используются онлайн-сервисы Veloce. Войдите в аккаунт Veloce, чтобы продолжить.
   loginRequiredTitle: Войдите для игры по сети P2P
   complete: Завершено
   confirm: Подтвердить
@@ -1428,8 +1428,8 @@ server:
   upload: Загрузить сервер
   version: Сервер требует версию
   versionHint: Версия Minecraft для пинга
-  targetTogether: "XMCL Together"
-  targetTogetherHint: "Управляемый облачный сервер через XMCL Together — разверните сборку этого экземпляра и платите только во время работы."
+  targetTogether: "Veloce Together"
+  targetTogetherHint: "Управляемый облачный сервер через Veloce Together — разверните сборку этого экземпляра и платите только во время работы."
 serverStatus:
   nohost: Невозможно найти хост!
   ping: Соединение...
@@ -1446,8 +1446,8 @@ setting:
   agentControlPortEnv: XMCL_AGENT_CONTROL_PORT использует порт {port}.
   agentControlEndpoint: Конечная точка
   agentControlEndpointOff: Не слушает
-  appImageExternalUpdateHint: Если приложение установлено через менеджер приложений, обновляйте его там и сохраняйте внешний режим. Иначе самостоятельно замените AppImage по текущему пути. Во внешнем режиме XMCL не скачивает и не устанавливает обновления, а также не изменяет записи менеджера приложений или ярлыки рабочего стола.
-  appImageSelfUpdateHint: Выбирайте самостоятельное управление только для AppImage, которым управляете вы сами, а не менеджер приложений. Для встроенных обновлений нужен абсолютный путь к AppImage без номера версии в имени файла (например, xmcl.AppImage). Если имя содержит версию, например 0.73.0, закройте XMCL, самостоятельно переименуйте файл, измените свой ярлык рабочего стола на этот постоянный путь и снова запустите приложение. До этого обновления выполняются вручную. XMCL не переименует файлы за вас. После смены режима снова проверьте наличие обновлений.
+  appImageExternalUpdateHint: Если приложение установлено через менеджер приложений, обновляйте его там и сохраняйте внешний режим. Иначе самостоятельно замените AppImage по текущему пути. Во внешнем режиме Veloce не скачивает и не устанавливает обновления, а также не изменяет записи менеджера приложений или ярлыки рабочего стола.
+  appImageSelfUpdateHint: Выбирайте самостоятельное управление только для AppImage, которым управляете вы сами, а не менеджер приложений. Для встроенных обновлений нужен абсолютный путь к AppImage без номера версии в имени файла (например, xmcl.AppImage). Если имя содержит версию, например 0.73.0, закройте Veloce, самостоятельно переименуйте файл, измените свой ярлык рабочего стола на этот постоянный путь и снова запустите приложение. До этого обновления выполняются вручную. Veloce не переименует файлы за вас. После смены режима снова проверьте наличие обновлений.
   themeStore:
     name: Хранилище тем
     description: Сохраняйте и управляйте глобальными темами
@@ -1463,7 +1463,7 @@ setting:
   about: О
   aboutBmclDescription: BMCL API предоставляет удобные загрузки для пользователей материка
   aboutContributors: 🧑‍💻 Участники 🧑‍💻
-  aboutDenoDescription: XMCL использует серверную платформу Deno Deploy для приложений JavaScript
+  aboutDenoDescription: Veloce использует серверную платформу Deno Deploy для приложений JavaScript
   aboutLicense: Лицензия MIT
   aboutLicenseInfo: Благодарим SignPath.io за бесплатную подпись кода Windows
   aboutSponsors: 😇 Спонсоры 😇
@@ -1538,17 +1538,17 @@ setting:
   developerMode: Режим разработчика
   developerModeDescription: Эта опция предназначена для тестирования ваших собственных модов.
   apiEnvironment: Среда API
-  apiEnvironmentDescription: Выберите среду бэкенда XMCL для подключения. Staging использует изолированные тестовые серверы и отдельные сессии аккаунта; для применения требуется перезапуск.
+  apiEnvironmentDescription: Выберите среду бэкенда Veloce для подключения. Staging использует изолированные тестовые серверы и отдельные сессии аккаунта; для применения требуется перезапуск.
   apiEnvironmentOverriddenDescription: Управляется переменной окружения XMCL_API_ENV в текущей сессии.
   apiEnvironmentProduction: Боевая (xmcl.app)
   apiEnvironmentStaging: 'Тестовая (*-staging.xmcl.app)'
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: 'Подключено к тестовым API XMCL (api/ai/signaling-staging.xmcl.app). Нажмите, чтобы открыть настройки.'
-  apiEnvironmentRestartHint: 'Перезапустите XMCL, чтобы применить новую среду API.'
+  apiEnvironmentStagingTooltip: 'Подключено к тестовым API Veloce (api/ai/signaling-staging.xmcl.app). Нажмите, чтобы открыть настройки.'
+  apiEnvironmentRestartHint: 'Перезапустите Veloce, чтобы применить новую среду API.'
   apiEnvironmentRestartNow: Перезапустить сейчас
   disableTelemetry: Отключить телеметрию
   disableTelemetryDescription: >-
-    Если включено, XMCL будет собирать информацию о запуске экземпляра и входа пользователя.
+    Если включено, Veloce будет собирать информацию о запуске экземпляра и входа пользователя.
   enableDedicatedGPUOptimization: Назначить выделенный графический процессор
   enableDedicatedGPUOptimizationDescription: Эта опция назначит выделенный графический процессор процессу Minecraft.
   enableDiscord: Включить активность Discord
@@ -1785,7 +1785,7 @@ setup:
   welcome:
     name: Welcome
     subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
-    title: Welcome to X Minecraft Launcher
+    title: Welcome to Veloce
   intent:
     multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
     profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
@@ -1794,7 +1794,7 @@ setup:
     focusLayout: Focus Layout
     livePreview: Live Preview
     storyTitle: Tailor your launcher
-    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    description: Choose how you mainly use Veloce. We will tailor your initial sidebar and home layout accordingly.
     items:
       builder:
         desc: Blueprints, shaders, resource packs and creative worlds
@@ -1870,7 +1870,7 @@ setup:
     change: Change
     compactLabel: Game data will be stored at {path}
     description: >-
-      Корневая папка не является обычной папкой (.minecraft). Поскольку структура каталогов данных XMCL отличается от оригинальной, мы не рекомендуем использовать общую папку (.minecraft) в качестве корневой папки данных.
+      Корневая папка не является обычной папкой (.minecraft). Поскольку структура каталогов данных Veloce отличается от оригинальной, мы не рекомендуем использовать общую папку (.minecraft) в качестве корневой папки данных.
     drives: Рекомендуемые расположения
     name: Установить корневую папку
   defaultLayoutDescription: >-
@@ -2025,8 +2025,8 @@ theme:
   selectImage: Выберите изображение
   selectMusic: Выберите музыку
   selectVideo: Выберите видео
-  title: XMCL
-title: XMCL
+  title: Veloce
+title: Veloce
 transportType:
   host: Хост-кандидат
   prflx: Пиринг-рефлексивный кандидат
@@ -2330,7 +2330,7 @@ gamepad:
   steamAddedNotify: Лаунчер успешно добавлен в библиотеку Steam! Перезапустите Steam, чтобы увидеть его.
   steamAlreadyAddedNotify: Лаунчер уже добавлен в вашу библиотеку Steam.
   steamDeckTitle: Обнаружен Steam Deck
-  steamDeckDesc: Мы обнаружили, что вы используете Steam Deck. Добавить XMCL в библиотеку Steam как стороннюю игру для полной поддержки оверлея Steam и управления в игровом режиме?
+  steamDeckDesc: Мы обнаружили, что вы используете Steam Deck. Добавить Veloce в библиотеку Steam как стороннюю игру для полной поддержки оверлея Steam и управления в игровом режиме?
   steamDeckAddBtn: Добавить в Steam ({btn})
   steamDeckCancelBtn: Отмена ({btn})
   disconnected: Геймпад отключён
@@ -2575,10 +2575,10 @@ shareProfile:
   actionTooltip: 'Поделиться ссылкой на сборку'
   title: 'Поделиться профилем сборки'
   loginRequiredTitle: 'Войдите, чтобы поделиться сборкой'
-  loginRequiredDescription: 'Войдите в аккаунт XMCL, чтобы создавать и обновлять ссылки на сборку для друзей.'
+  loginRequiredDescription: 'Войдите в аккаунт Veloce, чтобы создавать и обновлять ссылки на сборку для друзей.'
   scanningMods: 'Сканирование модов в этом профиле...'
   whatWillBeUploadedTitle: 'Что будет загружено'
-  uploadDestinationNotice: 'Лёгкий текстовый JSON-профиль будет сохранён в облаке XMCL ({host}).'
+  uploadDestinationNotice: 'Лёгкий текстовый JSON-профиль будет сохранён в облаке Veloce ({host}).'
   uploadIncludes: 'Включает: название профиля, версии Minecraft {mc} / загрузчика модов и {count} ссылок на моды из Modrinth / CurseForge.'
   uploadExcludes: 'Не включает: миры, файлы конфигурации, наборы ресурсов и локальные моды.'
   publicReadNotice: 'Любой, у кого есть ссылка, сможет импортировать сборку и синхронизировать обновления без входа в аккаунт.'
@@ -2588,7 +2588,7 @@ shareProfile:
   revisionLabel: 'Ревизия #{revision}'
   copyLink: 'Копировать ссылку'
   copied: 'Скопировано'
-  friendPasteHint: 'Отправьте эту ссылку другу — скопировав её и переключившись в XMCL (или вставив в XMCL), он автоматически откроет окно импорта и сможет синхронизировать обновления.'
+  friendPasteHint: 'Отправьте эту ссылку другу — скопировав её и переключившись в Veloce (или вставив в Veloce), он автоматически откроет окно импорта и сможет синхронизировать обновления.'
   createLink: 'Создать ссылку'
   updateLink: 'Обновить ссылку'
   stopSharing: 'Закрыть доступ'
@@ -2654,7 +2654,7 @@ dedicatedServer:
   address: "Адрес сервера"
   lastSaved: "Последний снимок мира: {size} · {time}"
   noSnapshotYet: "Новый мир будет создан при первом запуске."
-  signInRequired: "Войдите в аккаунт XMCL для управления выделенными серверами."
+  signInRequired: "Войдите в аккаунт Veloce для управления выделенными серверами."
   unavailable: "Выделенные серверы отключены в этой среде API."
   loadError: "Не удалось загрузить список выделенных серверов."
   createError: "Не удалось создать выделенный сервер."
@@ -2717,9 +2717,9 @@ dedicatedServer:
   connectionAddressLabel: "Адрес сервера / IP"
   addressPendingHint: "Свой домен ещё не задан — IP появится после запуска, или задайте постоянный домен сейчас."
   directIpShort: "Прямой IP:"
-  signInTitle: "Войти в XMCL Together"
+  signInTitle: "Войти в Veloce Together"
   goToTogether: "Перейти в Together"
-  deployInstanceTitle: "Развернуть этот экземпляр на XMCL Together"
+  deployInstanceTitle: "Развернуть этот экземпляр на Veloce Together"
   deployInstanceDescription: "Выберите тариф, чтобы создать выделенный облачный сервер и сразу развернуть сборку этого экземпляра."
   linkExistingServer: "Или привязать существующий свободный сервер:"
   linkExistingServerAction: "Привязать сервер"
@@ -2868,10 +2868,10 @@ dedicatedServer:
   gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
   pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
   advancedBadge: "Дополнительно"
-  localNudgeTitle: "Локальный сервер готов? Перенесите его в XMCL Together в один клик"
+  localNudgeTitle: "Локальный сервер готов? Перенесите его в Veloce Together в один клик"
   localNudgeDescription: "Перенесите выбранные серверные моды, конфиги и мир прямо в облако — оплата только за время игры, без проброса портов."
   localNudgeDescriptionWithAssets: "Готово к переносу: {assets}. Сохраните все настройки в облаке без повторной настройки."
-  localNudgeAction: "Перенести в XMCL Together"
+  localNudgeAction: "Перенести в Veloce Together"
   migrationModsShort: "{count} серверных модов"
   migrationConfigsShort: "{count} файлов конфига"
   migrationLocalWorldShort: "Локальный мир сервера"
