@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { effectScope } from 'vue'
-import type { AgentService, XmclAccountService } from '@xmcl/runtime-api'
+import type { AgentService } from '@xmcl/runtime-api'
 import { createAgentSettings } from './settings'
 
 vi.mock('../service', () => ({ useService: vi.fn() }))
@@ -25,7 +25,7 @@ async function setup(endpoint = '') {
   }
   const scope = effectScope()
   scopes.push(scope)
-  const settings = scope.run(() => createAgentSettings(service as unknown as AgentService, {} as XmclAccountService))!
+  const settings = scope.run(() => createAgentSettings(service as unknown as AgentService))!
   await settings.ready
   return { settings, service, keys }
 }
