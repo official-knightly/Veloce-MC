@@ -6,12 +6,12 @@ import { app, credentials, Menu, nativeTheme, session, shell, Tray } from 'deskg
 import { mkdirSync } from 'node:fs'
 import { stat } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
-import darkIco from '../../xmcl-electron-app/icons/dark.ico'
-import darkIcon from '../../xmcl-electron-app/icons/dark@256x256.png'
-import darkTray from '../../xmcl-electron-app/icons/dark@tray.png'
-import lightIco from '../../xmcl-electron-app/icons/light.ico'
-import lightIcon from '../../xmcl-electron-app/icons/light@256x256.png'
-import lightTray from '../../xmcl-electron-app/icons/light@tray.png'
+import darkIco from '../../logo.png'
+import darkIcon from '../../logo.png'
+import darkTray from '../../logo.png'
+import lightIco from '../../logo.png'
+import lightIcon from '../../logo.png'
+import lightTray from '../../logo.png'
 import { definedLocales } from '../../xmcl-electron-app/main/definedLocales'
 import { createI18n } from '../../xmcl-electron-app/main/utils/i18n'
 import { DeskGapController } from './controller'
@@ -21,8 +21,8 @@ import { DeskGapUpdater } from './updater'
 import { createDeskGapUpdater } from './updaterHost'
 
 const manifest = {
-  name: 'X Minecraft Launcher',
-  description: 'The default XMCL interface hosted by DeskGap',
+  name: 'Veloce',
+  description: 'Veloce Minecraft launcher hosted by DeskGap',
   url: 'xmcl-deskgap://launcher/index.html',
   backgroundColor: '0x424242',
   minWidth: 800,
