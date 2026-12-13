@@ -1,4 +1,4 @@
-name: Veloce Windows Installer
+name: Veloce Cross-Platform Installers
 
 on:
   push:
@@ -16,9 +16,22 @@ permissions:
   contents: write
 
 jobs:
-  windows-installer:
-    name: Build Veloce Windows Setup
-    runs-on: windows-latest
+  build:
+    name: Build Veloce on ${{ matrix.platform }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: Windows
+            os: windows-latest
+            output: "*.exe"
+          - platform: macOS
+            os: macos-latest
+            output: "*.dmg"
+          - platform: Linux
+            os: ubuntu-22.04
+            output: "*.deb,*.rpm,*.AppImage,*.pacman"
+    runs-on: ${{ matrix.os }}
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -35,13 +48,19 @@ jobs:
       - name: Prepare Python build dependencies
         run: python -m pip install --user packaging setuptools
 
+      - name: Install Linux packaging dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y rpm fakeroot dpkg
+
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
       - name: Build launcher UI
         run: pnpm --prefix=xmcl-keystone-ui build
 
-      - name: Build Windows installer
+      - name: Build platform installer
         run: pnpm --prefix=xmcl-electron-app build
         env:
           RELEASE: "true"
@@ -49,24 +68,76 @@ jobs:
           NODE_OPTIONS: --max-old-space-size=8192
 
       - name: Verify installer output
-        shell: pwsh
+        shell: bash
         run: |
-          $installers = @(Get-ChildItem "xmcl-electron-app/build/output" -Filter "*.exe" -File)
-          if ($installers.Count -eq 0) {
-            throw "No Veloce Windows installer (.exe) was produced."
-          }
-          $installers | ForEach-Object { Write-Host "$($_.Name) - $([math]::Round($_.Length / 1MB, 2)) MB" }
+          shopt -s nullglob
+          files=(xmcl-electron-app/build/output/*)
+          found=0
+          for file in "${files[@]}"; do
+            case "$RUNNER_OS:$file" in
+              Windows:*.[eE][xX][eE]) found=1 ;;
+              macOS:*.[dD][mM][gG]) found=1 ;;
+              Linux:*.deb|Linux:*.rpm|Linux:*.AppImage|Linux:*.pacman) found=1 ;;
+            esac
+          done
+          if [ "$found" -eq 0 ]; then
+            echo "No expected Veloce installer was produced for $RUNNER_OS."
+            ls -lah xmcl-electron-app/build/output || true
+            exit 1
+          fi
+          ls -lah xmcl-electron-app/build/output
 
-      - name: Publish Veloce installer release
+      - name: Upload platform installers
+        uses: actions/upload-artifact@v4
+        with:
+          name: veloce-${{ matrix.platform }}-installers
+          path: |
+            xmcl-electron-app/build/output/*.exe
+            xmcl-electron-app/build/output/*.dmg
+            xmcl-electron-app/build/output/*.deb
+            xmcl-electron-app/build/output/*.rpm
+            xmcl-electron-app/build/output/*.AppImage
+            xmcl-electron-app/build/output/*.pacman
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    name: Publish Veloce installers
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all platform installers
+        uses: actions/download-artifact@v4
+        with:
+          pattern: veloce-*-installers
+          path: release-assets
+          merge-multiple: true
+
+      - name: Verify release assets
+        run: |
+          find release-assets -type f -maxdepth 2 -print
+          test -n "$(find release-assets -type f \\( -name '*.exe' -o -name '*.dmg' -o -name '*.deb' -o -name '*.rpm' -o -name '*.AppImage' -o -name '*.pacman' \\) -print -quit)"
+
+      - name: Publish Veloce release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: veloce-build-${{ github.run_number }}
-          name: Veloce Windows Installer #${{ github.run_number }}
+          name: Veloce Installers #${{ github.run_number }}
           body: |
-            Veloce Windows installer build from the master branch.
+            Veloce installers built from the master branch.
 
-            Download the .exe setup installer below. No ZIP build packages are attached.
+            - Windows: .exe
+            - macOS: .dmg (Intel and Apple Silicon)
+            - Linux: .deb, .rpm, .AppImage and .pacman
+
+            Only platform installer packages are attached; no ZIP build packages are uploaded.
           draft: false
           prerelease: false
-          files: xmcl-electron-app/build/output/*.exe
+          files: |
+            release-assets/*.exe
+            release-assets/*.dmg
+            release-assets/*.deb
+            release-assets/*.rpm
+            release-assets/*.AppImage
+            release-assets/*.pacman
           fail_on_unmatched_files: true
