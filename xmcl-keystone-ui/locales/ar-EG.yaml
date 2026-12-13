@@ -67,13 +67,13 @@ agent:
   createDatapackItemPrompt: "ساعدني أعمل داتاباك فيه آيتم بموديل 3D ووصفة تصنيع لعالمي."
   createDatapackChipStructure: "منشأة طبيعية"
   createDatapackStructurePrompt: "ساعدني أبني مخطط منشأة وأجهّزه كداتاباك بيظهر طبيعي في عالمي."
-  accessRequiredHint: اشترك في XMCL عشان تستخدم العميل المدمج، أو ظبّط مزود الذكاء الاصطناعي بتاعك في الإعدادات.
-  subscribeXmcl: اشترك في XMCL
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
+  subscribeXmcl: Configure AI provider
   callingTool: بيستدعي {name}…
   disabledPlaceholder: العميل معطل
   emptyHint: اطلب من العميل يفحص النسخة بتاعتك، أو يفعل/يعطل المودات، أو يقرأ السجلات، أو يشخص سبب الكراش.
   inputPlaceholder: اسأل العميل… (اضغط Enter للإرسال، Shift+Enter لسطر جديد)
-  notConfiguredHint: اضبط مفتاح الـ API والـ model والـ endpoint المتوافق مع OpenAI في الإعدادات ← عام ← عميل الذكاء الاصطناعي. مثلاً استخدم OpenAI أو بوابة متوافقة مع Claude.
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
   notConfiguredTitle: العميل مش مهيأ
   openSettings: افتح الإعدادات
   reset: إعادة ضبط المحادثة
@@ -85,7 +85,7 @@ agent:
   suggestion2: المودات بتاعتي بتعمل كراش — اعرف لي السبب وقول لي أصلحه إزاي
   suggestion3: 'عمل حزمة مودات (Modpack): دور على مودات بمميزات معينة وثبتها في النسخة دي'
   thinking: بيفكر…
-  title: عميل XMCL
+  title: عميل Veloce
   toggleHint: للتبديل
   abort: إيقاف التوليد
   confirmAccept: متابعة
@@ -128,7 +128,7 @@ agent:
   preview3dGui: "واجهة"
   preview3dThirdPerson: "منظور ٣"
   preview3dFirstPerson: "منظور ١"
-  aiBalanceInsufficient: "رصيد XMCL Together مش كفاية لتشخيص ذكاء اصطناعي إضافي. اشحن رصيدك من اللعب الجماعي ← الفوترة."
+  aiBalanceInsufficient: "رصيد Veloce Together مش كفاية لتشخيص ذكاء اصطناعي إضافي. اشحن رصيدك من اللعب الجماعي ← الفوترة."
 ago:
   day: من {duration} يوم | من {duration} يوم
   hour: من {duration} ساعة | من {duration} ساعة
@@ -194,9 +194,9 @@ backup:
   noInstancesFound: لم يتم العثور على نسخ في المشغل.
   excludeLibrariesNotice: يتم استبعاد ملفات المكتبات الأساسية وأصول ماينكرافت وذاكرة التخزين المؤقت تلقائيًا للحفاظ على صغر حجم الأرشيف.
   create: إنشاء نسخة احتياطية
-  createTitle: إنشاء أرشيف نسخ احتياطي XMCL
-  saveDialogTitle: حفظ أرشيف النسخ الاحتياطي XMCL
-  fileFilterName: أرشيف النسخ الاحتياطي XMCL (*.xmclbackup, *.zip)
+  createTitle: إنشاء أرشيف نسخ احتياطي Veloce
+  saveDialogTitle: حفظ أرشيف النسخ الاحتياطي Veloce
+  fileFilterName: أرشيف النسخ الاحتياطي Veloce (*.xmclbackup, *.zip)
   createError: فشل إنشاء النسخة الاحتياطية
   loadManifestError: فشل قراءة أرشيف النسخة الاحتياطية
   restore: استعادة
@@ -235,9 +235,9 @@ backup:
   stageLabel: 'المرحلة: {stage}'
   searchInstancesPlaceholder: البحث عن النسخ بالاسم أو الإصدار...
   selectBackupFilePrompt: حدد أرشيف نسخة احتياطية لاستعادته
-  selectBackupFileDescription: اختر ملف .xmclbackup أو .zip يحتوي على بيانات ونسخ XMCL المحفوظة.
+  selectBackupFileDescription: اختر ملف .xmclbackup أو .zip يحتوي على بيانات ونسخ Veloce المحفوظة.
   selectFile: اختر ملفًا
-  selectBackupFileTitle: فتح أرشيف النسخ الاحتياطي XMCL
+  selectBackupFileTitle: فتح أرشيف النسخ الاحتياطي Veloce
   createdOn: تم الإنشاء في {date}
   changeFile: تغيير الملف
   dataToRestore: البيانات المراد استعادتها
@@ -571,7 +571,7 @@ feedback:
   qqDescription: 'ادخل جروب QQ وتكلم مع المطورين مباشرة. رقم الجروب: {number}'
   qqEnterGroup: انضم
   reddit: Reddit
-  redditDescription: انضم لمجتمع r/XMCL على ريديت
+  redditDescription: انضم لمجتمع r/Veloce على ريديت
 fileDetail:
   fileSize: حجم الملف
   filesize: حجم الملف
@@ -600,7 +600,7 @@ importModpack:
   selectVersionDescription: 'اختار إصدار {name} اللي عايز تثبّته:'
   pmcProtected: موقع Planet Minecraft محمي بـ Cloudflare. انسخ لينك التحميل المباشر أو لينك بديل من الصفحة.
   netdiskTitle: تحميل من التخزين السحابي
-  netdiskDescription: الإصدار ده من حزمة المودات موجود على خدمة تخزين سحابي خارجية. اضغط تحت عشان تفتح صفحة التحميل في المتصفح، وبعدها اسحب ملف .zip أو .mrpack اللي حمّلته وحطّه في XMCL.
+  netdiskDescription: الإصدار ده من حزمة المودات موجود على خدمة تخزين سحابي خارجية. اضغط تحت عشان تفتح صفحة التحميل في المتصفح، وبعدها اسحب ملف .zip أو .mrpack اللي حمّلته وحطّه في Veloce.
   openNetdisk: افتح التخزين السحابي
   netdiskOpened: لينك التخزين السحابي اتفتح في المتصفح واتنسخ في الحافظة.
   noReleasesFound: مفيش إصدارات حزم مودات بصيغة .mrpack أو .zip في المستودع ده.
@@ -784,7 +784,7 @@ instances:
   addModrinthDescription: استيراد نسخة Modrinth موجودة. لازم تختار مجلد البيانات الرئيسي لـ Modrinth.
   addPrismDescription: استيراد نسخة PrismLauncher موجودة.
   addVanilla: إنشاء من لعبة ماينكرافت فانيلا
-  addVanillaDescription: استيراد من مجلد .minecraft المعتاد. العملية دي هتكرر ملف اللعبة الأصلي لـ XMCL.
+  addVanillaDescription: استيراد من مجلد .minecraft المعتاد. العملية دي هتكرر ملف اللعبة الأصلي لـ Veloce.
   edition: الإصدار (Edition)
   editionJava: نسخة الجافا (Java Edition)
   editionBedrock: نسخة البيدروك (Bedrock Edition)
@@ -812,7 +812,7 @@ java:
   importedJavaHint: تم استيرادها يدويًا من ملف
   importFromFile: استيراد جافا من ملف
   internalJava: جافا داخلية
-  internalJavaHint: ثبّتها XMCL
+  internalJavaHint: ثبّتها Veloce
   invalid: موقع جافا غير صحيح
   location: موقع جافا
   locationHint: مفيش جافا محددة — بيتم استخدام الافتراضية للنظام
@@ -872,9 +872,9 @@ launchBlocked:
     title: فشل بدء عملية اللعبة
   unexpectedText: ده أمر غير متوقع. تقدر ترستر اللانشر عشان تخفف المشكلة. يرجى التواصل مع المطور لو المشكلة دي اتكررت.
   launchLinuxDisplayUnavailable:
-    environmentMissing: XMCL مقدرش يجيب معلومات شاشة X11 من جلسة سطح المكتب. أعد تشغيل XMCL من التيرمينال في جلسة سطح المكتب الحالية، أو سجل خروج وادخل تاني.
-    noGraphicalSession: XMCL مش شغال في جلسة سطح مكتب رسومية. شغل XMCL من جلسة سطح المكتب قبل ما تشغل Minecraft.
-    sandboxDenied: بيئة العزل (Sandbox) مش قادرة توصل لـ X11. ادي XMCL إذن الوصول لمقبس X11 في أذونات Flatpak، وبعدين أعد تشغيل XMCL.
+    environmentMissing: Veloce مقدرش يجيب معلومات شاشة X11 من جلسة سطح المكتب. أعد تشغيل Veloce من التيرمينال في جلسة سطح المكتب الحالية، أو سجل خروج وادخل تاني.
+    noGraphicalSession: Veloce مش شغال في جلسة سطح مكتب رسومية. شغل Veloce من جلسة سطح المكتب قبل ما تشغل Minecraft.
+    sandboxDenied: بيئة العزل (Sandbox) مش قادرة توصل لـ X11. ادي Veloce إذن الوصول لمقبس X11 في أذونات Flatpak، وبعدين أعد تشغيل Veloce.
     title: شاشة X11 مش متوفرة
     xwaylandMissing: Minecraft محتاجة XWayland في جلسة Wayland دي. ثبت حزمة XWayland الخاصة بتوزيعة لينكس بتاعتك، وسجل خروج وادخل تاني.
     xwaylandNotRunning: XWayland متثبت بس مفيش شاشة X11 شغالة. فعل XWayland في إعدادات مدير النوافذ (Compositor)، وسجل خروج وادخل تاني.
@@ -1439,7 +1439,7 @@ multiplayer:
   openConsumerPortal: افتح بوابة المستهلك
   refundHint: هل تحتاج إلى استرداد أموالك؟ تفضل بزيارة بوابة Waffo للمستهلك لإدارة طلباتك واشتراكاتك.
   togetherSupportHint: إذا لم يعمل اللعب الجماعي، انضم إلى Discord وتواصل مع فريق التطوير. سنساعدك في حل المشكلة.
-  autoShareAmbiguous: هناك عدة ألعاب قيد التشغيل. حدد النسخة التي تستضيف عالم الشبكة المحلية لكي يتمكن XMCL من مشاركتها.
+  autoShareAmbiguous: هناك عدة ألعاب قيد التشغيل. حدد النسخة التي تستضيف عالم الشبكة المحلية لكي يتمكن Veloce من مشاركتها.
   editSharingScope: تحرير نطاق المشاركة
   gameAvailable: لعبة شبكة محلية متاحة
   joinGame: الانضمام إلى اللعبة
@@ -1449,7 +1449,7 @@ multiplayer:
   updateSharedInstanceTitle: تحديث النسخة المشتركة؟
   addFunds: ضيف رصيد
   availableBalance: الرصيد المتاح
-  balanceHint: متاح لخدمات XMCL Together
+  balanceHint: متاح لخدمات Veloce Together
   billing: الفوترة
   billingDescription: إدارة الوصول للترحيل، وخطة Together Home، والمدفوعات.
   billingError: مش قادرين نحمّل فواتير Together. جرّب تاني بعد شوية.
@@ -1457,9 +1457,9 @@ multiplayer:
   buyTogether: اشتري Together
   cancelTogether: إلغاء الخطة
   checkout: افتح الدفع على Waffo
-  connectionTogetherWarning: أحد أعضاء الغرفة مش قادر يتصل بيك بقاله فترة. جرّب XMCL Together عشان تحسّن الاتصال لكل الموجودين في الغرفة. قائد الغرفة بس هو اللي محتاج Together.
+  connectionTogetherWarning: أحد أعضاء الغرفة مش قادر يتصل بيك بقاله فترة. جرّب Veloce Together عشان تحسّن الاتصال لكل الموجودين في الغرفة. قائد الغرفة بس هو اللي محتاج Together.
   masterPurchaseHint: قائد الغرفة بس هو اللي محتاج Together Home عشان يحسّن الاتصال لكل الموجودين في الغرفة.
-  natTogetherWarning: ممكن الراوتر بتاعك يواجه مشكلة في الاتصال بقائد الغرفة. لو الاتصال فشل، جرّب XMCL Together عشان تحسّن الاتصال بينك وبين أصحابك. قائد الغرفة بس هو اللي محتاج يشتري Together للغرفة.
+  natTogetherWarning: ممكن الراوتر بتاعك يواجه مشكلة في الاتصال بقائد الغرفة. لو الاتصال فشل، جرّب Veloce Together عشان تحسّن الاتصال بينك وبين أصحابك. قائد الغرفة بس هو اللي محتاج يشتري Together للغرفة.
   togetherName: Minecraft Together
   trialDescription: تجربة واحدة لمدة 7 أيام مع 1 GB من حركة مرور الترحيل.
   trialTitle: تجربة الاتصال
@@ -1467,7 +1467,7 @@ multiplayer:
   month: شهر
   orderStatus: 'طلب Waffo: {status}'
   planDescription: 20 GB من حركة مرور الترحيل المُدارة كل شهر، بالإضافة إلى استكشاف أخطاء حزمة التعديلات وإصلاحها بالذكاء الاصطناعي.
-  waffoHint: بتتم المدفوعات بأمان على Waffo Pancake. XMCL عمره ما بيستلم رقم بطاقتك.
+  waffoHint: بتتم المدفوعات بأمان على Waffo Pancake. Veloce عمره ما بيستلم رقم بطاقتك.
   subscription:
     active: نشطة
     cancelled: ملغاة
@@ -1477,7 +1477,7 @@ multiplayer:
     available: التجربة المجانية متاحة
     expired: تم استخدام التجربة
     unavailable: التجربة غير متاحة
-  loginRequiredDescription: تستخدم لعبة P2P الجماعية خدمات XMCL عبر الإنترنت. سجّل الدخول إلى حساب XMCL للمتابعة.
+  loginRequiredDescription: تستخدم لعبة P2P الجماعية خدمات Veloce عبر الإنترنت. سجّل الدخول إلى حساب Veloce للمتابعة.
   loginRequiredTitle: سجّل الدخول لاستخدام اللعب الجماعي عبر P2P
   complete: اكتمل
   confirm: تأكيد
@@ -1535,7 +1535,7 @@ multiplayer:
   joinCreatesMissingRoomHint: لو الغرفة دي مش موجودة، هتنشئها وتكون أنت المضيف بتاعها.
   relayConnection: مُرحل (Relay)
   relayAllowanceSummary: فاضل {remaining} من أصل {total} في الفترة دي
-  relayServiceAvailable: خدمة الترحيل XMCL Together متوفرة
+  relayServiceAvailable: خدمة الترحيل Veloce Together متوفرة
   waitingForMaster: في انتظار إعادة اتصال المضيف الرئيسي
   togetherTagline: "العب ماينكرافت مع صحابك"
   p2pSettingsSubtitle: "نقل WebRTC والريلاي وتوجيه البورتات المحلي"
@@ -1582,7 +1582,7 @@ news:
   readMore: اقرأ المزيد
   sourceAll: الكل
   sourceMinecraft: Minecraft
-  sourceXmcl: مدونة XMCL
+  sourceXmcl: مدونة Veloce
 optifineVersion:
   disable: تعطيل Optifine
   empty: Optifine مش بتدعم ماينكرافت {version}
@@ -2068,8 +2068,8 @@ server:
   version: السيرفر بيتطلب نسخة
   versionHint: إصدار ماينكرافت المراد عمل بينج ليه
   worldPreserve: الحفاظ على عالم السيرفر البعيد
-  targetTogether: "XMCL Together"
-  targetTogetherHint: "سيرفر سحابي مُدار عبر XMCL Together — انشر مودباك النسخة دي وادفع بس وهو شغال."
+  targetTogether: "Veloce Together"
+  targetTogetherHint: "سيرفر سحابي مُدار عبر Veloce Together — انشر مودباك النسخة دي وادفع بس وهو شغال."
 serverStatus:
   nohost: مش قادرين نلاقي المضيف!
   ping: جاري البينج...
@@ -2080,7 +2080,7 @@ setting:
   about: حول البرنامج
   aboutBmclDescription: خدمة BMCL API بتوفر تنزيلات سريعة للمستخدمين في الصين
   aboutContributors: 🧑‍💻 المساهمون 🧑‍💻
-  aboutDenoDescription: XMCL بيستخدم منصة Deno Deploy المستقرة لتشغيل تطبيقات الجافا سكريبت بدون خوادم
+  aboutDenoDescription: Veloce بيستخدم منصة Deno Deploy المستقرة لتشغيل تطبيقات الجافا سكريبت بدون خوادم
   aboutLicense: ترخيص MIT
   aboutLicenseInfo: توقيع كود مجاني على ويندوز مقدم من SignPath.io، والشهادة من SignPath Foundation
   aboutSponsors: 😇 الداعمون والرعاة 😇
@@ -2166,16 +2166,16 @@ setting:
   developerMode: وضع المطور
   developerModeDescription: وضع المطور مخصص لاختبار المودات الخاصة بك
   apiEnvironment: بيئة الـ API
-  apiEnvironmentDescription: اختار بيئة خوادم XMCL اللي اللانشر هيتصل بيها. بيئة Staging بتستخدم سيرفرات اختبار وجلسات حساب منفصلة، ومحتاجة إعادة تشغيل عشان تتفعّل.
+  apiEnvironmentDescription: اختار بيئة خوادم Veloce اللي اللانشر هيتصل بيها. بيئة Staging بتستخدم سيرفرات اختبار وجلسات حساب منفصلة، ومحتاجة إعادة تشغيل عشان تتفعّل.
   apiEnvironmentOverriddenDescription: يتم التحكم فيها عبر متغير البيئة XMCL_API_ENV في الجلسة دي.
   apiEnvironmentProduction: الإنتاج (xmcl.app)
   apiEnvironmentStaging: 'التجربة (*-staging.xmcl.app)'
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: متصل ببيئة XMCL Staging (api/ai/signaling-staging.xmcl.app). اضغط لفتح الإعدادات.
-  apiEnvironmentRestartHint: أعد تشغيل XMCL لتطبيق بيئة الـ API الجديدة.
+  apiEnvironmentStagingTooltip: متصل ببيئة Veloce Staging (api/ai/signaling-staging.xmcl.app). اضغط لفتح الإعدادات.
+  apiEnvironmentRestartHint: أعد تشغيل Veloce لتطبيق بيئة الـ API الجديدة.
   apiEnvironmentRestartNow: إعادة التشغيل الآن
   disableTelemetry: تعطيل إرسال بيانات التشخيص (Telemetry)
-  disableTelemetryDescription: XMCL بيجمع بيانات تشغيل اللعبة وأحداث تسجيل دخول المستخدمين لتحسين الأداء.
+  disableTelemetryDescription: Veloce بيجمع بيانات تشغيل اللعبة وأحداث تسجيل دخول المستخدمين لتحسين الأداء.
   enableDedicatedGPUOptimization: تخصيص كارت الشاشة الخارجي (Dedicated GPU)
   enableDedicatedGPUOptimizationDescription: الخيار ده هيخصص كارت الشاشة الخارجي القوي لعملية تشغيل ماينكرافت.
   enableDiscord: تفعيل التواجد على ديسكورد (Discord Presence)
@@ -2426,11 +2426,11 @@ setting:
   agentControlEndpointOff: مش بيسمع
   appImageUpdateMode: إدارة تحديثات AppImage
   appImageExternalMode: مدير خارجي / استبدال يدوي (افتراضي)
-  appImageSelfMode: مُدار ذاتيًا بواسطة XMCL (أنا أمتلك هذا الـ AppImage)
+  appImageSelfMode: مُدار ذاتيًا بواسطة Veloce (أنا أمتلك هذا الـ AppImage)
   appImageAutoDownload: تنزيل التحديثات تلقائيًا
   appImageAutoInstall: تثبيت التحديثات المنزلة عند الإغلاق
-  appImageExternalUpdateHint: لو متثبت عن طريق مدير تطبيقات، حدّث من خلاله وخليك على الوضع الخارجي. غير كده استبدل ملف AppImage بنفسك في مساره الحالي. في الوضع الخارجي، XMCL مش بينزّل أو بيثبّت تحديثات، ومش بيغيّر سجلات مدير التطبيقات أو اختصارات سطح المكتب.
-  appImageSelfUpdateHint: اختار الإدارة الذاتية بس لملف AppImage بتديره بنفسك، مش ملف بيديره مدير التطبيقات. التحديثات المدمجة محتاجة مسار مطلق للـ AppImage من غير رقم إصدار في اسم الملف (زي xmcl.AppImage). لو الاسم فيه إصدار زي 0.73.0، اقفل XMCL وغيّر اسم الملف بنفسك، وحدّث اختصار سطح المكتب عشان يشير للمسار الثابت ده، وبعدها شغّل التطبيق تاني. لحد ما تعمل كده، التحديثات هتفضل يدوية. XMCL مش هيغيّر أسماء الملفات بدلًا منك. بعد ما تغيّر الوضع، دوّر على التحديثات تاني.
+  appImageExternalUpdateHint: لو متثبت عن طريق مدير تطبيقات، حدّث من خلاله وخليك على الوضع الخارجي. غير كده استبدل ملف AppImage بنفسك في مساره الحالي. في الوضع الخارجي، Veloce مش بينزّل أو بيثبّت تحديثات، ومش بيغيّر سجلات مدير التطبيقات أو اختصارات سطح المكتب.
+  appImageSelfUpdateHint: اختار الإدارة الذاتية بس لملف AppImage بتديره بنفسك، مش ملف بيديره مدير التطبيقات. التحديثات المدمجة محتاجة مسار مطلق للـ AppImage من غير رقم إصدار في اسم الملف (زي xmcl.AppImage). لو الاسم فيه إصدار زي 0.73.0، اقفل Veloce وغيّر اسم الملف بنفسك، وحدّث اختصار سطح المكتب عشان يشير للمسار الثابت ده، وبعدها شغّل التطبيق تاني. لحد ما تعمل كده، التحديثات هتفضل يدوية. Veloce مش هيغيّر أسماء الملفات بدلًا منك. بعد ما تغيّر الوضع، دوّر على التحديثات تاني.
 settingLabel:
   global: عالمي
   globalHint: الإعداد ده هيتبع الإعداد العالمي المشترك
@@ -2458,7 +2458,7 @@ setup:
   welcome:
     name: Welcome
     subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
-    title: Welcome to X Minecraft Launcher
+    title: Welcome to Veloce
   intent:
     multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
     profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
@@ -2467,7 +2467,7 @@ setup:
     focusLayout: Focus Layout
     livePreview: Live Preview
     storyTitle: Tailor your launcher
-    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    description: Choose how you mainly use Veloce. We will tailor your initial sidebar and home layout accordingly.
     items:
       builder:
         desc: Blueprints, shaders, resource packs and creative worlds
@@ -2541,7 +2541,7 @@ setup:
   dataRoot:
     change: Change
     compactLabel: Game data will be stored at {path}
-    description: مجلد البيانات الرئيسي مش هو مجلد .minecraft المعتاد. عشان هيكل مجلد بيانات XMCL مختلف عن الفانيلا، مش بننصح باستخدام مجلد .minecraft المعتاد كمجلد رئيسي للبيانات.
+    description: مجلد البيانات الرئيسي مش هو مجلد .minecraft المعتاد. عشان هيكل مجلد بيانات Veloce مختلف عن الفانيلا، مش بننصح باستخدام مجلد .minecraft المعتاد كمجلد رئيسي للبيانات.
     drives: المواقع المقترحة
     name: تحديد مجلد البيانات
   defaultLayoutDescription: التخطيط الافتراضي بيحاول يعزز مفهوم "النسخة" للعبة. تصميمه قريب من تطبيقات زي ديسكورد، ومستوحى برضه من لانشرات ألعاب تانية زي Steam وغيره.
@@ -2998,7 +2998,7 @@ gamepad:
   steamAddedNotify: اللانشر انضاف لمكتبة Steam بنجاح! يا ريت ترستر Steam عشان تشوفه.
   steamAlreadyAddedNotify: اللانشر موجود بالفعل في مكتبة Steam بتاعتك.
   steamDeckTitle: تم اكتشاف جهاز Steam Deck
-  steamDeckDesc: اكتشفنا إنك بتشغل اللعبة على Steam Deck. تحب تضيف XMCL لمكتبة Steam كأداة مش من Steam عشان تستمتع بمميزات الـ Steam overlay ودعم الدراع الكامل في Gaming Mode؟
+  steamDeckDesc: اكتشفنا إنك بتشغل اللعبة على Steam Deck. تحب تضيف Veloce لمكتبة Steam كأداة مش من Steam عشان تستمتع بمميزات الـ Steam overlay ودعم الدراع الكامل في Gaming Mode؟
   steamDeckAddBtn: إضافة لـ Steam ({btn})
   steamDeckCancelBtn: إلغاء ({btn})
   disconnected: الدراع اتفصل
@@ -3187,16 +3187,16 @@ xmclAccount:
   accountSummary: الحساب
   confirmMerge: تأكيد دمج الحسابات
   createdAt: 'تاريخ الإنشاء: {date}'
-  description: هوية XMCL بدون كلمة سر، منفصلة عن حسابات لعبة Minecraft.
+  description: هوية Veloce بدون كلمة سر، منفصلة عن حسابات لعبة Minecraft.
   expiresAt: 'ينتهي في: {date}'
-  gameAccountsSeparate: حذف حساب اللعبة مش بيفك ارتباط طريقة تسجيل دخول XMCL.
+  gameAccountsSeparate: حذف حساب اللعبة مش بيفك ارتباط طريقة تسجيل دخول Veloce.
   guest: ضيف
-  identityConflict: تسجيل الدخول ده عبر {provider} تابع لحساب XMCL تاني. الحسابات مش بتندمج تلقائيًا أبدًا.
+  identityConflict: تسجيل الدخول ده عبر {provider} تابع لحساب Veloce تاني. الحسابات مش بتندمج تلقائيًا أبدًا.
   linkAccountWith: ربط الحساب بـ
   mergePreview: راجع الموارد اللي هتتنقل قبل ما تأكد الدمج.
-  mergeNeedsSession: سجل دخول لحساب XMCL اللي عايز تحتفظ بيه قبل مراجعة الدمج.
+  mergeNeedsSession: سجل دخول لحساب Veloce اللي عايز تحتفظ بيه قبل مراجعة الدمج.
   mergeQueued: جاري دمج الحسابات.
-  requestFailed: خدمة حسابات XMCL مقدرتش تكمل الطلب ده. حساب اللعبة بتاعك زي ما هو متأثرش.
+  requestFailed: خدمة حسابات Veloce مقدرتش تكمل الطلب ده. حساب اللعبة بتاعك زي ما هو متأثرش.
   reviewMerge: مراجعة الدمج
   session: الجلسة
   sessionActive: نشطة
@@ -3208,7 +3208,7 @@ xmclAccount:
     deleted: محذوف
     deletion_pending: في انتظار الحذف
     merged: مدموج
-  title: حساب XMCL
+  title: حساب Veloce
 modCategory:
   optimization: التحسين والأداء
   libraries: المكتبات وواجهات البرمجة (APIs)
@@ -3310,10 +3310,10 @@ shareProfile:
   actionTooltip: 'مشاركة رابط حزمة المودات'
   title: 'مشاركة ملف حزمة المودات'
   loginRequiredTitle: 'سجّل دخولك لمشاركة حزمة المودات'
-  loginRequiredDescription: 'سجّل دخولك بحساب XMCL عشان تعمل وتحدّث رابط مشاركة لحزمة المودات لأصحابك.'
+  loginRequiredDescription: 'سجّل دخولك بحساب Veloce عشان تعمل وتحدّث رابط مشاركة لحزمة المودات لأصحابك.'
   scanningMods: 'جاري فحص المودات في الملف ده...'
   whatWillBeUploadedTitle: 'إيه اللي هيترفع'
-  uploadDestinationNotice: 'هيتم حفظ ملف JSON نصي خفيف على سحابة XMCL ({host}).'
+  uploadDestinationNotice: 'هيتم حفظ ملف JSON نصي خفيف على سحابة Veloce ({host}).'
   uploadIncludes: 'بيشمل: اسم الملف، وإصدارات Minecraft {mc} / محمّل المودات، و{count} من روابط المودات القابلة للتنزيل من Modrinth / CurseForge.'
   uploadExcludes: 'ما بيشملش: العوالم المحفوظة، وملفات الإعدادات، وحزم الموارد، والمودات المحلية بس.'
   publicReadNotice: 'أي حد معاه الرابط يقدر يستورد ويحدّث المودات من غير تسجيل دخول.'
@@ -3323,7 +3323,7 @@ shareProfile:
   revisionLabel: 'نسخة #{revision}'
   copyLink: 'نسخ الرابط'
   copied: 'اتنسخ'
-  friendPasteHint: 'ابعت الرابط لصاحبك — أول ما ينسخه ويرجع لـ XMCL (أو يلصقه جوا XMCL) هتفتح نافذة الاستيراد تلقائيًا ويفضل متزامن.'
+  friendPasteHint: 'ابعت الرابط لصاحبك — أول ما ينسخه ويرجع لـ Veloce (أو يلصقه جوا Veloce) هتفتح نافذة الاستيراد تلقائيًا ويفضل متزامن.'
   createLink: 'إنشاء رابط مشاركة'
   updateLink: 'تحديث رابط المشاركة'
   stopSharing: 'إيقاف المشاركة'
@@ -3389,7 +3389,7 @@ dedicatedServer:
   address: "عنوان السيرفر"
   lastSaved: "آخر نسخة للعالم: {size} · {time}"
   noSnapshotYet: "هيتم إنشاء عالم جديد في أول تشغيل."
-  signInRequired: "سجّل دخولك بحساب XMCL لإدارة السيرفرات المخصصة."
+  signInRequired: "سجّل دخولك بحساب Veloce لإدارة السيرفرات المخصصة."
   unavailable: "السيرفرات المخصصة مش مفعّلة في بيئة الـ API دي."
   loadError: "فشل تحميل السيرفرات المخصصة."
   createError: "فشل إنشاء السيرفر المخصص."
@@ -3452,9 +3452,9 @@ dedicatedServer:
   connectionAddressLabel: "عنوان السيرفر / IP"
   addressPendingHint: "مفيش دومين مخصص لسه — هيظهر IP لما يبدأ، أو حدد دومين ثابت دلوقتي."
   directIpShort: "IP مباشر:"
-  signInTitle: "سجّل دخول في XMCL Together"
+  signInTitle: "سجّل دخول في Veloce Together"
   goToTogether: "روح لـ Together"
-  deployInstanceTitle: "انشر النسخة دي على XMCL Together"
+  deployInstanceTitle: "انشر النسخة دي على Veloce Together"
   deployInstanceDescription: "اختار باقة عشان تعمل سيرفر سحابي مخصص وتنشر مودباك النسخة دي على طول."
   linkExistingServer: "أو اربط سيرفر موجود مش مربوط:"
   linkExistingServerAction: "ربط السيرفر"
@@ -3603,10 +3603,10 @@ dedicatedServer:
   gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
   pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
   advancedBadge: "Advanced"
-  localNudgeTitle: "Local server ready? Move it to XMCL Together in one click"
+  localNudgeTitle: "Local server ready? Move it to Veloce Together in one click"
   localNudgeDescription: "Bring your selected server mods, configs, and world straight to the cloud—pay only while playing, no port forwarding needed."
   localNudgeDescriptionWithAssets: "Ready to migrate: {assets}. Keep your exact setup in the cloud—pay only while playing, no port forwarding needed."
-  localNudgeAction: "Move to XMCL Together"
+  localNudgeAction: "Move to Veloce Together"
   migrationModsShort: "{count} server mods"
   migrationConfigsShort: "{count} config files"
   migrationLocalWorldShort: "Local server world"
