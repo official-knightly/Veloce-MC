@@ -92,7 +92,7 @@ async function buildElectron(config: Configuration, dir: boolean) {
     // `electron-publish`, but that import fails to resolve under pnpm's
     // strict isolation (electron-builder doesn't declare it as a dep),
     // so TS erases `publish` from the type. Cast to keep the option.
-    publish: 'never',
+    publish: process.env.VELOCE_PUBLISH_UPDATES === 'true' ? 'always' : 'never',
     config,
     ...(dir ? {
       dir: true,
