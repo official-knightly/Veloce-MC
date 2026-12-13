@@ -104,9 +104,9 @@ backup:
   noInstancesFound: Nem található példány az indítóban.
   excludeLibrariesNotice: Az alapvető könyvtárak, Minecraft-elemek és ideiglenes gyorsítótárak automatikusan kimaradnak a tömörség érdekében.
   create: Mentés létrehozása
-  createTitle: XMCL biztonsági mentés létrehozása
-  saveDialogTitle: XMCL biztonsági mentés mentése
-  fileFilterName: XMCL biztonsági mentés (*.xmclbackup, *.zip)
+  createTitle: Veloce biztonsági mentés létrehozása
+  saveDialogTitle: Veloce biztonsági mentés mentése
+  fileFilterName: Veloce biztonsági mentés (*.xmclbackup, *.zip)
   createError: Nem sikerült létrehozni a biztonsági mentést
   loadManifestError: Nem sikerült beolvasni a biztonsági mentést
   restore: Visszaállítás
@@ -145,9 +145,9 @@ backup:
   stageLabel: 'Szakasz: {stage}'
   searchInstancesPlaceholder: Példányok keresése név vagy verzió alapján...
   selectBackupFilePrompt: Válasszon biztonsági mentést a visszaállításhoz
-  selectBackupFileDescription: Válasszon egy .xmclbackup vagy .zip fájlt az XMCL adataival.
+  selectBackupFileDescription: Válasszon egy .xmclbackup vagy .zip fájlt az Veloce adataival.
   selectFile: Fájl kiválasztása
-  selectBackupFileTitle: XMCL biztonsági mentés megnyitása
+  selectBackupFileTitle: Veloce biztonsági mentés megnyitása
   createdOn: 'Létrehozva: {date}'
   changeFile: Fájl módosítása
   dataToRestore: Visszaállítandó adatok
@@ -478,7 +478,7 @@ feedback:
   qqDescription: 'Lépj be a visszajelző QQ-csoportba, és beszélgess közvetlenül a készítőkkel. Csoport száma: {number}'
   qqEnterGroup: Csatlakozás
   reddit: Reddit
-  redditDescription: Csatlakozz az r/XMCL Reddit közösséghez
+  redditDescription: Csatlakozz az r/Veloce Reddit közösséghez
 fileDetail:
   fileSize: Fájl méret
   filesize: Fájl mérete
@@ -507,7 +507,7 @@ importModpack:
   selectVersionDescription: 'Válaszd ki a(z) {name} telepítendő verzióját:'
   pmcProtected: A Planet Minecraftot a Cloudflare védi. Másold ki az oldalról a közvetlen letöltési vagy tükörhivatkozást.
   netdiskTitle: Letöltés felhőtárhelyről
-  netdiskDescription: Ez a modcsomagverzió külső felhőtárhelyen található. Kattints alább a letöltési oldal böngészőben való megnyitásához, majd húzd a letöltött .zip vagy .mrpack fájlt az XMCL-be.
+  netdiskDescription: Ez a modcsomagverzió külső felhőtárhelyen található. Kattints alább a letöltési oldal böngészőben való megnyitásához, majd húzd a letöltött .zip vagy .mrpack fájlt az Veloce-be.
   openNetdisk: Felhőtárhely megnyitása
   netdiskOpened: A felhőtárhely hivatkozása megnyílt a böngészőben, és a vágólapra lett másolva.
   noReleasesFound: Nem található .mrpack vagy .zip modcsomagkiadás ebben a tárolóban.
@@ -699,7 +699,7 @@ instances:
     Importálja a meglévő Modrinth példányt.
     Ki kell választania a Modrinth gyökér adatmappát.
   addVanilla: Létrehozás vanilla-szerű Minecraftból
-  addVanillaDescription: Importálás a közös .minecraft mappából. Ez duplikálja az eredeti játékprofilt az XMCL-be.
+  addVanillaDescription: Importálás a közös .minecraft mappából. Ez duplikálja az eredeti játékprofilt az Veloce-be.
   fix: Javítás
   folder: Mappa
   folderSetting: Mappa beállításai
@@ -725,7 +725,7 @@ java:
   importedJavaHint: Kézzel importálva fájlból
   importFromFile: Java importálása fájlból
   internalJava: Belső Java
-  internalJavaHint: Az XMCL telepítette
+  internalJavaHint: Az Veloce telepítette
   invalid: Érvénytelen Java hely
   location: Java elhelyezkedése
   maxMemory: Maximum memória
@@ -794,9 +794,9 @@ launchBlocked:
     title: A játékfolyamat nem indul el
   unexpectedText: Ez váratlanul ért. A probléma enyhítése érdekében újraindíthatod a Launchert. Kérlek, vedd fel a kapcsolatot a készítővel, ha ez a probléma ismét előfordul.
   launchLinuxDisplayUnavailable:
-    environmentMissing: Az XMCL nem tudta lekérni az X11 képernyőinformációkat az asztali munkamenetedből. Indítsd újra az XMCL-t terminálból, vagy jelentkezz ki és újra be.
-    noGraphicalSession: Az XMCL nem grafikus asztali munkamenetben fut. Indítsd el a grafikus felületből a játék megnyitása előtt.
-    sandboxDenied: Az alkalmazás homokozója nem éri el az X11-et. Engedélyezd az X11 socket elérését a Flatpak beállításokban, majd indítsd újra az XMCL-t.
+    environmentMissing: Az Veloce nem tudta lekérni az X11 képernyőinformációkat az asztali munkamenetedből. Indítsd újra az Veloce-t terminálból, vagy jelentkezz ki és újra be.
+    noGraphicalSession: Az Veloce nem grafikus asztali munkamenetben fut. Indítsd el a grafikus felületből a játék megnyitása előtt.
+    sandboxDenied: Az alkalmazás homokozója nem éri el az X11-et. Engedélyezd az X11 socket elérését a Flatpak beállításokban, majd indítsd újra az Veloce-t.
     title: X11 képernyő nem érhető el
     xwaylandMissing: A Minecraftnak szüksége van az XWaylandre ebben a Wayland munkamenetben. Telepítsd a disztribúciód XWayland csomagját, majd jelentkezz be újra.
     xwaylandNotRunning: Az XWayland telepítve van, de az X11 képernyőkiszolgáló nem fut. Engedélyezd az XWaylandet a kompozitor beállításaiban, majd jelentkezz be újra.
@@ -1344,7 +1344,7 @@ multiplayer:
   openConsumerPortal: Ügyfélportál megnyitása
   refundHint: Visszatérítést szeretnél? Rendeléseid és előfizetéseid kezeléséhez keresd fel a Waffo ügyfélportálját.
   togetherSupportHint: Ha a többjátékos mód nem működik, csatlakozz a Discordunkhoz, és lépj kapcsolatba a fejlesztőcsapattal. Segítünk megoldani a problémát.
-  autoShareAmbiguous: Több játék is fut. Válaszd ki a LAN-világot futtató példányt, hogy az XMCL megoszthassa.
+  autoShareAmbiguous: Több játék is fut. Válaszd ki a LAN-világot futtató példányt, hogy az Veloce megoszthassa.
   editSharingScope: Megosztási kör szerkesztése
   gameAvailable: LAN-játék érhető el
   joinGame: Csatlakozás a játékhoz
@@ -1354,7 +1354,7 @@ multiplayer:
   updateSharedInstanceTitle: Megosztott példány frissítése?
   addFunds: Egyenleg feltöltése
   availableBalance: Elérhető egyenleg
-  balanceHint: XMCL Together-szolgáltatásokhoz használható
+  balanceHint: Veloce Together-szolgáltatásokhoz használható
   billing: Számlázás
   billingDescription: Kezeld a relay-hozzáférést, a Together Home-csomagodat és a fizetéseidet.
   billingError: A Together számlázása nem tölthető be. Próbáld újra egy pillanat múlva.
@@ -1362,9 +1362,9 @@ multiplayer:
   buyTogether: Together megvásárlása
   cancelTogether: Csomag lemondása
   checkout: Waffo fizetés megnyitása
-  connectionTogetherWarning: Egy szobatag egy ideje nem tud kapcsolódni hozzád. Próbáld ki az XMCL Together szolgáltatást, hogy mindenki számára javuljon a kapcsolat a szobában. Csak a szobamesternek van szüksége Togetherre.
+  connectionTogetherWarning: Egy szobatag egy ideje nem tud kapcsolódni hozzád. Próbáld ki az Veloce Together szolgáltatást, hogy mindenki számára javuljon a kapcsolat a szobában. Csak a szobamesternek van szüksége Togetherre.
   masterPurchaseHint: Csak a szobamesternek van szüksége Together Home-ra, hogy mindenki számára javuljon a kapcsolat a szobában.
-  natTogetherWarning: Lehet, hogy az útválasztód nehezen tud kapcsolódni a szobamesterhez. Ha a kapcsolatok sikertelenek, próbáld ki az XMCL Togethert, hogy javuljon a kapcsolat közted és a barátaid között. A szobához csak a szobamesternek kell megvásárolnia a Togethert.
+  natTogetherWarning: Lehet, hogy az útválasztód nehezen tud kapcsolódni a szobamesterhez. Ha a kapcsolatok sikertelenek, próbáld ki az Veloce Togethert, hogy javuljon a kapcsolat közted és a barátaid között. A szobához csak a szobamesternek kell megvásárolnia a Togethert.
   togetherName: Minecraft Together
   trialDescription: Egy 7 napos próbaidőszak 1 GB relay-forgalommal.
   trialTitle: Kapcsolati próbaidőszak
@@ -1372,7 +1372,7 @@ multiplayer:
   month: hónap
   orderStatus: 'Waffo-rendelés: {status}'
   planDescription: Havonta 20 GB kezelt relay-forgalom, valamint AI-alapú hibaelhárítás a modcsomagodhoz.
-  waffoHint: A fizetések biztonságosan a Waffo Pancake-en keresztül zajlanak. Az XMCL soha nem kapja meg a kártyaszámodat.
+  waffoHint: A fizetések biztonságosan a Waffo Pancake-en keresztül zajlanak. Az Veloce soha nem kapja meg a kártyaszámodat.
   subscription:
     active: Aktív
     cancelled: Lemondva
@@ -1382,7 +1382,7 @@ multiplayer:
     available: Ingyenes próbaidőszak érhető el
     expired: A próbaidőszak felhasználva
     unavailable: A próbaidőszak nem érhető el
-  loginRequiredDescription: A P2P többjátékos mód az XMCL online szolgáltatásait használja. A folytatáshoz jelentkezzen be egy XMCL-fiókba.
+  loginRequiredDescription: A P2P többjátékos mód az Veloce online szolgáltatásait használja. A folytatáshoz jelentkezzen be egy Veloce-fiókba.
   loginRequiredTitle: Bejelentkezés a P2P többjátékos módhoz
   complete: Kész
   confirm: Megerősítés
@@ -1444,7 +1444,7 @@ multiplayer:
   joinCreatesMissingRoomHint: Ha a szoba nem létezik, te hozod létre és te leszel a gazdája.
   relayConnection: Relé
   relayAllowanceSummary: '{remaining} maradt a(z) {total} keretből ebben az időszakban'
-  relayServiceAvailable: XMCL Together relészolgáltatás elérhető
+  relayServiceAvailable: Veloce Together relészolgáltatás elérhető
   waitingForMaster: Várakozás a szobagazda újracsatlakozására
   togetherTagline: "Játssz Minecraftot barátokkal"
   p2pSettingsSubtitle: "WebRTC átvitel, relé és helyi porttovábbítás"
@@ -1491,7 +1491,7 @@ news:
   readMore: Bővebben
   sourceAll: Mind
   sourceMinecraft: Minecraft
-  sourceXmcl: XMCL Blog
+  sourceXmcl: Veloce Blog
 optifineVersion:
   disable: Optifine letiltása
   empty: Optifine nem támogatja a {version} verziót
@@ -1912,8 +1912,8 @@ server:
   version: A szerver verzióigénye
   versionHint: A Minecraft verzió a Pinghez
   worldPreserve: Célvilág megőrzése
-  targetTogether: "XMCL Together"
-  targetTogetherHint: "Kezelt felhőszerver az XMCL Together segítségével — telepítsd ennek a példánynak a modpackját, és csak futás közben fizess."
+  targetTogether: "Veloce Together"
+  targetTogetherHint: "Kezelt felhőszerver az Veloce Together segítségével — telepítsd ennek a példánynak a modpackját, és csak futás közben fizess."
 serverStatus:
   nohost: Nem található a kiszolgáló!
   ping: Pingelés...
@@ -1955,9 +1955,9 @@ agent:
   createDatapackItemPrompt: "Segíts készíteni egy adatcsomagot egyedi 3D tárggyal és barkácsrecepttel a világomhoz."
   createDatapackChipStructure: "Világépítmény"
   createDatapackStructurePrompt: "Segíts építmény-tervrajzot készíteni és természetesen generálódó adatcsomaggá csomagolni a világomhoz."
-  accessRequiredHint: Vásárolj XMCL előfizetést, vagy konfigurálj saját MI-szolgáltatót a beállításokban.
-  subscribeXmcl: XMCL előfizetés
-  notConfiguredHint: Állítson be egy API-kulcsot, modellt és OpenAI-kompatibilis végpontot a Beállítások → Általános → AI ügynök alatt. Használhat például OpenAI-t vagy Claude-kompatibilis átjárót.
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
+  subscribeXmcl: Configure AI provider
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
   abort: Generálás leállítása
   callingTool: '{name} meghívása…'
   confirmAccept: Folytatás
@@ -2005,7 +2005,7 @@ agent:
   passiveModDiagnosisSummary: '{checked} mod ellenőrizve · {incompatibilities} inkompatibilitás · {duplicates} duplikáció'
   passiveModDuplicate: 'Duplikált {mod}: {files}'
   passiveModInstalled: '{version} telepítve'
-  title: XMCL Asszisztens
+  title: Veloce Asszisztens
   statusDisabled: Letiltva — jelentkezz be vagy állíts be szolgáltatót
   reset: Új beszélgetés
   thinking: Gondolkodás…
@@ -2016,7 +2016,7 @@ agent:
   suggestion2: A modjaim összeomlanak — keresd meg az okát és mondd el, hogyan javítsam meg
   suggestion3: 'Modcsomag készítése: keress modokat egy adott funkcióhoz és telepítsd őket ide'
   toggleHint: a váltáshoz
-  aiBalanceInsufficient: "Nincs elegendő XMCL Together egyenleged további AI hibaelhárításhoz. Töltsd fel az egyenleged a Többjátékos → Számlázás menüben."
+  aiBalanceInsufficient: "Nincs elegendő Veloce Together egyenleged további AI hibaelhárításhoz. Töltsd fel az egyenleged a Többjátékos → Számlázás menüben."
 setting:
   aboutLauncherNotice: NEM HIVATALOS MINECRAFT TERMÉK. NEM HAGYTA JÓVÁ A MOJANG VAGY A MICROSOFT, ÉS NEM KAPCSOLÓDIK HOZZÁJUK.
   aiAgentApiKeyDescription: Állítson be OpenAI-kompatibilis szolgáltatót, például OpenAI-t vagy Claude-hoz használható átjárót. A kulcs helyileg, ezen az eszközön lesz tárolva.
@@ -2038,7 +2038,7 @@ setting:
   about: Körülbelül
   aboutBmclDescription: A BMCL API kényelmes letöltéseket biztosít a Kínai Kontinensen lévő felhasználók számára
   aboutContributors: 🧑‍💻 Közreműködők 🧑‍💻
-  aboutDenoDescription: Az XMCL a Deno Deploy egyszerű platformját használja kiszolgáló nélküli JavaScript alkalmazásokhoz
+  aboutDenoDescription: Az Veloce a Deno Deploy egyszerű platformját használja kiszolgáló nélküli JavaScript alkalmazásokhoz
   aboutLicense: MIT LICENSE
   aboutLicenseInfo: Ingyenes kódaláírás Windows alatt a SignPath.io által biztosított, SignPath Foundation által tanúsított
   aboutSponsors: 😇 Szponzorok 😇
@@ -2101,16 +2101,16 @@ setting:
   developerMode: Fejlesztői mód
   developerModeDescription: Fejlesztői mód a saját írt mod tesztelésére irányul
   apiEnvironment: API-környezet
-  apiEnvironmentDescription: 'Válaszd ki, melyik XMCL háttérkörnyezethez csatlakozzon az indító. A Staging elkülönített tesztszervereket és külön fiók-munkameneteket használ; az alkalmazáshoz újraindítás szükséges.'
+  apiEnvironmentDescription: 'Válaszd ki, melyik Veloce háttérkörnyezethez csatlakozzon az indító. A Staging elkülönített tesztszervereket és külön fiók-munkameneteket használ; az alkalmazáshoz újraindítás szükséges.'
   apiEnvironmentOverriddenDescription: Ebben a munkamenetben az XMCL_API_ENV környezeti változó vezérli.
   apiEnvironmentProduction: Éles (xmcl.app)
   apiEnvironmentStaging: 'Staging (*-staging.xmcl.app)'
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: Csatlakozva az XMCL Staging API-khoz (api/ai/signaling-staging.xmcl.app). Kattints a Beállítások megnyitásához.
-  apiEnvironmentRestartHint: Indítsd újra az XMCL-t az új API-környezet alkalmazásához.
+  apiEnvironmentStagingTooltip: Csatlakozva az Veloce Staging API-khoz (api/ai/signaling-staging.xmcl.app). Kattints a Beállítások megnyitásához.
+  apiEnvironmentRestartHint: Indítsd újra az Veloce-t az új API-környezet alkalmazásához.
   apiEnvironmentRestartNow: Újraindítás most
   disableTelemetry: Telemetria kikapcsolása
-  disableTelemetryDescription: Az XMCL összegyűjti a játékindítási és a felhasználói bejelentkezési eseményeket.
+  disableTelemetryDescription: Az Veloce összegyűjti a játékindítási és a felhasználói bejelentkezési eseményeket.
   enableDedicatedGPUOptimization: Dedikált GPU hozzárendelése
   enableDedicatedGPUOptimizationDescription: Ez az opció dedikált GPU-t rendel a Minecraft folyamathoz.
   enableDiscord: Discord státusz engedélyezése
@@ -2372,11 +2372,11 @@ setting:
   livePreview: Élő előnézet
   appImageUpdateMode: AppImage frissítéskezelés
   appImageExternalMode: Külső kezelő / kézi csere (alapértelmezett)
-  appImageSelfMode: XMCL által kezelt (én kezelem ezt az AppImage-et)
+  appImageSelfMode: Veloce által kezelt (én kezelem ezt az AppImage-et)
   appImageAutoDownload: Frissítések automatikus letöltése
   appImageAutoInstall: Letöltött frissítések telepítése kilépéskor
-  appImageExternalUpdateHint: Ha alkalmazáskezelővel telepítette, ott frissítse, és tartsa meg a külső módot. Ellenkező esetben maga cserélje le az AppImage fájlt a meglévő elérési útján. Külső módban az XMCL nem tölt le és nem telepít frissítéseket, és nem módosítja az alkalmazáskezelő bejegyzéseit vagy az asztali indítókat.
-  appImageSelfUpdateHint: Csak olyan AppImage esetén válassza az önálló kezelést, amelyet maga kezel, nem pedig egy alkalmazáskezelő. A beépített frissítésekhez az AppImage abszolút elérési útja szükséges, amelynek fájlneve nem tartalmaz verziószámot (például xmcl.AppImage). Ha a név verziószámot tartalmaz, például 0.73.0, zárja be az XMCL-t, nevezze át maga a fájlt, módosítsa az asztali indítóját erre az állandó elérési útra, majd indítsa újra az alkalmazást. Addig a frissítéseket kézzel kell elvégezni. Az XMCL nem nevezi át ön helyett a fájlokat. A mód megváltoztatása után keressen újra frissítéseket.
+  appImageExternalUpdateHint: Ha alkalmazáskezelővel telepítette, ott frissítse, és tartsa meg a külső módot. Ellenkező esetben maga cserélje le az AppImage fájlt a meglévő elérési útján. Külső módban az Veloce nem tölt le és nem telepít frissítéseket, és nem módosítja az alkalmazáskezelő bejegyzéseit vagy az asztali indítókat.
+  appImageSelfUpdateHint: Csak olyan AppImage esetén válassza az önálló kezelést, amelyet maga kezel, nem pedig egy alkalmazáskezelő. A beépített frissítésekhez az AppImage abszolút elérési útja szükséges, amelynek fájlneve nem tartalmaz verziószámot (például xmcl.AppImage). Ha a név verziószámot tartalmaz, például 0.73.0, zárja be az Veloce-t, nevezze át maga a fájlt, módosítsa az asztali indítóját erre az állandó elérési útra, majd indítsa újra az alkalmazást. Addig a frissítéseket kézzel kell elvégezni. Az Veloce nem nevezi át ön helyett a fájlokat. A mód megváltoztatása után keressen újra frissítéseket.
 settingLabel:
   global: Globális
   globalHint: Ez a beállítás követi a globális beállítást
@@ -2404,7 +2404,7 @@ setup:
   welcome:
     name: Welcome
     subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
-    title: Welcome to X Minecraft Launcher
+    title: Welcome to Veloce
   intent:
     multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
     profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
@@ -2413,7 +2413,7 @@ setup:
     focusLayout: Focus Layout
     livePreview: Live Preview
     storyTitle: Tailor your launcher
-    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    description: Choose how you mainly use Veloce. We will tailor your initial sidebar and home layout accordingly.
     items:
       builder:
         desc: Blueprints, shaders, resource packs and creative worlds
@@ -2487,7 +2487,7 @@ setup:
   dataRoot:
     change: Change
     compactLabel: Game data will be stored at {path}
-    description: Az adatgyökér nem egy közös .minecraft könyvtár. Mivel az XMCL adatok könyvtárszerkezet különbözik a vanilla könyvtárszerkezettől, nem javasoljuk, hogy a a közös .minecraft könyvtárat adatgyökérként használni.
+    description: Az adatgyökér nem egy közös .minecraft könyvtár. Mivel az Veloce adatok könyvtárszerkezet különbözik a vanilla könyvtárszerkezettől, nem javasoljuk, hogy a a közös .minecraft könyvtárat adatgyökérként használni.
     drives: Ajánlott helyek
     name: Adatmappa beállítása
   defaultLayoutDescription: Az alapértelmezett elrendezés a játék "példány" koncepcióját próbálja erősíteni. Úgy néz ki, mint az olyan alkalmazások, mint a Discord. Más játékindító alkalmazások, mint a Steam stb. is inspirálták.
@@ -2648,8 +2648,8 @@ theme:
   selectImage: Válassza a Kép lehetőséget
   selectMusic: Válassza a Zene lehetőséget
   selectVideo: Válassza a Videó lehetőséget
-  title: XMCL
-title: XMCL
+  title: Veloce
+title: Veloce
 transportType:
   host: Kiszolgáló jelölt
   prflx: Peer Reflexív jelölt
@@ -3017,7 +3017,7 @@ gamepad:
   steamAddedNotify: Az indító sikeresen hozzáadva a Steam könyvtárhoz! A megjelenítéshez indítsd újra a Steamet.
   steamAlreadyAddedNotify: Az indító már szerepel a Steam könyvtáradban.
   steamDeckTitle: Steam Deck észlelve
-  steamDeckDesc: Észleltük, hogy Steam Decken futtatod az alkalmazást. Szeretnéd hozzáadni az XMCL-t nem Steam játékként a Steam könyvtáradhoz a teljes Steam átfedés és vezérlőintegráció érdekében Játék módban?
+  steamDeckDesc: Észleltük, hogy Steam Decken futtatod az alkalmazást. Szeretnéd hozzáadni az Veloce-t nem Steam játékként a Steam könyvtáradhoz a teljes Steam átfedés és vezérlőintegráció érdekében Játék módban?
   steamDeckAddBtn: Hozzáadás a Steamhez ({btn})
   steamDeckCancelBtn: Mégse ({btn})
   disconnected: Vezérlő leválasztva
@@ -3206,15 +3206,15 @@ xmclAccount:
   accountSummary: Fiók
   confirmMerge: Fiókok egyesítésének megerősítése
   createdAt: 'Létrehozva: {date}'
-  description: A jelszavas vagy jelszó nélküli XMCL fiókod, amely független a Minecraft játékfiókoktól.
-  gameAccountsSeparate: A játékfiók törlése nem választja le az XMCL bejelentkezési módot.
+  description: A jelszavas vagy jelszó nélküli Veloce fiókod, amely független a Minecraft játékfiókoktól.
+  gameAccountsSeparate: A játékfiók törlése nem választja le az Veloce bejelentkezési módot.
   guest: Vendég
-  identityConflict: Ez a(z) {provider} bejelentkezési mód már egy másik XMCL fiókhoz tartozik. A fiókok soha nem egyesülnek automatikusan.
+  identityConflict: Ez a(z) {provider} bejelentkezési mód már egy másik Veloce fiókhoz tartozik. A fiókok soha nem egyesülnek automatikusan.
   linkAccountWith: 'Fiók összekapcsolása:'
   mergePreview: A megerősítés előtt tekintsd át az átvitelre kerülő elemeket.
-  mergeNeedsSession: Jelentkezz be abba az XMCL fiókba, amelyet meg szeretnél tartani az egyesítés előtt.
+  mergeNeedsSession: Jelentkezz be abba az Veloce fiókba, amelyet meg szeretnél tartani az egyesítés előtt.
   mergeQueued: A fiókok egyesítése folyamatban van.
-  requestFailed: Az XMCL fiókszolgáltatás nem tudta teljesíteni a kérést. A játékfiókod változatlan maradt.
+  requestFailed: Az Veloce fiókszolgáltatás nem tudta teljesíteni a kérést. A játékfiókod változatlan maradt.
   reviewMerge: Egyesítés áttekintése
   session: Munkamenet
   sessionActive: Aktív
@@ -3227,7 +3227,7 @@ xmclAccount:
     deletion_pending: Törlésre vár
     merged: Egyesítve
   expiresAt: 'Lejárat: {date}'
-  title: XMCL Fiók
+  title: Veloce Fiók
 minecraftFriends:
   accept: Elfogadás
   add: Barát hozzáadása
@@ -3370,10 +3370,10 @@ shareProfile:
   actionTooltip: 'Modpack-hivatkozás megosztása'
   title: 'Modpack-profil megosztása'
   loginRequiredTitle: 'Jelentkezz be a modpack megosztásához'
-  loginRequiredDescription: 'Jelentkezz be az XMCL-fiókoddal, hogy megosztható modpack-hivatkozást hozhass létre és frissíthess a barátaidnak.'
+  loginRequiredDescription: 'Jelentkezz be az Veloce-fiókoddal, hogy megosztható modpack-hivatkozást hozhass létre és frissíthess a barátaidnak.'
   scanningMods: 'Modok vizsgálata ebben a profilban...'
   whatWillBeUploadedTitle: 'Mi kerül feltöltésre'
-  uploadDestinationNotice: 'Egy könnyű, egyszerű szöveges JSON-profil kerül tárolásra az XMCL felhőben ({host}).'
+  uploadDestinationNotice: 'Egy könnyű, egyszerű szöveges JSON-profil kerül tárolásra az Veloce felhőben ({host}).'
   uploadIncludes: 'Tartalmazza: profil neve, Minecraft {mc} / modbetöltő verziók és {count} letölthető Modrinth / CurseForge modhivatkozás.'
   uploadExcludes: 'Nem tartalmazza: mentések, konfigurációs fájlok, erőforráscsomagok és csak helyi modok.'
   publicReadNotice: 'Bárki, aki rendelkezik a hivatkozással, bejelentkezés nélkül importálhatja és szinkronizálhatja a frissítéseket.'
@@ -3383,7 +3383,7 @@ shareProfile:
   revisionLabel: 'Verzió #{revision}'
   copyLink: 'Hivatkozás másolása'
   copied: 'Másolva'
-  friendPasteHint: 'Küldd el ezt a hivatkozást a barátodnak — ha kimásolja és átvált az XMCL-re (vagy beilleszti az XMCL-be), automatikusan megnyílik az importálás, és szinkronban marad.'
+  friendPasteHint: 'Küldd el ezt a hivatkozást a barátodnak — ha kimásolja és átvált az Veloce-re (vagy beilleszti az Veloce-be), automatikusan megnyílik az importálás, és szinkronban marad.'
   createLink: 'Megosztási hivatkozás létrehozása'
   updateLink: 'Hivatkozás frissítése'
   stopSharing: 'Megosztás leállítása'
@@ -3449,7 +3449,7 @@ dedicatedServer:
   address: "Szerver címe"
   lastSaved: "Utolsó világmentés: {size} · {time}"
   noSnapshotYet: "Az első indításkor új világ jön létre."
-  signInRequired: "Jelentkezz be XMCL-fiókoddal a dedikált szerverek kezeléséhez."
+  signInRequired: "Jelentkezz be Veloce-fiókoddal a dedikált szerverek kezeléséhez."
   unavailable: "A dedikált szerverek nincsenek engedélyezve ezen az API-környezeten."
   loadError: "Nem sikerült betölteni a dedikált szervereket."
   createError: "Nem sikerült létrehozni a dedikált szervert."
@@ -3512,9 +3512,9 @@ dedicatedServer:
   connectionAddressLabel: "Szervercím / IP"
   addressPendingHint: "Még nincs egyéni domain beállítva — indítás után megjelenik egy IP, vagy állíts be most fix domaint."
   directIpShort: "Közvetlen IP:"
-  signInTitle: "Bejelentkezés az XMCL Togetherbe"
+  signInTitle: "Bejelentkezés az Veloce Togetherbe"
   goToTogether: "Ugrás a Togetherhez"
-  deployInstanceTitle: "Példány telepítése az XMCL Together szolgáltatásba"
+  deployInstanceTitle: "Példány telepítése az Veloce Together szolgáltatásba"
   deployInstanceDescription: "Válassz csomagot dedikált felhőszerver létrehozásához és a példány modcsomagjának közvetlen telepítéséhez."
   linkExistingServer: "Vagy csatolj egy meglévő, hozzá nem rendelt szervert:"
   linkExistingServerAction: "Szerver csatolása"
@@ -3663,10 +3663,10 @@ dedicatedServer:
   gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
   pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
   advancedBadge: "Advanced"
-  localNudgeTitle: "Local server ready? Move it to XMCL Together in one click"
+  localNudgeTitle: "Local server ready? Move it to Veloce Together in one click"
   localNudgeDescription: "Bring your selected server mods, configs, and world straight to the cloud—pay only while playing, no port forwarding needed."
   localNudgeDescriptionWithAssets: "Ready to migrate: {assets}. Keep your exact setup in the cloud—pay only while playing, no port forwarding needed."
-  localNudgeAction: "Move to XMCL Together"
+  localNudgeAction: "Move to Veloce Together"
   migrationModsShort: "{count} server mods"
   migrationConfigsShort: "{count} config files"
   migrationLocalWorldShort: "Local server world"
