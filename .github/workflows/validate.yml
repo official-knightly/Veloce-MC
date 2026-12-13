@@ -9,7 +9,9 @@ on:
       - 'xmcl-runtime/**'
       - 'xmcl-runtime-api/**'
       - 'xmcl-keystone-ui/**'
+      - 'xmcl-keystone-ui/locales/**'
       - 'xmcl-electron-app/**'
+      - '.github/workflows/validate.yml'
   pull_request:
 
 jobs:
