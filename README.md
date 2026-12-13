@@ -18,19 +18,6 @@
     <img src="https://img.shields.io/flathub/v/app.Veloce.voxelum?logo=flathub&label=Flathub" alt="Flathub">
   </a>
 </p>
-
-<p align="center">
-  <a href="https://discord.gg/W5XVwYY7GQ">
-    <img src="https://img.shields.io/discord/405213567118213121?logo=discord&logoColor=white&label=Discord&color=5865F2" alt="Discord">
-  </a>
-  <a href="https://www.reddit.com/r/Veloce/">
-    <img src="https://img.shields.io/badge/Reddit-r%2FVeloce-FF4500?logo=reddit&logoColor=white" alt="Reddit">
-  </a>
-  <a href="https://kook.top/gqjSHh">
-    <img src="https://img.shields.io/endpoint?url=https://api.Veloce.app/kook-badge" alt="Kook">
-  </a>
-</p>
-
 <p align="center">
   <a href="https://afdian.com/@ci010">
     <img src="https://img.shields.io/endpoint?url=https://api.Veloce.app/afdian-badge" alt="afdian">
