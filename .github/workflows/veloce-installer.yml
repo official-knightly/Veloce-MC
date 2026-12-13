@@ -5,10 +5,7 @@ on:
     branches:
       - master
     paths:
-      - "xmcl-electron-app/**"
-      - "xmcl-keystone-ui/**"
-      - "package.json"
-      - "pnpm-lock.yaml"
+      - "xmcl-electron-app/package.json"
       - ".github/workflows/veloce-installer.yml"
   workflow_dispatch:
 
@@ -24,13 +21,13 @@ jobs:
         include:
           - platform: Windows
             os: windows-latest
-            output: "*.exe"
+            expected: exe
           - platform: macOS
             os: macos-latest
-            output: "*.dmg"
+            expected: dmg
           - platform: Linux
             os: ubuntu-22.04
-            output: "*.deb,*.rpm,*.AppImage,*.pacman"
+            expected: linux-packages
     runs-on: ${{ matrix.os }}
     steps:
       - name: Checkout
@@ -60,84 +57,64 @@ jobs:
       - name: Build launcher UI
         run: pnpm --prefix=xmcl-keystone-ui build
 
-      - name: Build platform installer
+      - name: Build and publish updater metadata
         run: pnpm --prefix=xmcl-electron-app build
         env:
           RELEASE: "true"
+          VELOCE_PUBLISH_UPDATES: "true"
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NODE_ENV: production
           NODE_OPTIONS: --max-old-space-size=8192
 
       - name: Verify installer output
         shell: bash
         run: |
-          shopt -s nullglob
-          files=(xmcl-electron-app/build/output/*)
-          found=0
-          for file in "${files[@]}"; do
-            case "$RUNNER_OS:$file" in
-              Windows:*.[eE][xX][eE]) found=1 ;;
-              macOS:*.[dD][mM][gG]) found=1 ;;
-              Linux:*.deb|Linux:*.rpm|Linux:*.AppImage|Linux:*.pacman) found=1 ;;
-            esac
-          done
-          if [ "$found" -eq 0 ]; then
-            echo "No expected Veloce installer was produced for $RUNNER_OS."
-            ls -lah xmcl-electron-app/build/output || true
-            exit 1
-          fi
-          ls -lah xmcl-electron-app/build/output
-
-      - name: Upload platform installers
-        uses: actions/upload-artifact@v4
-        with:
-          name: veloce-${{ matrix.platform }}-installers
-          path: |
-            xmcl-electron-app/build/output/*.exe
-            xmcl-electron-app/build/output/*.dmg
-            xmcl-electron-app/build/output/*.deb
-            xmcl-electron-app/build/output/*.rpm
-            xmcl-electron-app/build/output/*.AppImage
-            xmcl-electron-app/build/output/*.pacman
-          if-no-files-found: error
-          retention-days: 7
+          output="xmcl-electron-app/build/output"
+          test -d "$output"
+          case "${{ matrix.expected }}" in
+            exe)
+              find "$output" -maxdepth 1 -type f -name '*.exe' -print -quit | grep -q .
+              ;;
+            dmg)
+              find "$output" -maxdepth 1 -type f -name '*.dmg' -print -quit | grep -q .
+              ;;
+            linux-packages)
+              for extension in deb rpm AppImage pacman; do
+                find "$output" -maxdepth 1 -type f -name "*.$extension" -print -quit | grep -q . || {
+                  echo "Missing Linux installer: .$extension"
+                  exit 1
+                }
+              done
+              ;;
+          esac
+          ls -lah "$output"
 
   release:
-    name: Publish Veloce installers
+    name: Publish Veloce release
     needs: build
     runs-on: ubuntu-latest
     steps:
-      - name: Download all platform installers
-        uses: actions/download-artifact@v4
-        with:
-          pattern: veloce-*-installers
-          path: release-assets
-          merge-multiple: true
+      - name: Checkout
+        uses: actions/checkout@v5
 
-      - name: Verify release assets
+      - name: Read Veloce version
+        id: version
         run: |
-          find release-assets -type f -maxdepth 2 -print
-          test -n "$(find release-assets -type f \\( -name '*.exe' -o -name '*.dmg' -o -name '*.deb' -o -name '*.rpm' -o -name '*.AppImage' -o -name '*.pacman' \\) -print -quit)"
+          version="$(node -p "require('./xmcl-electron-app/package.json').version")"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
 
-      - name: Publish Veloce release
+      - name: Publish release and expose update assets
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: veloce-build-${{ github.run_number }}
-          name: Veloce Installers #${{ github.run_number }}
+          tag_name: v${{ steps.version.outputs.version }}
+          name: Veloce ${{ steps.version.outputs.version }}
           body: |
-            Veloce installers built from the master branch.
+            Veloce release built from the master branch.
 
-            - Windows: .exe
-            - macOS: .dmg (Intel and Apple Silicon)
-            - Linux: .deb, .rpm, .AppImage and .pacman
+            Windows NSIS and supported Linux packages use the built-in updater.
+            macOS updates are checked in-app and installed from the DMG.
 
-            Only platform installer packages are attached; no ZIP build packages are uploaded.
+            Download the installer for your operating system from the assets below.
+            ZIP archives are not published.
           draft: false
           prerelease: false
-          files: |
-            release-assets/*.exe
-            release-assets/*.dmg
-            release-assets/*.deb
-            release-assets/*.rpm
-            release-assets/*.AppImage
-            release-assets/*.pacman
-          fail_on_unmatched_files: true
