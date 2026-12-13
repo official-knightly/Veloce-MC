@@ -4,22 +4,16 @@ import {
   AgentServiceKey,
   type AgentProviderApi,
   type AgentService,
-  type XmclAccountService,
-  BUILTIN_AGENT_ENDPOINT,
-  BUILTIN_AGENT_MODEL,
   DEFAULT_AGENT_API,
-  XmclAccountServiceKey,
 } from '@xmcl/runtime-api'
 import { useService } from '../service'
-import { hasActiveXmclSubscription } from './access'
 
-export function createAgentSettings(service: AgentService, xmclAccountService: XmclAccountService) {
+export function createAgentSettings(service: AgentService) {
   const apiKey = ref('')
   const endpoint = ref('')
   const model = ref('')
   const api = ref<AgentProviderApi>(DEFAULT_AGENT_API)
   const providerConfigured = ref(false)
-  const subscriptionActive = ref(false)
   const resolvedMode = ref<'builtin' | 'custom' | 'unconfigured'>('unconfigured')
   const mode = computed(() => resolvedMode.value)
   const loaded = ref(false)
@@ -45,9 +39,6 @@ export function createAgentSettings(service: AgentService, xmclAccountService: X
     checkingAccess.value = true
     try {
       const settings = await service.getProviderSettings()
-      const active = settings.mode === 'builtin' && settings.configured
-        ? hasActiveXmclSubscription(await xmclAccountService.getTogetherOverview())
-        : false
       if (token === revision) {
         if (!saveTimer) {
           syncingFromBackend = true
@@ -63,7 +54,6 @@ export function createAgentSettings(service: AgentService, xmclAccountService: X
           && settings.model.trim() === model.value.trim()) {
           providerConfigured.value = settings.configured
           resolvedMode.value = settings.mode
-          subscriptionActive.value = active
         }
       }
     } finally {
@@ -80,15 +70,6 @@ export function createAgentSettings(service: AgentService, xmclAccountService: X
       api.value = settings.api ?? DEFAULT_AGENT_API
       providerConfigured.value = settings.configured
       resolvedMode.value = settings.mode
-      if (settings.mode === 'builtin' && settings.configured) {
-        try {
-          subscriptionActive.value = hasActiveXmclSubscription(
-            await xmclAccountService.getTogetherOverview(),
-          )
-        } catch (cause) {
-          error.value = cause instanceof Error ? cause.message : String(cause)
-        }
-      }
       loaded.value = true
     } finally {
       accessCheckCount -= 1
@@ -197,13 +178,12 @@ export function createAgentSettings(service: AgentService, xmclAccountService: X
     await setApiKey('')
   }
 
-  const resolvedEndpoint = computed(() => endpoint.value.trim() || BUILTIN_AGENT_ENDPOINT)
-  const resolvedModel = computed(() => model.value.trim() || BUILTIN_AGENT_MODEL)
+  const resolvedEndpoint = computed(() => endpoint.value.trim())
+  const resolvedModel = computed(() => model.value.trim())
   const resolvedApi = computed<AgentProviderApi>(() => (mode.value === 'builtin' ? DEFAULT_AGENT_API : (api.value || DEFAULT_AGENT_API)))
   const configured = computed(() => {
     if (!loaded.value && checkingAccess.value) return false
-    if (mode.value !== 'builtin') return providerConfigured.value
-    return providerConfigured.value && subscriptionActive.value
+    return providerConfigured.value
   })
 
   return {
@@ -229,5 +209,4 @@ export function createAgentSettings(service: AgentService, xmclAccountService: X
 
 export const useAgentSettings = createSharedComposable(() => createAgentSettings(
   useService(AgentServiceKey),
-  useService(XmclAccountServiceKey),
 ))
