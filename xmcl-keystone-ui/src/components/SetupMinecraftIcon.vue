@@ -132,7 +132,7 @@
 <script lang="ts" setup>
 import craftingtableImg from '@/assets/craftingtable.webp'
 import forgeImg from '@/assets/forge.webp'
-import logoImg from '@/assets/logo.webp'
+import logoImg from '../../../logo.png'
 import minecraftImg from '@/assets/minecraft.webp'
 import prismImg from '@/assets/prism.png'
 
