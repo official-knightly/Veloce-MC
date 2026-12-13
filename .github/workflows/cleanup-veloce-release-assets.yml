@@ -13,10 +13,10 @@ permissions:
 
 jobs:
   cleanup:
-    name: Remove redundant release files
+    name: Keep only main Veloce installers
     runs-on: ubuntu-latest
     steps:
-      - name: Keep installers and updater-required files
+      - name: Remove alternate installers and redundant checksums
         uses: actions/github-script@v8
         with:
           script: |
@@ -31,19 +31,32 @@ jobs:
               throw new Error(`Refusing to clean draft release ${tag}`)
             }
 
-            // Keep all real packages (.exe, .dmg, AppImage, .deb, .rpm,
-            // .pacman, .tar.xz), electron-updater metadata and blockmaps,
-            // app-*.asar + gzip fallbacks, app-*.asar.sha256 and manifest.json.
-            // Only installer checksum sidecars and the builder debug report
-            // are redundant for the current launcher download/update flows.
-            const redundant = release.assets.filter(({ name }) =>
-              name === 'builder-debug.yml' ||
-              (name.startsWith('Veloce-0.76.2-') && name.endsWith('.sha256'))
-            )
+            // Keep one easy-to-find installer per desktop platform, with both
+            // macOS CPU architectures supported:
+            // - Windows x64: NSIS installer
+            // - macOS x64 + arm64: DMG installers
+            // - Linux x64: AppImage
+            const keepPackages = new Set([
+              'Veloce-0.76.2-win32-x64.exe',
+              'Veloce-0.76.2-x64.dmg',
+              'Veloce-0.76.2-arm64.dmg',
+              'Veloce-0.76.2-linux-x86_64.AppImage',
+            ])
+
+            // Keep all app.asar payloads, their gzip/checksum companions,
+            // latest*.yml feeds, manifest.json, and retained installer
+            // blockmaps. These support existing clients and updates.
+            const packagePattern = /^Veloce-0\\.76\\.2-.*\\.(?:exe|dmg|AppImage|deb|rpm|pacman|tar\\.xz)(?:\\.sha256)?$/i
+            const redundant = release.assets.filter(({ name }) => {
+              if (name === 'builder-debug.yml') return true
+              if (!packagePattern.test(name)) return false
+              if (name.endsWith('.sha256')) return true
+              return !keepPackages.has(name)
+            })
 
             core.info(`Found ${release.assets.length} release assets.`)
-            core.info(`Keeping ${release.assets.length - redundant.length} installer and updater assets.`)
-            core.info(`Removing ${redundant.length} redundant files.`)
+            core.info(`Keeping main installers: ${[...keepPackages].join(', ')}`)
+            core.info(`Removing ${redundant.length} alternate installer/checksum assets.`)
 
             for (const asset of redundant) {
               await github.rest.repos.deleteReleaseAsset({
@@ -54,4 +67,4 @@ jobs:
               core.info(`Deleted ${asset.name}`)
             }
 
-            core.info('Release cleanup complete.')
+            core.info('Main-installer cleanup complete.')
