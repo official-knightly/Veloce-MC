@@ -67,13 +67,13 @@ agent:
   createDatapackItemPrompt: "আমার ওয়ার্ল্ডের জন্য কাস্টম 3D মডেলের আইটেম ও ক্রাফটিং রেসিপিসহ একটি ডেটাপ্যাক তৈরি করুন।"
   createDatapackChipStructure: "ওয়ার্ল্ডজেন স্থাপনা"
   createDatapackStructurePrompt: "একটি স্থাপনার ব্লুপ্রিন্ট তৈরি করে আমার ওয়ার্ল্ডে প্রাকৃতিকভাবে জেনারেট হওয়া ডেটাপ্যাক হিসেবে প্যাকেজ করুন।"
-  accessRequiredHint: বিল্ট-ইন এজেন্ট ব্যবহার করতে XMCL-এ সাবস্ক্রাইব করুন, অথবা সেটিংসে নিজের AI প্রদানকারী কনফিগার করুন।
-  subscribeXmcl: XMCL-এ সাবস্ক্রাইব করুন
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
+  subscribeXmcl: Configure AI provider
   callingTool: '{name}-কে কল করা হচ্ছে…'
   disabledPlaceholder: এজেন্ট নিষ্ক্রিয়
   emptyHint: এজেন্টকে আপনার ইনস্ট্যান্স পরীক্ষা করতে, মড চালু/বন্ধ করতে, লগ পড়তে অথবা ক্র্যাশ নির্ণয় করতে বলুন।
   inputPlaceholder: এজেন্টকে জিজ্ঞাসা করুন… (পাঠাতে Enter, নতুন লাইনের জন্য Shift+Enter চাপুন)
-  notConfiguredHint: সেটিংস → সাধারণ → এআই এজেন্ট-এ একটি API কী, মডেল এবং OpenAI-সামঞ্জস্যপূর্ণ এন্ডপয়েন্ট সেট করুন। উদাহরণস্বরূপ, OpenAI বা Claude-সামঞ্জস্যপূর্ণ গেটওয়ে ব্যবহার করুন।
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
   notConfiguredTitle: এজেন্ট কনফিগার করা হয়নি
   openSettings: সেটিংস খুলুন
   reset: কথোপকথন রিসেট করুন
@@ -85,7 +85,7 @@ agent:
   suggestion2: আমার মডগুলো ক্র্যাশ করছে — কারণটি খুঁজুন এবং কীভাবে এটি ঠিক করা যায় তা আমাকে বলুন
   suggestion3: 'একটি মডপ্যাক তৈরি করুন: আমার পছন্দের ফিচারের জন্য মড খুঁজুন এবং সেগুলো এই ইনস্ট্যান্সে ইনস্টল করুন'
   thinking: ভাবছে…
-  title: XMCL এজেন্ট
+  title: Veloce এজেন্ট
   toggleHint: টগল করার জন্য
   abort: উৎপাদন বন্ধ করুন
   confirmAccept: চালিয়ে যান
@@ -128,7 +128,7 @@ agent:
   preview3dGui: "GUI"
   preview3dThirdPerson: "৩য় ব্যক্তি"
   preview3dFirstPerson: "১ম ব্যক্তি"
-  aiBalanceInsufficient: "অতিরিক্ত AI সমস্যা সমাধানের জন্য আপনার XMCL Together ব্যালেন্স পর্যাপ্ত নয়। মাল্টিপ্লেয়ার → বিলিং থেকে ব্যালেন্স যোগ করুন।"
+  aiBalanceInsufficient: "অতিরিক্ত AI সমস্যা সমাধানের জন্য আপনার Veloce Together ব্যালেন্স পর্যাপ্ত নয়। মাল্টিপ্লেয়ার → বিলিং থেকে ব্যালেন্স যোগ করুন।"
 ago:
   day: '{duration} দিন আগে | {duration} দিন আগে'
   hour: '{duration} ঘণ্টা আগে | {duration} ঘণ্টা আগে'
@@ -194,9 +194,9 @@ backup:
   noInstancesFound: No instances found in launcher.
   excludeLibrariesNotice: Core library files, Minecraft assets, and temporary caches are excluded automatically to keep the archive compact. They will be downloaded automatically when launched.
   create: ব্যাকআপ তৈরি করুন
-  createTitle: Create XMCL Backup Archive
-  saveDialogTitle: Save XMCL Backup Archive
-  fileFilterName: XMCL Backup Archive (*.xmclbackup, *.zip)
+  createTitle: Create Veloce Backup Archive
+  saveDialogTitle: Save Veloce Backup Archive
+  fileFilterName: Veloce Backup Archive (*.xmclbackup, *.zip)
   createError: Failed to create backup
   loadManifestError: Failed to read backup archive
   restore: পুনরুদ্ধার করুন
@@ -235,9 +235,9 @@ backup:
   stageLabel: 'Stage: {stage}'
   searchInstancesPlaceholder: Search instances by name or version...
   selectBackupFilePrompt: Select a backup archive to restore
-  selectBackupFileDescription: Choose a .xmclbackup or .zip file containing your saved XMCL data and instances.
+  selectBackupFileDescription: Choose a .xmclbackup or .zip file containing your saved Veloce data and instances.
   selectFile: Choose File
-  selectBackupFileTitle: Open XMCL Backup Archive
+  selectBackupFileTitle: Open Veloce Backup Archive
   createdOn: Created on {date}
   changeFile: Change File
   dataToRestore: Data to Restore
@@ -571,7 +571,7 @@ feedback:
   qqDescription: 'মতামত জানাতে QQ গ্রুপে প্রবেশ করুন এবং লেখকদের সাথে সরাসরি কথা বলুন। গ্রুপ নম্বর: {number}'
   qqEnterGroup: যোগ দিন
   reddit: Reddit
-  redditDescription: r/XMCL সাবরেডিট কমিউনিটিতে যোগ দিন
+  redditDescription: r/Veloce সাবরেডিট কমিউনিটিতে যোগ দিন
 fileDetail:
   fileSize: ফাইলের আকার
   filesize: ফাইলের আকার
@@ -600,7 +600,7 @@ importModpack:
   selectVersionDescription: 'ইনস্টল করার জন্য {name}-এর সংস্করণ বেছে নিন:'
   pmcProtected: Planet Minecraft সাইটটি Cloudflare দ্বারা সুরক্ষিত। পৃষ্ঠা থেকে সরাসরি ডাউনলোড লিঙ্ক বা মিরর লিঙ্ক কপি করুন।
   netdiskTitle: ক্লাউড ড্রাইভ থেকে ডাউনলোড
-  netdiskDescription: মডপ্যাকের এই সংস্করণটি একটি বাহ্যিক ক্লাউড ড্রাইভে রাখা আছে। ব্রাউজারে ডাউনলোড পৃষ্ঠা খুলতে নিচে ক্লিক করুন, তারপর ডাউনলোড করা .zip বা .mrpack ফাইলটি টেনে XMCL-এ ছেড়ে দিন।
+  netdiskDescription: মডপ্যাকের এই সংস্করণটি একটি বাহ্যিক ক্লাউড ড্রাইভে রাখা আছে। ব্রাউজারে ডাউনলোড পৃষ্ঠা খুলতে নিচে ক্লিক করুন, তারপর ডাউনলোড করা .zip বা .mrpack ফাইলটি টেনে Veloce-এ ছেড়ে দিন।
   openNetdisk: ক্লাউড ড্রাইভ খুলুন
   netdiskOpened: ক্লাউড ড্রাইভের লিঙ্ক ব্রাউজারে খোলা হয়েছে এবং ক্লিপবোর্ডে কপি করা হয়েছে।
   noReleasesFound: এই রিপোজিটরিতে .mrpack বা .zip মডপ্যাক রিলিজ পাওয়া যায়নি।
@@ -784,7 +784,7 @@ instances:
   addModrinthDescription: বিদ্যমান Modrinth ইন্সট্যান্স ইম্পোর্ট করুন। আপনাকে Modrinth রুট ডেটা ফোল্ডারটি নির্বাচন করতে হবে।
   addPrismDescription: বিদ্যমান PrismLauncher ইন্সট্যান্স ইম্পোর্ট করুন।
   addVanilla: ভ্যানিলা-সদৃশ Minecraft থেকে তৈরি করুন
-  addVanillaDescription: সাধারণ .minecraft ফোল্ডার থেকে ইম্পোর্ট করুন। এটি আসল গেম প্রোফাইলটিকে XMCL-এ অনুলিপি (duplicate) করবে।
+  addVanillaDescription: সাধারণ .minecraft ফোল্ডার থেকে ইম্পোর্ট করুন। এটি আসল গেম প্রোফাইলটিকে Veloce-এ অনুলিপি (duplicate) করবে।
   edition: সংস্করণ
   editionJava: জাভা সংস্করণ
   editionBedrock: বেডরক সংস্করণ
@@ -812,7 +812,7 @@ java:
   importedJavaHint: ফাইল থেকে ম্যানুয়ালি ইম্পোর্ট করা হয়েছে
   importFromFile: ফাইল থেকে জাভা ইম্পোর্ট করুন
   internalJava: অভ্যন্তরীণ জাভা
-  internalJavaHint: XMCL দিয়ে ইনস্টল করা হয়েছে
+  internalJavaHint: Veloce দিয়ে ইনস্টল করা হয়েছে
   invalid: অবৈধ জাভা অবস্থান
   location: জাভা অবস্থান
   locationHint: কোনো জাভা নির্বাচিত হয়নি — সিস্টেম ডিফল্ট ব্যবহার করা হচ্ছে
@@ -872,9 +872,9 @@ launchBlocked:
     title: গেম প্রসেস শুরু করতে ব্যর্থ
   unexpectedText: এটি অপ্রত্যাশিত। সমস্যাটি প্রশমিত করতে আপনি লঞ্চারটি পুনরায় চালু করতে পারেন। যদি এই সমস্যাটি আবার ঘটে তবে অনুগ্রহ করে লেখকের সাথে যোগাযোগ করুন।
   launchLinuxDisplayUnavailable:
-    environmentMissing: XMCL আপনার ডেস্কটপ সেশন থেকে X11 ডিসপ্লে তথ্য পুনরুদ্ধার করতে পারেনি। বর্তমান ডেস্কটপ সেশনের একটি টার্মিনাল থেকে XMCL পুনরায় চালু করুন, অথবা সাইন আউট করে আবার সাইন ইন করুন।
-    noGraphicalSession: XMCL কোনো গ্রাফিকাল ডেস্কটপ সেশনে চলছে না। Minecraft চালু করার আগে আপনার ডেস্কটপ সেশন থেকে XMCL চালু করুন।
-    sandboxDenied: অ্যাপ্লিকেশন স্যান্ডবক্স X11 অ্যাক্সেস করতে পারছে না। আপনার Flatpak অনুমতিতে XMCL-কে X11 সকেটের অ্যাক্সেস দিন, তারপর XMCL পুনরায় চালু করুন।
+    environmentMissing: Veloce আপনার ডেস্কটপ সেশন থেকে X11 ডিসপ্লে তথ্য পুনরুদ্ধার করতে পারেনি। বর্তমান ডেস্কটপ সেশনের একটি টার্মিনাল থেকে Veloce পুনরায় চালু করুন, অথবা সাইন আউট করে আবার সাইন ইন করুন।
+    noGraphicalSession: Veloce কোনো গ্রাফিকাল ডেস্কটপ সেশনে চলছে না। Minecraft চালু করার আগে আপনার ডেস্কটপ সেশন থেকে Veloce চালু করুন।
+    sandboxDenied: অ্যাপ্লিকেশন স্যান্ডবক্স X11 অ্যাক্সেস করতে পারছে না। আপনার Flatpak অনুমতিতে Veloce-কে X11 সকেটের অ্যাক্সেস দিন, তারপর Veloce পুনরায় চালু করুন।
     title: X11 ডিসপ্লে অনুপলব্ধ
     xwaylandMissing: এই Wayland সেশনে Minecraft-এর জন্য XWayland প্রয়োজন। আপনার Linux ডিস্ট্রিবিউশন দ্বারা প্রদত্ত XWayland প্যাকেজটি ইনস্টল করুন, তারপর সাইন আউট করে আবার সাইন ইন করুন।
     xwaylandNotRunning: XWayland ইনস্টল করা আছে কিন্তু কোনো X11 ডিসপ্লে চলছে না। আপনার কম্পোজিটর কনফিগারেশনে XWayland সক্ষম করুন, তারপর সাইন আউট করে আবার সাইন ইন করুন।
@@ -1439,7 +1439,7 @@ multiplayer:
   openConsumerPortal: কনজিউমার পোর্টাল খুলুন
   refundHint: রিফান্ড প্রয়োজন? আপনার অর্ডার ও সাবস্ক্রিপশন পরিচালনা করতে Waffo কনজিউমার পোর্টালে যান।
   togetherSupportHint: মাল্টিপ্লেয়ার কাজ না করলে Discord-এ যোগ দিয়ে ডেভেলপমেন্ট টিমের সঙ্গে যোগাযোগ করুন। আমরা সমস্যা সমাধানে সাহায্য করব।
-  autoShareAmbiguous: একাধিক গেম চলছে। XMCL যাতে শেয়ার করতে পারে, ল্যান ওয়ার্ল্ড হোস্ট করা ইনস্ট্যান্সটি নির্বাচন করুন।
+  autoShareAmbiguous: একাধিক গেম চলছে। Veloce যাতে শেয়ার করতে পারে, ল্যান ওয়ার্ল্ড হোস্ট করা ইনস্ট্যান্সটি নির্বাচন করুন।
   editSharingScope: শেয়ারের পরিধি সম্পাদনা করুন
   gameAvailable: ল্যান গেম উপলভ্য
   joinGame: গেমে যোগ দিন
@@ -1449,7 +1449,7 @@ multiplayer:
   updateSharedInstanceTitle: শেয়ার করা ইনস্ট্যান্স আপডেট করবেন?
   addFunds: অর্থ যোগ করুন
   availableBalance: উপলভ্য ব্যালেন্স
-  balanceHint: XMCL Together পরিষেবার জন্য উপলভ্য
+  balanceHint: Veloce Together পরিষেবার জন্য উপলভ্য
   billing: বিলিং
   billingDescription: রিলে অ্যাক্সেস, আপনার Together Home প্ল্যান এবং পেমেন্ট পরিচালনা করুন।
   billingError: Together-এর বিলিং লোড করা যায়নি। কিছুক্ষণ পর আবার চেষ্টা করুন।
@@ -1457,9 +1457,9 @@ multiplayer:
   buyTogether: Together কিনুন
   cancelTogether: প্ল্যান বাতিল করুন
   checkout: Waffo চেকআউট খুলুন
-  connectionTogetherWarning: একজন রুম সদস্য কিছুক্ষণ ধরে আপনার সঙ্গে সংযোগ করতে পারছেন না। রুমের সবার সংযোগ উন্নত করতে XMCL Together ব্যবহার করে দেখুন। শুধু রুম মাস্টারের Together প্রয়োজন।
+  connectionTogetherWarning: একজন রুম সদস্য কিছুক্ষণ ধরে আপনার সঙ্গে সংযোগ করতে পারছেন না। রুমের সবার সংযোগ উন্নত করতে Veloce Together ব্যবহার করে দেখুন। শুধু রুম মাস্টারের Together প্রয়োজন।
   masterPurchaseHint: রুমের সবার সংযোগ উন্নত করতে শুধু রুম মাস্টারের Together Home প্রয়োজন।
-  natTogetherWarning: আপনার রাউটারের রুম মাস্টারের সঙ্গে সংযোগ করতে সমস্যা হতে পারে। সংযোগ ব্যর্থ হলে, আপনার বন্ধুদের সঙ্গে সংযোগ উন্নত করতে XMCL Together ব্যবহার করে দেখুন। রুমের জন্য শুধু রুম মাস্টারকেই Together কিনতে হবে।
+  natTogetherWarning: আপনার রাউটারের রুম মাস্টারের সঙ্গে সংযোগ করতে সমস্যা হতে পারে। সংযোগ ব্যর্থ হলে, আপনার বন্ধুদের সঙ্গে সংযোগ উন্নত করতে Veloce Together ব্যবহার করে দেখুন। রুমের জন্য শুধু রুম মাস্টারকেই Together কিনতে হবে।
   togetherName: Minecraft Together
   trialDescription: 1 GB রিলে ট্র্যাফিকসহ 7 দিনের একটি ট্রায়াল।
   trialTitle: সংযোগ ট্রায়াল
@@ -1467,7 +1467,7 @@ multiplayer:
   month: মাস
   orderStatus: 'Waffo অর্ডার: {status}'
   planDescription: প্রতি মাসে 20 GB পরিচালিত রিলে ট্র্যাফিক, সঙ্গে আপনার মডপ্যাকের সমস্যা সমাধানে AI সহায়তা।
-  waffoHint: Waffo Pancake-এ পেমেন্ট নিরাপদে সম্পন্ন হয়। XMCL কখনও আপনার কার্ড নম্বর পায় না।
+  waffoHint: Waffo Pancake-এ পেমেন্ট নিরাপদে সম্পন্ন হয়। Veloce কখনও আপনার কার্ড নম্বর পায় না।
   subscription:
     active: সক্রিয়
     cancelled: বাতিল করা হয়েছে
@@ -1477,7 +1477,7 @@ multiplayer:
     available: বিনামূল্যের ট্রায়াল উপলভ্য
     expired: ট্রায়াল ব্যবহার করা হয়েছে
     unavailable: ট্রায়াল উপলভ্য নয়
-  loginRequiredDescription: P2P মাল্টিপ্লেয়ার XMCL অনলাইন পরিষেবা ব্যবহার করে। চালিয়ে যেতে একটি XMCL অ্যাকাউন্টে সাইন ইন করুন।
+  loginRequiredDescription: P2P মাল্টিপ্লেয়ার Veloce অনলাইন পরিষেবা ব্যবহার করে। চালিয়ে যেতে একটি Veloce অ্যাকাউন্টে সাইন ইন করুন।
   loginRequiredTitle: P2P মাল্টিপ্লেয়ারের জন্য সাইন ইন করুন
   complete: সম্পন্ন
   confirm: নিশ্চিত করুন
@@ -1537,7 +1537,7 @@ multiplayer:
   joinCreatesMissingRoomHint: যদি এই রুমটির অস্তিত্ব না থাকে, আপনি এটি তৈরি করবেন এবং এর মাস্টার হবেন।
   relayConnection: রিলে
   relayAllowanceSummary: এই মেয়াদে {total} এর মধ্যে {remaining} অবশিষ্ট
-  relayServiceAvailable: XMCL Together রিলে পরিষেবা উপলব্ধ
+  relayServiceAvailable: Veloce Together রিলে পরিষেবা উপলব্ধ
   waitingForMaster: রুম মাস্টার পুনরায় সংযুক্ত হওয়ার জন্য অপেক্ষা করা হচ্ছে
   togetherTagline: "বন্ধুদের সাথে Minecraft খেলুন"
   p2pSettingsSubtitle: "WebRTC ট্রান্সপোর্ট, রিলে এবং লোকাল পোর্ট ফরওয়ার্ডিং"
@@ -1584,7 +1584,7 @@ news:
   readMore: আরও পড়ুন
   sourceAll: সব
   sourceMinecraft: Minecraft
-  sourceXmcl: XMCL ব্লগ
+  sourceXmcl: Veloce ব্লগ
 optifineVersion:
   disable: Optifine নিষ্ক্রিয় করুন
   empty: Optifine মাইনক্রাফট {version} সমর্থন করে না
@@ -2070,8 +2070,8 @@ server:
   version: সার্ভারের জন্য প্রয়োজনীয় সংস্করণ
   versionHint: পিং করার জন্য মাইনক্রাফট সংস্করণ
   worldPreserve: টার্গেট বিশ্ব সংরক্ষণ করুন
-  targetTogether: "XMCL Together"
-  targetTogetherHint: "XMCL Together-এর মাধ্যমে পরিচালিত ক্লাউড সার্ভার — এই ইনস্ট্যান্সের মডপ্যাক ডিপ্লয় করুন এবং শুধুমাত্র চালু থাকাকালীন অর্থ প্রদান করুন।"
+  targetTogether: "Veloce Together"
+  targetTogetherHint: "Veloce Together-এর মাধ্যমে পরিচালিত ক্লাউড সার্ভার — এই ইনস্ট্যান্সের মডপ্যাক ডিপ্লয় করুন এবং শুধুমাত্র চালু থাকাকালীন অর্থ প্রদান করুন।"
 serverStatus:
   nohost: হোস্ট খুঁজে পাওয়া যাচ্ছে না!
   ping: পিং করা হচ্ছে...
@@ -2082,7 +2082,7 @@ setting:
   about: সম্পর্কে
   aboutBmclDescription: BMCL API চীনের মূল ভূখণ্ডের ব্যবহারকারীদের জন্য সুবিধাজনক ডাউনলোডের সুবিধা প্রদান করে
   aboutContributors: 🧑‍💻 অবদানকারীগণ 🧑‍💻
-  aboutDenoDescription: সার্ভারহীন জাভাস্ক্রিপ্ট অ্যাপ্লিকেশনের জন্য XMCL ডেনো ডিপ্লয় (Deno Deploy)-এর ঝামেলামুক্ত প্ল্যাটফর্ম ব্যবহার করে
+  aboutDenoDescription: সার্ভারহীন জাভাস্ক্রিপ্ট অ্যাপ্লিকেশনের জন্য Veloce ডেনো ডিপ্লয় (Deno Deploy)-এর ঝামেলামুক্ত প্ল্যাটফর্ম ব্যবহার করে
   aboutLicense: MIT লাইসেন্স
   aboutLicenseInfo: SignPath.io দ্বারা উইন্ডোজে বিনামূল্যে কোড সাইনিং এবং SignPath ফাউন্ডেশন দ্বারা সার্টিফিকেট প্রদান করা হয়েছে
   aboutSponsors: 😇 পৃষ্ঠপোষকগণ 😇
@@ -2168,16 +2168,16 @@ setting:
   developerMode: ডেভেলপার মোড
   developerModeDescription: ডেভেলপার মোড আপনার নিজস্ব মড পরীক্ষার জন্য
   apiEnvironment: API পরিবেশ
-  apiEnvironmentDescription: কোন XMCL ব্যাকএন্ড পরিবেশের সাথে সংযুক্ত হবে তা নির্বাচন করুন। Staging বিচ্ছিন্ন টেস্ট সার্ভার এবং আলাদা অ্যাকাউন্ট সেশন ব্যবহার করে; কার্যকর করতে রিস্টার্ট প্রয়োজন।
+  apiEnvironmentDescription: কোন Veloce ব্যাকএন্ড পরিবেশের সাথে সংযুক্ত হবে তা নির্বাচন করুন। Staging বিচ্ছিন্ন টেস্ট সার্ভার এবং আলাদা অ্যাকাউন্ট সেশন ব্যবহার করে; কার্যকর করতে রিস্টার্ট প্রয়োজন।
   apiEnvironmentOverriddenDescription: এই সেশনের জন্য XMCL_API_ENV এনভায়রনমেন্ট ভ্যারিয়েবল দ্বারা নিয়ন্ত্রিত।
   apiEnvironmentProduction: প্রোডাকশন (xmcl.app)
   apiEnvironmentStaging: 'স্টেজিং (*-staging.xmcl.app)'
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: XMCL Staging API-এর সাথে সংযুক্ত (api/ai/signaling-staging.xmcl.app)। সেটিংস খুলতে ক্লিক করুন।
-  apiEnvironmentRestartHint: নতুন API পরিবেশ কার্যকর করতে XMCL রিস্টার্ট করুন।
+  apiEnvironmentStagingTooltip: Veloce Staging API-এর সাথে সংযুক্ত (api/ai/signaling-staging.xmcl.app)। সেটিংস খুলতে ক্লিক করুন।
+  apiEnvironmentRestartHint: নতুন API পরিবেশ কার্যকর করতে Veloce রিস্টার্ট করুন।
   apiEnvironmentRestartNow: এখনই রিস্টার্ট করুন
   disableTelemetry: টেলিমেট্রি নিষ্ক্রিয় করুন
-  disableTelemetryDescription: XMCL গেম চালু এবং ব্যবহারকারীর লগইন ইভেন্টগুলি সংগ্রহ করবে।
+  disableTelemetryDescription: Veloce গেম চালু এবং ব্যবহারকারীর লগইন ইভেন্টগুলি সংগ্রহ করবে।
   enableDedicatedGPUOptimization: ডেডিকেটেড জিপিইউ বরাদ্দ করুন
   enableDedicatedGPUOptimizationDescription: এই বিকল্পটি মাইনক্রাফ্ট প্রসেসের জন্য ডেডিকেটেড জিপিইউ বরাদ্দ করবে।
   enableDiscord: ডিসকর্ড প্রেসেন্স সক্ষম করুন
@@ -2428,11 +2428,11 @@ setting:
   agentControlEndpointOff: শুনছে না
   appImageUpdateMode: AppImage আপডেট ব্যবস্থাপনা
   appImageExternalMode: বাহ্যিক ব্যবস্থাপক / ম্যানুয়াল প্রতিস্থাপন (ডিফল্ট)
-  appImageSelfMode: XMCL স্ব-পরিচালিত (আমি এই AppImage নিয়ন্ত্রণ করি)
+  appImageSelfMode: Veloce স্ব-পরিচালিত (আমি এই AppImage নিয়ন্ত্রণ করি)
   appImageAutoDownload: স্বয়ংক্রিয়ভাবে আপডেট ডাউনলোড করুন
   appImageAutoInstall: প্রস্থান করার সময় ডাউনলোড করা আপডেট ইনস্টল করুন
-  appImageExternalUpdateHint: অ্যাপ ম্যানেজারের মাধ্যমে ইনস্টল করা হলে সেখানেই আপডেট করুন এবং বাহ্যিক মোড বজায় রাখুন। অন্যথায় বর্তমান পাথে AppImage নিজেই প্রতিস্থাপন করুন। বাহ্যিক মোডে XMCL আপডেট ডাউনলোড বা ইনস্টল করে না এবং অ্যাপ ম্যানেজারের রেকর্ড বা ডেস্কটপ এন্ট্রি পরিবর্তন করে না।
-  appImageSelfUpdateHint: শুধু নিজের পরিচালিত AppImage-এর জন্য স্ব-পরিচালিত মোড বেছে নিন, অ্যাপ ম্যানেজারের পরিচালিত ফাইলের জন্য নয়। অন্তর্নির্মিত আপডেটের জন্য AppImage-এর পরম পাথ প্রয়োজন এবং ফাইলের নামে সংস্করণ নম্বর থাকা চলবে না (যেমন xmcl.AppImage)। নামে 0.73.0-এর মতো সংস্করণ থাকলে XMCL বন্ধ করুন, নিজে ফাইলের নাম বদলান, আপনার ডেস্কটপ এন্ট্রিতে ওই স্থায়ী পাথ দিন এবং আবার অ্যাপ চালু করুন। ততক্ষণ আপডেট নিজে করতে হবে। XMCL আপনার হয়ে ফাইলের নাম বদলাবে না। মোড বদলানোর পর আবার আপডেট পরীক্ষা করুন।
+  appImageExternalUpdateHint: অ্যাপ ম্যানেজারের মাধ্যমে ইনস্টল করা হলে সেখানেই আপডেট করুন এবং বাহ্যিক মোড বজায় রাখুন। অন্যথায় বর্তমান পাথে AppImage নিজেই প্রতিস্থাপন করুন। বাহ্যিক মোডে Veloce আপডেট ডাউনলোড বা ইনস্টল করে না এবং অ্যাপ ম্যানেজারের রেকর্ড বা ডেস্কটপ এন্ট্রি পরিবর্তন করে না।
+  appImageSelfUpdateHint: শুধু নিজের পরিচালিত AppImage-এর জন্য স্ব-পরিচালিত মোড বেছে নিন, অ্যাপ ম্যানেজারের পরিচালিত ফাইলের জন্য নয়। অন্তর্নির্মিত আপডেটের জন্য AppImage-এর পরম পাথ প্রয়োজন এবং ফাইলের নামে সংস্করণ নম্বর থাকা চলবে না (যেমন xmcl.AppImage)। নামে 0.73.0-এর মতো সংস্করণ থাকলে Veloce বন্ধ করুন, নিজে ফাইলের নাম বদলান, আপনার ডেস্কটপ এন্ট্রিতে ওই স্থায়ী পাথ দিন এবং আবার অ্যাপ চালু করুন। ততক্ষণ আপডেট নিজে করতে হবে। Veloce আপনার হয়ে ফাইলের নাম বদলাবে না। মোড বদলানোর পর আবার আপডেট পরীক্ষা করুন।
 settingLabel:
   global: গ্লোবাল
   globalHint: এই সেটিংটি গ্লোবাল সেটিং অনুসরণ করবে
@@ -2460,7 +2460,7 @@ setup:
   welcome:
     name: Welcome
     subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
-    title: Welcome to X Minecraft Launcher
+    title: Welcome to Veloce
   intent:
     multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
     profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
@@ -2469,7 +2469,7 @@ setup:
     focusLayout: Focus Layout
     livePreview: Live Preview
     storyTitle: Tailor your launcher
-    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    description: Choose how you mainly use Veloce. We will tailor your initial sidebar and home layout accordingly.
     items:
       builder:
         desc: Blueprints, shaders, resource packs and creative worlds
@@ -2543,7 +2543,7 @@ setup:
   dataRoot:
     change: Change
     compactLabel: Game data will be stored at {path}
-    description: ডাটা রুট কোনো সাধারণ .minecraft ডিরেক্টরি নয়। যেহেতু XMCL ডাটা ডিরেক্টরি গঠন ভ্যানিলা থেকে আলাদা, তাই আমরা ডাটা রুট হিসেবে সাধারণ .minecraft ডিরেক্টরি ব্যবহার করার পরামর্শ দিই না।
+    description: ডাটা রুট কোনো সাধারণ .minecraft ডিরেক্টরি নয়। যেহেতু Veloce ডাটা ডিরেক্টরি গঠন ভ্যানিলা থেকে আলাদা, তাই আমরা ডাটা রুট হিসেবে সাধারণ .minecraft ডিরেক্টরি ব্যবহার করার পরামর্শ দিই না।
     drives: সুপারিশকৃত অবস্থানসমূহ
     name: ডাটা ডিরেক্টরি সেট করুন
   defaultLayoutDescription: ডিফল্ট লেআউটটি গেমের "ইনস্ট্যান্স" ধারণাকে উন্নত করার চেষ্টা করে। এটি ডিসকর্ড এর মতো অ্যাপের মতো দেখায়। এটি স্টিম ইত্যাদি অন্যান্য গেম লঞ্চার অ্যাপ দ্বারাও অনুপ্রাণিত।
@@ -3189,16 +3189,16 @@ xmclAccount:
   accountSummary: অ্যাকাউন্ট
   confirmMerge: অ্যাকাউন্ট একত্রীকরণ নিশ্চিত করুন
   createdAt: 'তৈরির তারিখ: {date}'
-  description: আপনার পাসওয়ার্ডবিহীন XMCL পরিচয়, যা Minecraft গেম অ্যাকাউন্ট থেকে পৃথক।
+  description: আপনার পাসওয়ার্ডবিহীন Veloce পরিচয়, যা Minecraft গেম অ্যাকাউন্ট থেকে পৃথক।
   expiresAt: 'মেয়াদ উত্তীর্ণের তারিখ: {date}'
-  gameAccountsSeparate: একটি গেম অ্যাকাউন্ট সরিয়ে দিলে XMCL লগইন মাধ্যম বিচ্ছিন্ন হয় না।
+  gameAccountsSeparate: একটি গেম অ্যাকাউন্ট সরিয়ে দিলে Veloce লগইন মাধ্যম বিচ্ছিন্ন হয় না।
   guest: অতিথি
-  identityConflict: এই {provider} লগইনটি অন্য একটি XMCL অ্যাকাউন্টের সাথে যুক্ত। অ্যাকাউন্টগুলি কখনোই স্বয়ংক্রিয়ভাবে একত্রিত হয় না।
+  identityConflict: এই {provider} লগইনটি অন্য একটি Veloce অ্যাকাউন্টের সাথে যুক্ত। অ্যাকাউন্টগুলি কখনোই স্বয়ংক্রিয়ভাবে একত্রিত হয় না।
   linkAccountWith: এর সাথে অ্যাকাউন্ট লিংক করুন
   mergePreview: নিশ্চিত করার আগে স্থানান্তরিত হতে যাওয়া সম্পদগুলো পর্যালোচনা করুন।
-  mergeNeedsSession: একত্রীকরণ পর্যালোচনা করার আগে আপনি যে XMCL অ্যাকাউন্টটি রাখতে চান তাতে সাইন ইন করুন।
+  mergeNeedsSession: একত্রীকরণ পর্যালোচনা করার আগে আপনি যে Veloce অ্যাকাউন্টটি রাখতে চান তাতে সাইন ইন করুন।
   mergeQueued: অ্যাকাউন্ট একত্রীকরণ প্রক্রিয়াধীন রয়েছে।
-  requestFailed: XMCL অ্যাকাউন্ট পরিষেবা এই অনুরোধটি সম্পূর্ণ করতে পারেনি। আপনার গেম অ্যাকাউন্ট অপরিবর্তিত রয়েছে।
+  requestFailed: Veloce অ্যাকাউন্ট পরিষেবা এই অনুরোধটি সম্পূর্ণ করতে পারেনি। আপনার গেম অ্যাকাউন্ট অপরিবর্তিত রয়েছে।
   reviewMerge: একত্রীকরণ পর্যালোচনা করুন
   session: সেশন
   sessionActive: সক্রিয়
@@ -3210,7 +3210,7 @@ xmclAccount:
     deleted: মুছে ফেলা হয়েছে
     deletion_pending: মুছে ফেলার অপেক্ষায়
     merged: একত্রিত করা হয়েছে
-  title: XMCL অ্যাকাউন্ট
+  title: Veloce অ্যাকাউন্ট
 modCategory:
   optimization: অপ্টিমাইজেশন এবং কর্মক্ষমতা
   libraries: লাইব্রেরি এবং এপিআই
@@ -3312,10 +3312,10 @@ shareProfile:
   actionTooltip: 'মডপ্যাক লিঙ্ক শেয়ার করুন'
   title: 'মডপ্যাক প্রোফাইল শেয়ার করুন'
   loginRequiredTitle: 'মডপ্যাক শেয়ার করতে সাইন ইন করুন'
-  loginRequiredDescription: 'বন্ধুদের সাথে শেয়ার করার মতো মডপ্যাক লিঙ্ক তৈরি ও আপডেট করতে আপনার XMCL অ্যাকাউন্ট দিয়ে সাইন ইন করুন।'
+  loginRequiredDescription: 'বন্ধুদের সাথে শেয়ার করার মতো মডপ্যাক লিঙ্ক তৈরি ও আপডেট করতে আপনার Veloce অ্যাকাউন্ট দিয়ে সাইন ইন করুন।'
   scanningMods: 'এই প্রোফাইলের মডগুলো স্ক্যান করা হচ্ছে...'
   whatWillBeUploadedTitle: 'কী আপলোড করা হবে'
-  uploadDestinationNotice: 'একটি হালকা প্লেইন-টেক্সট JSON প্রোফাইল XMCL ক্লাউডে ({host}) সংরক্ষণ করা হবে।'
+  uploadDestinationNotice: 'একটি হালকা প্লেইন-টেক্সট JSON প্রোফাইল Veloce ক্লাউডে ({host}) সংরক্ষণ করা হবে।'
   uploadIncludes: 'অন্তর্ভুক্ত: প্রোফাইলের নাম, Minecraft {mc} / মড লোডার সংস্করণ এবং Modrinth / CurseForge থেকে ডাউনলোডযোগ্য {count}টি মড রেফারেন্স।'
   uploadExcludes: 'বাদ দেওয়া হয়েছে: সেভ করা ওয়ার্ল্ড, কনফিগ ফাইল, রিসোর্স প্যাক এবং শুধুমাত্র স্থানীয় মড।'
   publicReadNotice: 'লিঙ্ক থাকা যে কেউ সাইন ইন না করেই ইমপোর্ট ও আপডেট সিঙ্ক করতে পারবে।'
@@ -3325,7 +3325,7 @@ shareProfile:
   revisionLabel: 'সংস্করণ #{revision}'
   copyLink: 'লিঙ্ক কপি করুন'
   copied: 'কপি হয়েছে'
-  friendPasteHint: 'এই লিঙ্কটি আপনার বন্ধুকে পাঠান — এটি কপি করে XMCL-এ ফিরে এলে (বা XMCL-এ পেস্ট করলে) স্বয়ংক্রিয়ভাবে ইমপোর্ট ডায়ালগ খুলবে এবং সিঙ্ক থাকবে।'
+  friendPasteHint: 'এই লিঙ্কটি আপনার বন্ধুকে পাঠান — এটি কপি করে Veloce-এ ফিরে এলে (বা Veloce-এ পেস্ট করলে) স্বয়ংক্রিয়ভাবে ইমপোর্ট ডায়ালগ খুলবে এবং সিঙ্ক থাকবে।'
   createLink: 'শেয়ার লিঙ্ক তৈরি করুন'
   updateLink: 'শেয়ার লিঙ্ক আপডেট করুন'
   stopSharing: 'শেয়ার করা বন্ধ করুন'
@@ -3391,7 +3391,7 @@ dedicatedServer:
   address: "সার্ভারের ঠিকানা"
   lastSaved: "সর্বশেষ ওয়ার্ল্ড স্ন্যাপশট: {size} · {time}"
   noSnapshotYet: "প্রথমবার চালু করলে নতুন ওয়ার্ল্ড তৈরি হবে।"
-  signInRequired: "ডেডিকেটেড সার্ভার পরিচালনা করতে আপনার XMCL অ্যাকাউন্টে সাইন ইন করুন।"
+  signInRequired: "ডেডিকেটেড সার্ভার পরিচালনা করতে আপনার Veloce অ্যাকাউন্টে সাইন ইন করুন।"
   unavailable: "এই API পরিবেশে ডেডিকেটেড সার্ভার সক্রিয় নয়।"
   loadError: "ডেডিকেটেড সার্ভার লোড করা যায়নি।"
   createError: "ডেডিকেটেড সার্ভার তৈরি করা যায়নি।"
@@ -3454,9 +3454,9 @@ dedicatedServer:
   connectionAddressLabel: "সার্ভার ঠিকানা / IP"
   addressPendingHint: "এখনও কোনো কাস্টম ডোমেইন সেট করা হয়নি — শুরু হলে একটি IP দেখা যাবে, অথবা এখনই একটি স্থায়ী ডোমেইন সেট করুন।"
   directIpShort: "সরাসরি IP:"
-  signInTitle: "XMCL Together-এ সাইন ইন করুন"
+  signInTitle: "Veloce Together-এ সাইন ইন করুন"
   goToTogether: "Together-এ যান"
-  deployInstanceTitle: "এই ইনস্ট্যান্সটি XMCL Together-এ ডিপ্লয় করুন"
+  deployInstanceTitle: "এই ইনস্ট্যান্সটি Veloce Together-এ ডিপ্লয় করুন"
   deployInstanceDescription: "একটি ডেডিকেটেড ক্লাউড সার্ভার তৈরি করতে এবং এই ইনস্ট্যান্সের মডপ্যাক সরাসরি ডিপ্লয় করতে একটি প্ল্যান বেছে নিন।"
   linkExistingServer: "অথবা একটি বিদ্যমান অনির্ধারিত সার্ভার লিঙ্ক করুন:"
   linkExistingServerAction: "সার্ভার লিঙ্ক করুন"
@@ -3605,10 +3605,10 @@ dedicatedServer:
   gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
   pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
   advancedBadge: "Advanced"
-  localNudgeTitle: "Local server ready? Move it to XMCL Together in one click"
+  localNudgeTitle: "Local server ready? Move it to Veloce Together in one click"
   localNudgeDescription: "Bring your selected server mods, configs, and world straight to the cloud—pay only while playing, no port forwarding needed."
   localNudgeDescriptionWithAssets: "Ready to migrate: {assets}. Keep your exact setup in the cloud—pay only while playing, no port forwarding needed."
-  localNudgeAction: "Move to XMCL Together"
+  localNudgeAction: "Move to Veloce Together"
   migrationModsShort: "{count} server mods"
   migrationConfigsShort: "{count} config files"
   migrationLocalWorldShort: "Local server world"
