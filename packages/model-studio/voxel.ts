@@ -61,7 +61,7 @@ export function createEmptyBlueprint(options: {
   return {
     format: options.format ?? BlueprintFormat.Litematic,
     name: options.name,
-    author: options.author ?? 'XMCL AI',
+    author: options.author ?? 'Veloce Assistant',
     description: options.description,
     dataVersion: options.dataVersion ?? 4189, // MC 1.21.4
     size: { x, y, z },
