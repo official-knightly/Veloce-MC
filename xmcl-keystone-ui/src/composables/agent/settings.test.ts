@@ -114,7 +114,7 @@ describe('Agent URL and key editing', () => {
     expect((await service.getProviderSettings()).configured).toBe(true)
   })
 
-  it('preserves empty builtin settings without writing a key', async () => {
+  it('preserves empty unconfigured settings without writing a key', async () => {
     const { settings, service, keys } = await setup()
     settings.model.value = ''
     await settings.flush()
