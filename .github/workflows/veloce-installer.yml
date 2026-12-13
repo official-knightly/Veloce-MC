@@ -6,12 +6,20 @@ on:
       - master
     paths:
       - "xmcl-electron-app/package.json"
-      - ".github/workflows/veloce-installer.yml"
+      - "xmcl-electron-app/build/electron-builder.config.ts"
+      - "xmcl-keystone-ui/package.json"
+      - "xmcl-keystone-ui/src/**"
       - "xmcl-keystone-ui/locales/**"
+      - "logo.png"
+      - ".github/workflows/veloce-installer.yml"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: veloce-installers-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
