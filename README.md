@@ -1,182 +1,89 @@
+# Veloce
+
 <p align="center">
-  <a href="https://github.com/official-knightly/Veloce-MC" target="_blank">
-    <img alt="Logo" width="100" src="https://github.com/official-knightly/Veloce-MC/blob/master/logo.png">
-  </a>
+  <img src="https://raw.githubusercontent.com/official-knightly/Veloce-MC/master/logo.png" alt="Veloce logo" width="112">
 </p>
 
 <p align="center">
-  <a href="https://github.com/official-knightly/Veloce-MC">
-    <img src="https://github.com/official-knightly/Veloce-MC/workflows/Build/badge.svg" alt="Build">
-  </a>
-  <a href="https://github.com/official-knightly/Veloce-MC/blob/master/LICENSE">
-    <img src="https://img.shields.io/npm/l/@Veloce/core.svg" alt="License">
-  </a>
-  <a href="https://conventionalcommits.org">
-    <img src="https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg" alt="Commit">
-  </a>
-  <a href="https://flathub.org/en/apps/app.Veloce.voxelum">
-    <img src="https://img.shields.io/flathub/v/app.Veloce.voxelum?logo=flathub&label=Flathub" alt="Flathub">
-  </a>
+  <strong>A cross-platform Minecraft launcher.</strong><br>
+  Manage Minecraft installations, mod loaders, mods, modpacks, accounts, and player skins in one place.
 </p>
+
 <p align="center">
-  <a href="https://afdian.com/@ci010">
-    <img src="https://img.shields.io/endpoint?url=https://api.Veloce.app/afdian-badge" alt="afdian">
-  </a>
-  <a href="https://patreon.com/Veloce">
-    <img src="https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3DVeloce%26type%3Dpledges" alt="patreon">
-  </a>
+  <a href="https://github.com/official-knightly/Veloce-MC/releases/latest">Download Veloce</a> ·
+  <a href="https://github.com/official-knightly/Veloce-MC/issues">Report a problem</a> ·
+  <a href="https://github.com/official-knightly/Veloce-MC/discussions">Discussions</a>
 </p>
 
-![home](https://raw.githubusercontent.com/Voxelum/Veloce-page/master/.vitepress/theme/assets/home.png)
+---
 
-Visit the [official site](https://github.com/official-knightly/Veloce-MC) to download the app!
+## Downloads
 
-If you have winget, you can use winget to install
+Get desktop installers from the [GitHub Releases page](https://github.com/official-knightly/Veloce-MC/releases/latest).
 
-```bash
-winget install CI010.XMinecraftLauncher
-```
+| Platform | Package |
+| --- | --- |
+| Windows 10/11 (64-bit) | `.exe` installer |
+| macOS | `.dmg` disk image |
+| Linux | `.AppImage`, `.deb`, `.rpm` or portable archive, when included in the release |
 
-HomeBrew installation also available via tap
+Choose the package for your operating system from the release assets. Do not install packages intended for a different operating system.
 
-```bash
-brew tap voxelum/Veloce
-brew install --cask voxelum/Veloce/Veloce
-sudo xattr -rd com.apple.quarantine /Applications/X\ Minecraft\ Launcher.app
-```
-
-On Linux, Veloce is also available on Flathub:
-
-```bash
-flatpak install flathub app.Veloce.voxelum
-```
-
-<kbd>[<img title="Ukraine" alt="Ukraine" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/1280px-Flag_of_Ukraine.svg.png" width="22">](i18n/README.uk.md)</kbd>
-<kbd>[<img title="Russia" alt="Russia" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/1280px-Flag_of_Russia.svg.png" width="22">](i18n/README.ru.md)</kbd>
-<kbd>[<img title="Germany" alt="Germany" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/1280px-Flag_of_Germany.svg.png" width="22">](i18n/README.de.md)</kbd>
-<kbd>[<img title="China" alt="China" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/1280px-Flag_of_the_People%27s_Republic_of_China.svg.png" width="22">](i18n/README.zh.md)</kbd>
-<kbd>[<img title="Japan" alt="Japan" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/1280px-Flag_of_Japan.svg.png" width="22">](i18n/README.jp.md)</kbd>
-<kbd>[<img title="Poland" alt="Poland" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/1280px-Flag_of_Poland.svg.png" width="22">](i18n/README.pl.md)</kbd>
-<kbd>[<img title="Kazakhstan" alt="Kazakhstan" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/1280px-Flag_of_Kazakhstan.svg.png" width="22">](i18n/README.kz.md)</kbd>
-<kbd>[<img title="Spain" alt="Spain" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/1280px-Flag_of_Spain.svg.png" width="22">](i18n/README.es.md)</kbd>
-<kbd>[<img title="Korean" alt="Korean" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/1280px-Flag_of_South_Korea.svg.png" width="22">](i18n/README.ko.md)</kbd>
-<kbd>[<img title="Hungarian" alt="Hungarian" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/1280px-Flag_of_Hungary.svg.png" width="22">](i18n/README.hu.md)</kbd>
-
-
+> **Android:** This branch currently contains the launcher's mobile-responsive interface work, not a complete native Android application. There is no verified APK yet. An APK must be built from a dedicated Android project; the Electron desktop installer cannot be repackaged as an Android APK.
 
 ## Features
 
+- **Minecraft versions:** Download and manage Minecraft versions and required files.
+- **Mod loaders:** Install supported Forge, Fabric, Quilt, and OptiFine versions.
+- **Multiple instances:** Keep game versions, mods, and launch settings separate.
+- **Mod management:** Browse and install content from CurseForge and Modrinth.
+- **Modpacks:** Import and export supported CurseForge and Modrinth modpacks.
+- **Accounts:** Use supported Minecraft authentication providers, including Microsoft sign-in.
+- **Player skins:** Import a skin image from your device and manage it in the launcher. Applying a skin to an online profile requires a supported, authenticated account.
+- **Multiplayer:** Use the launcher's supported peer-to-peer features.
+- **Desktop support:** Windows, macOS, and Linux.
+- **Updates:** Check for launcher updates from within the app.
 
-- 📥 **Download & auto complete**. Support download `Minecraft`, `Forge`, `Fabric`, `Quilt`, `OptiFine`, `JVM` from official or third party mirrors.
-- ⚡️ **Download Fast**. Reuse socket via HTTP/HTTPS agents, and download the files in parts concurrently.
-- 💻 **Cross platform**. The launcher is based on Electron, and supports 🗔 Windows 10/11, 🍎 MacOS, and 🐧 Linux.
-- 📚 **Multi-Instancing**. Users can create multiple instances to isolate the different versions, mods and launch settings.
-- 🗂 **Manage all resources**. Use (hard/symbolic) links to install resources in instances, keep your disk usage optimal. No copies of mods everywhere! 😆
-- 🔥 **Built-in support of CurseForge, Modrinth**. You can download resources inside the launcher.
-- 📦 **Support import/export** CurseForge & Modrinth modpacks with compliance!
-- 🔒 **Support multiple account systems**. Built-in Microsoft login and Mojang Yggdrasil API. It also has builtin support of [ely.by](https://ely.by/) and [littleskin.cn](https://littleskin.cn). You can also add third-party authentication servers!
-- 🔗 **Peer to peer connection between users**. You can play multiplayer over LAN even you are not in same physical LAN!
-- 🔑 **Code sign & modern packaging**. Under Windows, you can use `appx` and `appinstaller` to install the app. You won't receive blocking messages from your browser or see SmartScreen errors anymore! 😎
+## Build from source
 
-## Core Libraries
+### Requirements
 
-This repository also includes the **Minecraft Launcher Core** (`@Veloce/*` packages) — a set of npm packages providing useful functions to build a Minecraft launcher. [API Documentation](https://docs.Veloce.app/en/core)
+- Node.js 22.16.0 or newer
+- pnpm 11.10.0
+- Git
 
-| Package | Description | Version |
-| --- | --- | --- |
-| [@Veloce/core](packages/core) | Launch Minecraft | [![npm](https://img.shields.io/npm/v/@Veloce/core.svg)](https://www.npmjs.com/package/@Veloce/core) |
-| [@Veloce/installer](packages/installer) | Install Minecraft, Forge, Fabric, Quilt, OptiFine, JVM | [![npm](https://img.shields.io/npm/v/@Veloce/installer.svg)](https://www.npmjs.com/package/@Veloce/installer) |
-| [@Veloce/user](packages/user) | User authentication and skin | [![npm](https://img.shields.io/npm/v/@Veloce/user.svg)](https://www.npmjs.com/package/@Veloce/user) |
-| [@Veloce/mod-parser](packages/mod-parser) | Parse Forge/LiteLoader/Fabric mods | [![npm](https://img.shields.io/npm/v/@Veloce/mod-parser.svg)](https://www.npmjs.com/package/@Veloce/mod-parser) |
-| [@Veloce/curseforge](packages/curseforge) | CurseForge API | [![npm](https://img.shields.io/npm/v/@Veloce/curseforge.svg)](https://www.npmjs.com/package/@Veloce/curseforge) |
-| [@Veloce/modrinth](packages/modrinth) | Modrinth API | [![npm](https://img.shields.io/npm/v/@Veloce/modrinth.svg)](https://www.npmjs.com/package/@Veloce/modrinth) |
-| [@Veloce/nbt](packages/nbt) | Parse NBT | [![npm](https://img.shields.io/npm/v/@Veloce/nbt.svg)](https://www.npmjs.com/package/@Veloce/nbt) |
-| [@Veloce/game-data](packages/game-data) | Load level data or servers.dat | [![npm](https://img.shields.io/npm/v/@Veloce/game-data.svg)](https://www.npmjs.com/package/@Veloce/game-data) |
-| [@Veloce/resourcepack](packages/resourcepack) | Parse resource packs | [![npm](https://img.shields.io/npm/v/@Veloce/resourcepack.svg)](https://www.npmjs.com/package/@Veloce/resourcepack) |
-| [@Veloce/gamesetting](packages/gamesetting) | Parse game settings | [![npm](https://img.shields.io/npm/v/@Veloce/gamesetting.svg)](https://www.npmjs.com/package/@Veloce/gamesetting) |
-| [@Veloce/client](packages/client) | Minecraft client network utilities | [![npm](https://img.shields.io/npm/v/@Veloce/client.svg)](https://www.npmjs.com/package/@Veloce/client) |
-| [@Veloce/model](packages/model) | Display player/block models | [![npm](https://img.shields.io/npm/v/@Veloce/model.svg)](https://www.npmjs.com/package/@Veloce/model) |
-| [@Veloce/text-component](packages/text-component) | Parse Minecraft text components | [![npm](https://img.shields.io/npm/v/@Veloce/text-component.svg)](https://www.npmjs.com/package/@Veloce/text-component) |
-| [@Veloce/forge-site-parser](packages/forge-site-parser) | Parse Forge website | [![npm](https://img.shields.io/npm/v/@Veloce/forge-site-parser.svg)](https://www.npmjs.com/package/@Veloce/forge-site-parser) |
-| [@Veloce/file-transfer](packages/file-transfer) | High-performance file downloads | [![npm](https://img.shields.io/npm/v/@Veloce/file-transfer.svg)](https://www.npmjs.com/package/@Veloce/file-transfer) |
-| [@Veloce/nat-api](packages/nat-api) | UPnP and NAT-PMP port mapping | [![npm](https://img.shields.io/npm/v/@Veloce/nat-api.svg)](https://www.npmjs.com/package/@Veloce/nat-api) |
-| [@Veloce/system](packages/system) | FS middleware for browser/Node | [![npm](https://img.shields.io/npm/v/@Veloce/system.svg)](https://www.npmjs.com/package/@Veloce/system) |
-| [@Veloce/unzip](packages/unzip) | yauzl unzip wrapper | [![npm](https://img.shields.io/npm/v/@Veloce/unzip.svg)](https://www.npmjs.com/package/@Veloce/unzip) |
-| [@Veloce/semver](packages/semver) | Fabric semver format | [![npm](https://img.shields.io/npm/v/@Veloce/semver.svg)](https://www.npmjs.com/package/@Veloce/semver) |
-| [@Veloce/bytebuffer](packages/bytebuffer) | ByteBuffer implementation | [![npm](https://img.shields.io/npm/v/@Veloce/bytebuffer.svg)](https://www.npmjs.com/package/@Veloce/bytebuffer) |
+### Install dependencies
 
-## Contribute
+```bash
+git clone https://github.com/official-knightly/Veloce-MC.git
+cd Veloce-MC
+pnpm install
+```
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/official-knightly/Veloce-MC)
+### Run the launcher in development
 
-For general developer, see [Contributing](./CONTRIBUTING.md)
+```bash
+pnpm dev:main
+```
 
-For i18n localization developer, please follow [Getting Started with Localization](https://docs.Veloce.app/en/guide/i18n)
+### Build the desktop launcher
 
-## LICENSE
+```bash
+pnpm build
+```
 
-[MIT](LICENSE)
+See the repository's workflow files for the automated desktop packaging process.
 
-## Sponsorship
+## Mobile branch
 
-| [![](https://github.com/DGP-Studio/Snap.Hutao/assets/10614984/73ae8b90-f3c7-4033-b2b7-f4126331ce66)](https://signpath.io/) | Free code signing on Windows provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/) |
-| :----------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------: |
-| [![](https://deno.com/images/deno_logo_4.gif)](https://deno.com/deploy) | [Deno Deploy](https://deno.com/deploy), Veloce leverage its hassle-free platform for serverless JavaScript applications. Provided by [Deno](https://deno.com/)   |
-| [![](assets/EdgeOne.png)](https://edgeone.ai/) | [Best Asian CDN, Edge, and Secure Solutions - Tencent EdgeOne](https://edgeone.ai/),CDN acceleration and security protection for this project are sponsored by Tencent EdgeOne. |
+The `mobile` branch is kept separate from `master` so mobile-specific work does not overwrite the desktop branch. Its responsive layout changes should be preserved when syncing future desktop fixes.
 
-### Sponsor (AFDIAN)
+A native Android release still needs an Android application module, Android lifecycle/navigation and permissions integration, and a tested Gradle build. Until that work is complete and the APK is produced by CI, this repository does not offer an Android download.
 
-<!-- afdian-start -->
-<div style="display: flex; align-items: center; justify-items:center; gap: 0.2em; flex-wrap: wrap;">
-<a title="爱发电用户_9d663: ￥390.00" href="https://afdian.com/u/9d663ec6fb6711ec9ace52540025c377"> <img width="100" height="100" style="border-radius: 100%" src="https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"> </a>
-<a title="爱发电用户_19e29: ￥300.00" href="https://afdian.com/u/19e292c21a1d11ee929a52540025c377"> <img width="100" height="100" style="border-radius: 100%" src="https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"> </a>
-<a title="ahdg: ￥180.00" href="https://afdian.com/u/dd9058ce20df11eba5c052540025c377"> <img width="70" height="70" style="border-radius: 100%" src="https://pic1.afdiancdn.com/user/dd9058ce20df11eba5c052540025c377/avatar/0c776e6de1b1027e951c6d94919eb781_w1280_h1024_s364.jpg"> </a>
-<a title="Kandk: ￥30.00" href="https://afdian.com/u/404b86a078e111ecab3652540025c377"> <img width="50" height="50" style="border-radius: 100%" src="https://pic1.afdiancdn.com/user/404b86a078e111ecab3652540025c377/avatar/dfa3e35a696d8d8af5425dd400d68a8d_w607_h527_s432.png"> </a>
-<a title="白雨 楠: ￥30.00" href="https://afdian.com/u/7f6ad7161b3e11eb8d0e52540025c377"> <img width="50" height="50" style="border-radius: 100%" src="https://pic1.afdiancdn.com/user/7f6ad7161b3e11eb8d0e52540025c377/avatar/1fa3b75648a15aea8da202c6108d659b_w1153_h1153_s319.jpeg"> </a>
-<a title="圣剑: ￥30.00" href="https://afdian.com/u/ef50bc78b3d911ecb85352540025c377"> <img width="50" height="50" style="border-radius: 100%" src="https://pic1.afdiancdn.com/user/user_upload_osl/8a1c4eb2e580b4b8b463ceb2114b6381_w132_h132_s3.jpeg"> </a>
-<a title="同谋者: ￥30.00" href="https://afdian.com/u/7c3c65dc004a11eb9a6052540025c377"> <img width="50" height="50" style="border-radius: 100%" src="https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"> </a>
-<a title="染川瞳: ￥5.00" href="https://afdian.com/u/89b1218c86e011eaa4d152540025c377"> <img width="50" height="50" style="border-radius: 100%" src="https://pic1.afdiancdn.com/user/89b1218c86e011eaa4d152540025c377/avatar/9bf08f81d231f3054c98f9e5c1c8ce40_w640_h640_s57.jpg"> </a>
-<a title="爱发电用户_CvQb: ￥5.00" href="https://afdian.com/u/177bea3cf47211ec990352540025c377"> <img width="50" height="50" style="border-radius: 100%" src="https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"> </a>
-<a title="水合: ￥5.00" href="https://afdian.com/u/039508f2b17d11ebad1052540025c377"> <img width="50" height="50" style="border-radius: 100%" src="https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"> </a>
-<a title="爱发电用户_0c5c8: ￥5.00" href="https://afdian.com/u/0c5c865e08ee11ecba1352540025c377"> <img width="50" height="50" style="border-radius: 100%" src="https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"> </a>
-<a title="DIO: ￥5.00" href="https://afdian.com/u/7ac297b4722211eab4a752540025c377"> <img width="50" height="50" style="border-radius: 100%" src="https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"> </a>
-<a title="爱发电用户_DJpu: ￥5.00" href="https://afdian.com/u/8c23a236cf7311ec9c3452540025c377"> <img width="50" height="50" style="border-radius: 100%" src="https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"> </a>
-</div>
-<!-- afdian-end -->
+## Contributing
 
-## Credits & Acknowledgments
+Please open an [issue](https://github.com/official-knightly/Veloce-MC/issues) for bugs or feature requests. Pull requests should describe the changes and include relevant build or test results.
 
-### 🌍 Community & Localization
+## License
 
-**[BANSAFAn/Baneronetwo](https://github.com/BANSAFAn)**
-Community support and moderation
-
-**[Marmur2020](https://github.com/Marmur2020)**
-Complete Ukrainian language translation
-
-**[vanja-san](https://github.com/vanja-san)**
-Russian language support
-
-## 📦 Package Maintainers
-
-**[VolodiaKraplich](https://github.com/VolodiaKraplich)**
-AUR (Arch User Repository) package maintenance
-
-**[0xc0000142](https://github.com/0xc0000142)**
-winget package maintenance
-
-### 🛠️ Development Contributors
-
-**[lukechu10](https://github.com/lukechu10) & [HoldYourWaffle](https://github.com/HoldYourWaffle)**
-Launcher core development
-
-**[laolarou726](https://github.com/laolarou726)**
-Launcher design and UI/UX
-
-### 💙 Special Thanks
-
-A heartfelt thank you to these individuals for their support and contributions:
-
-[Yricky](https://github.com/Yricky) · [Jin](https://github.com/Indexyz) · [LG](https://github.com/LasmGratel) · [Phoebe](https://github.com/PhoebezZ) · [Sumeng Wang](https://github.com/darkkingwsm) · [Luca](https://github.com/LucaIsGenius) · [Charles Tang](https://github.com/CharlesQT)
-
----
+This project is distributed under the [MIT License](LICENSE).
