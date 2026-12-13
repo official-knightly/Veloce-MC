@@ -13,16 +13,16 @@ const linuxPackageScripts = {
 }
 
 export const config = {
-  productName: 'XMCL',
-  appId: 'xmcl',
+  productName: 'Veloce',
+  appId: 'com.officialknightly.veloce',
   directories: {
     output: 'build/output',
     buildResources: 'build',
     app: '.',
   },
   protocols: {
-    name: 'XMCL',
-    schemes: ['xmcl'],
+    name: 'Veloce',
+    schemes: ['veloce'],
   },
   // assign publish for auto-updater
   // set this to your own repo!
@@ -45,18 +45,18 @@ export const config = {
     to: 'agent-skills',
     filter: ['**/*.md'],
   }],
-  artifactName: 'xmcl-${version}-${platform}-${arch}.${ext}',
+  artifactName: 'Veloce-${version}-${platform}-${arch}.${ext}',
   appx: {
-    displayName: 'XMCL',
-    applicationId: 'xmcl',
-    identityName: 'xmcl',
+    displayName: 'Veloce',
+    applicationId: 'veloce',
+    identityName: 'com.officialknightly.veloce',
     backgroundColor: 'transparent',
     publisher: process.env.PUBLISHER,
     publisherDisplayName: 'CI010',
     setBuildNumber: true,
   },
   dmg: {
-    artifactName: 'xmcl-${version}-${arch}.${ext}',
+    artifactName: 'Veloce-${version}-${arch}.${ext}',
     contents: [
       {
         x: 410,
@@ -97,22 +97,18 @@ export const config = {
     electronLanguages: ['en-US'],
     target: [
       {
-        target: 'zip',
-        arch: [
-          'x64',
-          'ia32',
-        ],
+        target: 'nsis',
+        arch: ['x64'],
       },
-      'appx',
     ],
   },
   linux: {
-    executableName: 'xmcl',
+    executableName: 'veloce',
     electronLanguages: ['en-US'],
     desktop: {
       entry: {
-        MimeType: 'x-scheme-handler/xmcl',
-        StartupWMClass: 'xmcl',
+        MimeType: 'x-scheme-handler/veloce',
+        StartupWMClass: 'veloce',
       },
     },
     category: 'Game',
