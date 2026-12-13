@@ -5,6 +5,7 @@ on:
     branches:
       - master
       - mobile
+      - mobile
     paths:
       - 'xmcl-runtime/**'
       - 'xmcl-runtime-api/**'
