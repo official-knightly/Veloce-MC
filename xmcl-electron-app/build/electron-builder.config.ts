@@ -113,7 +113,7 @@ export const config = {
       },
     },
     category: 'Game',
-    icon: 'icons/dark.icns',
+    icon: resolve(__dirname, '../../logo.png'),
     artifactName: 'Veloce-${version}-linux-${arch}.${ext}',
     target: [
       { target: 'deb', arch: ['x64', 'arm64'] },
