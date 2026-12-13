@@ -59,7 +59,7 @@ describe('settings update capability UI', () => {
       const releaseClick = actions.find(action => action.name === 'openReleases')
       expect(releaseClick).toBeTypeOf('function')
       releaseClick!()
-      expect(open).toHaveBeenCalledExactlyOnceWith('https://github.com/voxelum/x-minecraft-launcher/releases', 'browser')
+      expect(open).toHaveBeenCalledExactlyOnceWith('https://github.com/official-knightly/Veloce-MC/releases/latest', 'browser')
     } finally {
       vi.unstubAllGlobals()
     }
