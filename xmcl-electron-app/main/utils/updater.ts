@@ -85,7 +85,7 @@ async function downloadAsarUpdate(
   // (`/files/`) endpoint is whitelist-only, but package tarballs are
   // unrestricted, so we download the (small) tarball and extract `app.asar`.
   if (gfw.inside) {
-    const tarball = `https://registry.npmmirror.com/@xmcl/app-${platformFlag}/-/app-${platformFlag}-${version}.tgz`
+    const tarball = `https://registry.npmmirror.com/@official-knightly/app-${platformFlag}/-/app-${platformFlag}-${version}.tgz`
     try {
       await downloadAsarFromTarball(app, tarball, destination, options)
       return
@@ -208,7 +208,7 @@ async function downloadAppInstaller(
   } & DownloadBaseOptions,
 ): Promise<void> {
   const destination = join(app.getPath('downloads'), 'XMCL.appinstaller')
-  const url = 'https://xmcl.blob.core.windows.net/releases/xmcl.appinstaller'
+  const url = 'https://github.com/official-knightly/Veloce-MC/releases/latest'
 
   await download({
     url,
@@ -268,7 +268,7 @@ async function downloadFullUpdate(
         createRequest: (options: any, callback: any) => {
           if (gfw.inside) {
             options.hostname = 'files.0xc.cn'
-            options.pathname = `/Soft_Mirrors/github-release/Voxelum/x-minecraft-launcher/LatestRelease/${basename(options.pathname)}`
+            options.pathname = `/Soft_Mirrors/github-release/official-knightly/Veloce-MC/LatestRelease/${basename(options.pathname)}`
             app.emit('download-cdn', 'electron', basename(options.pathname))
           }
           return createRequest(options, callback)
@@ -530,8 +530,11 @@ export class ElectronUpdater implements LauncherAppUpdater {
     }
     if (updateInfo.operation === ElectronUpdateOperation.Manual) {
       await hintUserDownload()
-    } else if (updateInfo.operation === ElectronUpdateOperation.Asar) {
-      await this.quitAndInstallAsar()
+    } else if (
+      updateInfo.operation === ElectronUpdateOperation.Asar
+      || updateInfo.operation === ElectronUpdateOperation.Appx
+    ) {
+      await hintUserDownload()
     } else {
       updater.autoUpdater.quitAndInstall()
     }
