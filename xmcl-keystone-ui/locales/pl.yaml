@@ -96,9 +96,9 @@ backup:
   noInstancesFound: Nie znaleziono instancji w launcherze.
   excludeLibrariesNotice: Główne biblioteki, zasoby Minecrafta i tymczasowa pamięć podręczna są automatycznie pomijane, aby zmniejszyć rozmiar archiwum. Zostaną pobrane przy uruchomieniu gry.
   create: Utwórz kopię
-  createTitle: Utwórz archiwum kopii zapasowej XMCL
-  saveDialogTitle: Zapisz archiwum kopii zapasowej XMCL
-  fileFilterName: Archiwum kopii zapasowej XMCL (*.xmclbackup, *.zip)
+  createTitle: Utwórz archiwum kopii zapasowej Veloce
+  saveDialogTitle: Zapisz archiwum kopii zapasowej Veloce
+  fileFilterName: Archiwum kopii zapasowej Veloce (*.xmclbackup, *.zip)
   createError: Nie udało się utworzyć kopii zapasowej
   loadManifestError: Nie udało się odczytać archiwum kopii zapasowej
   restore: Przywróć
@@ -137,9 +137,9 @@ backup:
   stageLabel: 'Etap: {stage}'
   searchInstancesPlaceholder: Szukaj instancji według nazwy lub wersji...
   selectBackupFilePrompt: Wybierz archiwum kopii zapasowej do przywrócenia
-  selectBackupFileDescription: Wybierz plik .xmclbackup lub .zip zawierający zapisane dane i instancje XMCL.
+  selectBackupFileDescription: Wybierz plik .xmclbackup lub .zip zawierający zapisane dane i instancje Veloce.
   selectFile: Wybierz plik
-  selectBackupFileTitle: Otwórz archiwum kopii zapasowej XMCL
+  selectBackupFileTitle: Otwórz archiwum kopii zapasowej Veloce
   createdOn: Utworzono {date}
   changeFile: Zmień plik
   dataToRestore: Dane do przywrócenia
@@ -462,7 +462,7 @@ feedback:
   qqDescription: 'Wejdź do grupy opinii QQ i rozmawiaj bezpośrednio z autorami. Numer grupy: {number}'
   qqEnterGroup: Dołącz
   reddit: Reddit
-  redditDescription: Dołącz do społeczności r/XMCL na Reddit
+  redditDescription: Dołącz do społeczności r/Veloce na Reddit
   generateReport: Wygeneruj raport
   generateSaveAs: Zapisz raport jako…
   hint: Możesz przekazać nam opinię na GitHubie lub dołączyć do naszego serwera na Discordzie.
@@ -494,7 +494,7 @@ importModpack:
   selectVersionDescription: 'Wybierz wersję {name} do zainstalowania:'
   pmcProtected: Planet Minecraft jest chroniony przez Cloudflare. Skopiuj ze strony bezpośredni lub alternatywny link do pobrania.
   netdiskTitle: Pobieranie z dysku w chmurze
-  netdiskDescription: Ta wersja paczki modów znajduje się na zewnętrznym dysku w chmurze. Kliknij poniżej, aby otworzyć stronę pobierania w przeglądarce, a następnie przeciągnij pobrany plik .zip lub .mrpack do XMCL.
+  netdiskDescription: Ta wersja paczki modów znajduje się na zewnętrznym dysku w chmurze. Kliknij poniżej, aby otworzyć stronę pobierania w przeglądarce, a następnie przeciągnij pobrany plik .zip lub .mrpack do Veloce.
   openNetdisk: Otwórz dysk w chmurze
   netdiskOpened: Link do dysku w chmurze został otwarty w przeglądarce i skopiowany do schowka.
   noReleasesFound: Nie znaleziono wydań paczek modów .mrpack lub .zip w tym repozytorium.
@@ -686,7 +686,7 @@ instances:
     Zaimportuj istniejącą instancję Modrinth.
     Musisz wybrać główny folder danych Modrinth.
   addVanilla: Tworzenie z Minecrafta w stylu vanilla
-  addVanillaDescription: Import ze wspólnego folderu .minecraft. Spowoduje to zduplikowanie oryginalnego profilu gry do XMCL.
+  addVanillaDescription: Import ze wspólnego folderu .minecraft. Spowoduje to zduplikowanie oryginalnego profilu gry do Veloce.
   fix: Napraw
   folderSetting: Ustawienia folderów
   importFolderDescription: Importowanie Minecrafta do launchera
@@ -712,7 +712,7 @@ java:
   importedJavaHint: Ręcznie zaimportowana z pliku
   importFromFile: Importuj Javę z pliku
   internalJava: Wewnętrzna
-  internalJavaHint: Zainstalowana przez XMCL
+  internalJavaHint: Zainstalowana przez Veloce
   invalid: Nieprawidłowa lokalizacja Javy
   location: Lokalizacja Javy
   maxMemory: Maksymalna pamięć
@@ -781,9 +781,9 @@ launchBlocked:
     title: Nie można uruchomić procesu gry
   unexpectedText: Jest to nieoczekiwane. Możesz ponownie uruchomić launcher, aby złagodzić ten problem. Prosimy o kontakt z autorem, jeśli problem się powtórzy.
   launchLinuxDisplayUnavailable:
-    environmentMissing: XMCL nie mógł odzyskać informacji o ekranie X11 z twojej sesji pulpitu. Uruchom ponownie XMCL z terminala w bieżącej sesji lub wyloguj się i zaloguj ponownie.
-    noGraphicalSession: XMCL nie działa w graficznej sesji pulpitu. Uruchom XMCL ze środowiska graficznego przed uruchomieniem gry.
-    sandboxDenied: Piaskownica aplikacji nie ma dostępu do X11. Przyznaj XMCL dostęp do gniazda X11 w uprawnieniach Flatpak i uruchom ponownie launcher.
+    environmentMissing: Veloce nie mógł odzyskać informacji o ekranie X11 z twojej sesji pulpitu. Uruchom ponownie Veloce z terminala w bieżącej sesji lub wyloguj się i zaloguj ponownie.
+    noGraphicalSession: Veloce nie działa w graficznej sesji pulpitu. Uruchom Veloce ze środowiska graficznego przed uruchomieniem gry.
+    sandboxDenied: Piaskownica aplikacji nie ma dostępu do X11. Przyznaj Veloce dostęp do gniazda X11 w uprawnieniach Flatpak i uruchom ponownie launcher.
     title: Ekran X11 niedostępny
     xwaylandMissing: Minecraft wymaga XWayland w tej sesji Wayland. Zainstaluj pakiet XWayland dla swojej dystrybucji Linuksa, a następnie zaloguj się ponownie.
     xwaylandNotRunning: XWayland jest zainstalowany, ale serwer X11 nie działa. Włącz XWayland w ustawieniach kompozytora i zaloguj się ponownie.
@@ -901,16 +901,16 @@ xmclAccount:
   accountSummary: Konto
   confirmMerge: Potwierdź połączenie konta
   createdAt: Stworzony {date}
-  description: Twoja bezhasłowa tożsamość XMCL, oddzielona od kont Minecraft.
+  description: Twoja bezhasłowa tożsamość Veloce, oddzielona od kont Minecraft.
   expiresAt: Wygasa {date}
-  gameAccountsSeparate: Usunięcie konta gry nie powoduje odłączenia metody logowania XMCL.
+  gameAccountsSeparate: Usunięcie konta gry nie powoduje odłączenia metody logowania Veloce.
   guest: Gość
-  identityConflict: Ten login {provider} należy do innego konta XMCL. Konta nigdy nie są scalane automatycznie.
+  identityConflict: Ten login {provider} należy do innego konta Veloce. Konta nigdy nie są scalane automatycznie.
   linkAccountWith: Połącz konto z
   mergePreview: Przed potwierdzeniem sprawdź zasoby, które zostaną przeniesione.
-  mergeNeedsSession: Zaloguj się na konto XMCL, które chcesz zachować przed sprawdzeniem scalania.
+  mergeNeedsSession: Zaloguj się na konto Veloce, które chcesz zachować przed sprawdzeniem scalania.
   mergeQueued: Trwa scalanie kont.
-  requestFailed: Usługa konta XMCL nie mogła zrealizować tego żądania. Twoje konto gry pozostaje niezmienione.
+  requestFailed: Usługa konta Veloce nie mogła zrealizować tego żądania. Twoje konto gry pozostaje niezmienione.
   reviewMerge: Sprawdź scalanie
   session: Sesja
   sessionActive: Aktywna
@@ -922,7 +922,7 @@ xmclAccount:
     deleted: Usunięte
     deletion_pending: Usuwanie w toku
     merged: Scalone
-  title: Konto XMCL
+  title: Konto Veloce
 minecraftFriends:
   accept: Akceptuj
   add: Dodaj znajomego
@@ -1389,7 +1389,7 @@ multiplayer:
   openConsumerPortal: Otwórz portal klienta
   refundHint: Potrzebujesz zwrotu środków? Odwiedź portal klienta Waffo, aby zarządzać zamówieniami i subskrypcjami.
   togetherSupportHint: Jeśli tryb wieloosobowy nie działa, dołącz do naszego Discorda i skontaktuj się z zespołem programistów. Pomożemy Ci rozwiązać problem.
-  autoShareAmbiguous: Uruchomionych jest wiele gier. Wybierz instancję hostującą świat LAN, aby XMCL mógł ją udostępnić.
+  autoShareAmbiguous: Uruchomionych jest wiele gier. Wybierz instancję hostującą świat LAN, aby Veloce mógł ją udostępnić.
   editSharingScope: Edytuj zakres udostępniania
   gameAvailable: Gra LAN jest dostępna
   joinGame: Dołącz do gry
@@ -1399,7 +1399,7 @@ multiplayer:
   updateSharedInstanceTitle: Zaktualizować udostępnioną instancję?
   addFunds: Dodaj środki
   availableBalance: Dostępne saldo
-  balanceHint: Dostępne na usługi XMCL Together
+  balanceHint: Dostępne na usługi Veloce Together
   billing: Rozliczenia
   billingDescription: Zarządzaj dostępem do przekaźnika, planem Together Home i płatnościami.
   billingError: Nie udało się wczytać rozliczeń Together. Spróbuj ponownie za chwilę.
@@ -1407,9 +1407,9 @@ multiplayer:
   buyTogether: Kup Together
   cancelTogether: Anuluj plan
   checkout: Otwórz płatność Waffo
-  connectionTogetherWarning: Jeden z członków pokoju od pewnego czasu nie może się z Tobą połączyć. Wypróbuj XMCL Together, aby poprawić łączność wszystkich osób w pokoju. Tylko właściciel pokoju potrzebuje Together.
+  connectionTogetherWarning: Jeden z członków pokoju od pewnego czasu nie może się z Tobą połączyć. Wypróbuj Veloce Together, aby poprawić łączność wszystkich osób w pokoju. Tylko właściciel pokoju potrzebuje Together.
   masterPurchaseHint: Tylko właściciel pokoju potrzebuje Together Home, aby poprawić łączność wszystkich osób w pokoju.
-  natTogetherWarning: Twój router może mieć problemy z połączeniem z właścicielem pokoju. Jeśli połączenia się nie powiodą, wypróbuj XMCL Together, aby poprawić łączność między Tobą a znajomymi. Tylko właściciel pokoju musi kupić Together dla pokoju.
+  natTogetherWarning: Twój router może mieć problemy z połączeniem z właścicielem pokoju. Jeśli połączenia się nie powiodą, wypróbuj Veloce Together, aby poprawić łączność między Tobą a znajomymi. Tylko właściciel pokoju musi kupić Together dla pokoju.
   togetherName: Minecraft Together
   trialDescription: Jeden 7-dniowy okres próbny z 1 GB ruchu przez przekaźnik.
   trialTitle: Okres próbny łączności
@@ -1417,7 +1417,7 @@ multiplayer:
   month: miesiąc
   orderStatus: 'Zamówienie Waffo: {status}'
   planDescription: 20 GB zarządzanego ruchu przez przekaźnik miesięcznie oraz rozwiązywanie problemów z paczką modów przez AI.
-  waffoHint: Płatności są bezpiecznie realizowane w Waffo Pancake. XMCL nigdy nie otrzymuje numeru Twojej karty.
+  waffoHint: Płatności są bezpiecznie realizowane w Waffo Pancake. Veloce nigdy nie otrzymuje numeru Twojej karty.
   subscription:
     active: Aktywna
     cancelled: Anulowana
@@ -1427,7 +1427,7 @@ multiplayer:
     available: Dostępny bezpłatny okres próbny
     expired: Okres próbny wykorzystany
     unavailable: Okres próbny niedostępny
-  loginRequiredDescription: Tryb wieloosobowy P2P korzysta z usług online XMCL. Zaloguj się na konto XMCL, aby kontynuować.
+  loginRequiredDescription: Tryb wieloosobowy P2P korzysta z usług online Veloce. Zaloguj się na konto Veloce, aby kontynuować.
   loginRequiredTitle: Zaloguj się do trybu wieloosobowego P2P
   complete: Kompletny
   confirm: Potwierdzenie
@@ -1495,7 +1495,7 @@ multiplayer:
   joinCreatesMissingRoomHint: Jeśli ten pokój nie istnieje, utworzysz go i zostaniesz jego gospodarzem.
   relayConnection: Przekaźnik
   relayAllowanceSummary: Pozostało {remaining} z {total} w tym okresie
-  relayServiceAvailable: Usługa przekaźnika XMCL Together jest dostępna
+  relayServiceAvailable: Usługa przekaźnika Veloce Together jest dostępna
   waitingForMaster: Oczekiwanie na ponowne połączenie gospodarza pokoju
   togetherTagline: "Graj w Minecraft ze znajomymi"
   p2pSettingsSubtitle: "Transport WebRTC, przekaźnik i lokalne przekierowanie portów"
@@ -1542,7 +1542,7 @@ news:
   readMore: Czytaj więcej
   sourceAll: Wszystkie
   sourceMinecraft: Minecraft
-  sourceXmcl: Blog XMCL
+  sourceXmcl: Blog Veloce
 optifineVersion:
   disable: Wyłączanie Optifine
   empty: Optifine nie obsługuje Minecrafta {version}
@@ -1996,8 +1996,8 @@ server:
   version: Serwer wymaga wersji
   versionHint: Wersja Minecraft do pingowania
   worldPreserve: Zachowaj istniejący świat serwera
-  targetTogether: "XMCL Together"
-  targetTogetherHint: "Zarządzany serwer w chmurze przez XMCL Together — wdróż paczkę modów tej instancji i płać tylko za czas działania."
+  targetTogether: "Veloce Together"
+  targetTogetherHint: "Zarządzany serwer w chmurze przez Veloce Together — wdróż paczkę modów tej instancji i płać tylko za czas działania."
 serverStatus:
   nohost: Nie mogę znaleźć hosta!
   ping: Ping...
@@ -2039,9 +2039,9 @@ agent:
   createDatapackItemPrompt: "Pomóż mi stworzyć paczkę danych z przedmiotem 3D i recepturą wytwarzania dla mojego świata."
   createDatapackChipStructure: "Struktura świata"
   createDatapackStructurePrompt: "Pomóż mi zbudować schemat budowli i zapakować go jako naturalnie generowaną strukturę w paczce danych."
-  accessRequiredHint: Zdobądź subskrypcję XMCL lub skonfiguruj własnego dostawcę AI w ustawieniach.
-  subscribeXmcl: Subskrybuj XMCL
-  notConfiguredHint: Ustaw klucz API, model i endpoint zgodny z OpenAI w Ustawienia → Ogólne → Agent AI. Na przykład użyj OpenAI albo bramki zgodnej z Claude.
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
+  subscribeXmcl: Configure AI provider
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
   abort: Zatrzymaj generowanie
   callingTool: wywoływanie {name}…
   confirmAccept: Kontynuuj
@@ -2089,7 +2089,7 @@ agent:
   passiveModDiagnosisSummary: Sprawdzono {checked} modów · {incompatibilities} niezgodności · {duplicates} duplikatów
   passiveModDuplicate: 'Duplikat {mod}: {files}'
   passiveModInstalled: zainstalowano {version}
-  title: Asystent XMCL
+  title: Asystent Veloce
   statusDisabled: Wyłączono — zaloguj się lub skonfiguruj dostawcę
   reset: Nowy czat
   thinking: Myślenie…
@@ -2100,7 +2100,7 @@ agent:
   suggestion2: Moje mody ulegają awarii — znajdź przyczynę i powiedz mi, jak to naprawić
   suggestion3: 'Zbuduj paczkę modów: znajdź mody dla wybranej funkcji i zainstaluj je w tej instancji'
   toggleHint: aby przełączyć
-  aiBalanceInsufficient: "Twoje saldo XMCL Together jest niewystarczające na dodatkową diagnostykę AI. Doładuj konto w Tryb wieloosobowy → Rozliczenia."
+  aiBalanceInsufficient: "Twoje saldo Veloce Together jest niewystarczające na dodatkową diagnostykę AI. Doładuj konto w Tryb wieloosobowy → Rozliczenia."
 setting:
   aiAgentApiKeyDescription: Skonfiguruj dostawcę zgodnego z OpenAI, takiego jak OpenAI lub bramka dla Claude. Klucz jest przechowywany lokalnie na tym urządzeniu.
   aiAgentApiKeyPlaceholder: Wklej klucz API…
@@ -2121,7 +2121,7 @@ setting:
   about: O launcherze
   aboutBmclDescription: BMCL API zapewnia wygodne pobieranie dla chińskich użytkowników
   aboutContributors: 🧑‍💻 Współpracownicy 🧑‍💻
-  aboutDenoDescription: XMCL wykorzystuje bezproblemową platformę Deno Deploy dla bezserwerowych aplikacji JavaScript
+  aboutDenoDescription: Veloce wykorzystuje bezproblemową platformę Deno Deploy dla bezserwerowych aplikacji JavaScript
   aboutLauncherNotice: NIE JEST TO OFICJALNY PRODUKT MINECRAFT. NIE ZATWIERDZONY ANI NIE POWIĄZANY Z MOJANG LUB MICROSOFT.
   aboutLicense: LICENCJA MIT
   aboutLicenseInfo: Bezpłatne podpisywanie kodu w systemie Windows dostarczone przez SignPath.io, certyfikat SignPath Foundation
@@ -2198,16 +2198,16 @@ setting:
   developerMode: Tryb dewelopera
   developerModeDescription: Tryb deweloperski jest przeznaczony do testowania własnych modów
   apiEnvironment: Środowisko API
-  apiEnvironmentDescription: 'Wybierz środowisko backendu XMCL, z którym chcesz się połączyć. Staging używa odizolowanych serwerów testowych i osobnych sesji konta; zastosowanie wymaga ponownego uruchomienia.'
+  apiEnvironmentDescription: 'Wybierz środowisko backendu Veloce, z którym chcesz się połączyć. Staging używa odizolowanych serwerów testowych i osobnych sesji konta; zastosowanie wymaga ponownego uruchomienia.'
   apiEnvironmentOverriddenDescription: Kontrolowane przez zmienną środowiskową XMCL_API_ENV dla tej sesji.
   apiEnvironmentProduction: Produkcja (xmcl.app)
   apiEnvironmentStaging: 'Staging (*-staging.xmcl.app)'
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: 'Połączono z API XMCL Staging (api/ai/signaling-staging.xmcl.app). Kliknij, aby otworzyć Ustawienia.'
-  apiEnvironmentRestartHint: 'Uruchom ponownie XMCL, aby zastosować nowe środowisko API.'
+  apiEnvironmentStagingTooltip: 'Połączono z API Veloce Staging (api/ai/signaling-staging.xmcl.app). Kliknij, aby otworzyć Ustawienia.'
+  apiEnvironmentRestartHint: 'Uruchom ponownie Veloce, aby zastosować nowe środowisko API.'
   apiEnvironmentRestartNow: Uruchom ponownie teraz
   disableTelemetry: Wyłącz telemetrię
-  disableTelemetryDescription: XMCL będzie zbierać zdarzenia uruchomienia gry i logowania użytkownika.
+  disableTelemetryDescription: Veloce będzie zbierać zdarzenia uruchomienia gry i logowania użytkownika.
   enableDedicatedGPUOptimization: Przypisanie dedykowanego układu GPU
   enableDedicatedGPUOptimizationDescription: Ta opcja przypisze dedykowany procesor graficzny do procesu Minecraft.
   enableDiscord: Włącz status na Discordzie
@@ -2451,11 +2451,11 @@ setting:
   aiAgentModelDescription: Nazwa modelu do wysyłania w zapytaniach chat completions.
   appImageUpdateMode: Zarządzanie aktualizacjami AppImage
   appImageExternalMode: Zewnętrzny menedżer / ręczna wymiana (domyślnie)
-  appImageSelfMode: Zarządzane przez XMCL (zarządzam tym AppImage)
+  appImageSelfMode: Zarządzane przez Veloce (zarządzam tym AppImage)
   appImageAutoDownload: Automatycznie pobieraj aktualizacje
   appImageAutoInstall: Zainstaluj pobrane aktualizacje przy zamykaniu
-  appImageExternalUpdateHint: Jeśli instalacja odbyła się przez menedżer aplikacji, aktualizuj za jego pomocą i zachowaj tryb zewnętrzny. W przeciwnym razie samodzielnie zastąp plik AppImage w jego obecnej lokalizacji. W trybie zewnętrznym XMCL nie pobiera ani nie instaluje aktualizacji oraz nie zmienia wpisów menedżera aplikacji ani skrótów na pulpicie.
-  appImageSelfUpdateHint: Wybierz tryb samodzielnego zarządzania tylko dla pliku AppImage, którym zarządzasz samodzielnie, a nie za pomocą menedżera aplikacji. Wbudowane aktualizacje wymagają bezwzględnej ścieżki do AppImage bez numeru wersji w nazwie pliku (na przykład xmcl.AppImage). Jeśli nazwa zawiera wersję, taką jak 0.73.0, zamknij XMCL, samodzielnie zmień nazwę pliku, zaktualizuj swój skrót na pulpicie, aby wskazywał tę stałą ścieżkę, i ponownie uruchom aplikację. Do tego czasu aktualizacje pozostaną ręczne. XMCL nie zmieni nazw plików za Ciebie. Po zmianie trybu ponownie sprawdź dostępność aktualizacji.
+  appImageExternalUpdateHint: Jeśli instalacja odbyła się przez menedżer aplikacji, aktualizuj za jego pomocą i zachowaj tryb zewnętrzny. W przeciwnym razie samodzielnie zastąp plik AppImage w jego obecnej lokalizacji. W trybie zewnętrznym Veloce nie pobiera ani nie instaluje aktualizacji oraz nie zmienia wpisów menedżera aplikacji ani skrótów na pulpicie.
+  appImageSelfUpdateHint: Wybierz tryb samodzielnego zarządzania tylko dla pliku AppImage, którym zarządzasz samodzielnie, a nie za pomocą menedżera aplikacji. Wbudowane aktualizacje wymagają bezwzględnej ścieżki do AppImage bez numeru wersji w nazwie pliku (na przykład xmcl.AppImage). Jeśli nazwa zawiera wersję, taką jak 0.73.0, zamknij Veloce, samodzielnie zmień nazwę pliku, zaktualizuj swój skrót na pulpicie, aby wskazywał tę stałą ścieżkę, i ponownie uruchom aplikację. Do tego czasu aktualizacje pozostaną ręczne. Veloce nie zmieni nazw plików za Ciebie. Po zmianie trybu ponownie sprawdź dostępność aktualizacji.
 settingLabel:
   global: Globalne
   globalHint: To ustawienie będzie zgodne z ustawieniem globalnym
@@ -2483,7 +2483,7 @@ setup:
   welcome:
     name: Welcome
     subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
-    title: Welcome to X Minecraft Launcher
+    title: Welcome to Veloce
   intent:
     multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
     profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
@@ -2492,7 +2492,7 @@ setup:
     focusLayout: Focus Layout
     livePreview: Live Preview
     storyTitle: Tailor your launcher
-    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    description: Choose how you mainly use Veloce. We will tailor your initial sidebar and home layout accordingly.
     items:
       builder:
         desc: Blueprints, shaders, resource packs and creative worlds
@@ -2567,7 +2567,7 @@ setup:
   dataRoot:
     change: Change
     compactLabel: Game data will be stored at {path}
-    description: Główny katalog danych nie jest zwykłym katalogiem .minecraft. Ponieważ struktura katalogów danych XMCL różni się od struktury katalogu vanilla, nie zalecamy używania wspólnego katalogu .minecraft jako katalogu głównego danych.
+    description: Główny katalog danych nie jest zwykłym katalogiem .minecraft. Ponieważ struktura katalogów danych Veloce różni się od struktury katalogu vanilla, nie zalecamy używania wspólnego katalogu .minecraft jako katalogu głównego danych.
     drives: Polecane lokalizacje
     name: Ustaw katalog danych
   defaultLayoutDescription: Domyślny układ stara się wzmocnić koncepcję "instancji" gry. To przypomina aplikacje takie jak Discord. Jest również inspirowany innymi aplikacjami do uruchamiania gier jak Steam itp.
@@ -2724,8 +2724,8 @@ theme:
   selectImage: Wybierz obraz
   selectMusic: Wybierz muzykę
   selectVideo: Wybierz wideo
-  title: XMCL
-title: XMCL
+  title: Veloce
+title: Veloce
 transportType:
   host: Kandydat na gospodarza
   prflx: Refleksyjny kandydat na rówieśnika
@@ -3084,7 +3084,7 @@ gamepad:
   steamAddedNotify: Launcher został pomyślnie dodany do biblioteki Steam! Uruchom ponownie Steam, aby go zobaczyć.
   steamAlreadyAddedNotify: Launcher jest już w Twojej bibliotece Steam.
   steamDeckTitle: Wykryto Steam Deck
-  steamDeckDesc: Wykryliśmy, że korzystasz ze Steam Deck. Czy chcesz dodać XMCL do biblioteki Steam jako grę spoza Steam, aby uzyskać pełną integrację nakładki Steam i kontrolera w trybie gry?
+  steamDeckDesc: Wykryliśmy, że korzystasz ze Steam Deck. Czy chcesz dodać Veloce do biblioteki Steam jako grę spoza Steam, aby uzyskać pełną integrację nakładki Steam i kontrolera w trybie gry?
   steamDeckAddBtn: Dodaj do Steam ({btn})
   steamDeckCancelBtn: Anuluj ({btn})
   disconnected: Kontroler odłączony
@@ -3356,10 +3356,10 @@ shareProfile:
   actionTooltip: 'Udostępnij link do paczki modów'
   title: 'Udostępnij profil paczki modów'
   loginRequiredTitle: 'Zaloguj się, aby udostępnić paczkę modów'
-  loginRequiredDescription: 'Zaloguj się na konto XMCL, aby tworzyć i aktualizować link do paczki modów dla znajomych.'
+  loginRequiredDescription: 'Zaloguj się na konto Veloce, aby tworzyć i aktualizować link do paczki modów dla znajomych.'
   scanningMods: 'Skanowanie modów w tym profilu...'
   whatWillBeUploadedTitle: 'Co zostanie przesłane'
-  uploadDestinationNotice: 'Lekki plik tekstowy JSON z profilem zostanie zapisany w chmurze XMCL ({host}).'
+  uploadDestinationNotice: 'Lekki plik tekstowy JSON z profilem zostanie zapisany w chmurze Veloce ({host}).'
   uploadIncludes: 'Zawiera: nazwę profilu, wersje Minecrafta {mc} / loadera modów oraz {count} odnośników do modów z Modrinth / CurseForge.'
   uploadExcludes: 'Nie zawiera: zapisów światów, plików konfiguracyjnych, paczek zasobów ani modów tylko lokalnych.'
   publicReadNotice: 'Każdy z linkiem może zaimportować i synchronizować aktualizacje bez logowania.'
@@ -3369,7 +3369,7 @@ shareProfile:
   revisionLabel: 'Wersja #{revision}'
   copyLink: 'Kopiuj link'
   copied: 'Skopiowano'
-  friendPasteHint: 'Wyślij ten link znajomemu — skopiowanie go i przełączenie na XMCL (lub wklejenie w XMCL) automatycznie otworzy okno importu i utrzyma synchronizację.'
+  friendPasteHint: 'Wyślij ten link znajomemu — skopiowanie go i przełączenie na Veloce (lub wklejenie w Veloce) automatycznie otworzy okno importu i utrzyma synchronizację.'
   createLink: 'Utwórz link udostępniania'
   updateLink: 'Zaktualizuj link'
   stopSharing: 'Zatrzymaj udostępnianie'
@@ -3435,7 +3435,7 @@ dedicatedServer:
   address: "Adres serwera"
   lastSaved: "Ostatnia kopia świata: {size} · {time}"
   noSnapshotYet: "Nowy świat zostanie utworzony przy pierwszym uruchomieniu."
-  signInRequired: "Zaloguj się na konto XMCL, aby zarządzać serwerami dedykowanymi."
+  signInRequired: "Zaloguj się na konto Veloce, aby zarządzać serwerami dedykowanymi."
   unavailable: "Serwery dedykowane nie są włączone w tym środowisku API."
   loadError: "Nie udało się wczytać serwerów dedykowanych."
   createError: "Nie udało się utworzyć serwera dedykowanego."
@@ -3498,9 +3498,9 @@ dedicatedServer:
   connectionAddressLabel: "Adres serwera / IP"
   addressPendingHint: "Nie ustawiono własnej domeny — adres IP pojawi się po uruchomieniu lub ustaw stałą domenę teraz."
   directIpShort: "Bezpośrednie IP:"
-  signInTitle: "Zaloguj się do XMCL Together"
+  signInTitle: "Zaloguj się do Veloce Together"
   goToTogether: "Przejdź do Together"
-  deployInstanceTitle: "Wdróż tę instancję w XMCL Together"
+  deployInstanceTitle: "Wdróż tę instancję w Veloce Together"
   deployInstanceDescription: "Wybierz plan, aby utworzyć dedykowany serwer w chmurze i bezpośrednio wdrożyć paczkę modów tej instancji."
   linkExistingServer: "Lub połącz istniejący nieprzypisany serwer:"
   linkExistingServerAction: "Połącz serwer"
@@ -3649,10 +3649,10 @@ dedicatedServer:
   gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
   pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
   advancedBadge: "Advanced"
-  localNudgeTitle: "Local server ready? Move it to XMCL Together in one click"
+  localNudgeTitle: "Local server ready? Move it to Veloce Together in one click"
   localNudgeDescription: "Bring your selected server mods, configs, and world straight to the cloud—pay only while playing, no port forwarding needed."
   localNudgeDescriptionWithAssets: "Ready to migrate: {assets}. Keep your exact setup in the cloud—pay only while playing, no port forwarding needed."
-  localNudgeAction: "Move to XMCL Together"
+  localNudgeAction: "Move to Veloce Together"
   migrationModsShort: "{count} server mods"
   migrationConfigsShort: "{count} config files"
   migrationLocalWorldShort: "Local server world"
