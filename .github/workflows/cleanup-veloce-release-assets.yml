@@ -31,31 +31,32 @@ jobs:
               throw new Error(`Refusing to clean draft release ${tag}`)
             }
 
-            // Keep one easy-to-find installer per desktop platform, with both
-            // macOS CPU architectures supported:
-            // - Windows x64: NSIS installer
-            // - macOS x64 + arm64: DMG installers
-            // - Linux x64: AppImage
             const keepPackages = new Set([
               'Veloce-0.76.2-win32-x64.exe',
               'Veloce-0.76.2-x64.dmg',
               'Veloce-0.76.2-arm64.dmg',
               'Veloce-0.76.2-linux-x86_64.AppImage',
             ])
+            const installerExtensions = [
+              '.exe', '.dmg', '.AppImage', '.deb', '.rpm', '.pacman', '.tar.xz',
+            ]
 
-            // Keep all app.asar payloads, their gzip/checksum companions,
-            // latest*.yml feeds, manifest.json, and retained installer
-            // blockmaps. These support existing clients and updates.
-            const packagePattern = /^Veloce-0\\.76\\.2-.*\\.(?:exe|dmg|AppImage|deb|rpm|pacman|tar\\.xz)(?:\\.sha256)?$/i
+            // Keep updater payloads, feeds, hashes for app.asar, manifest and
+            // blockmaps. Only the four main user-facing installer files stay.
             const redundant = release.assets.filter(({ name }) => {
               if (name === 'builder-debug.yml') return true
-              if (!packagePattern.test(name)) return false
+              if (!name.startsWith('Veloce-0.76.2-')) return false
+
+              const packageExtension = installerExtensions.find((ext) =>
+                name.endsWith(ext) || name.endsWith(`${ext}.sha256`)
+              )
+              if (!packageExtension) return false
               if (name.endsWith('.sha256')) return true
               return !keepPackages.has(name)
             })
 
             core.info(`Found ${release.assets.length} release assets.`)
-            core.info(`Keeping main installers: ${[...keepPackages].join(', ')}`)
+            core.info(`Keeping only these installers: ${[...keepPackages].join(', ')}`)
             core.info(`Removing ${redundant.length} alternate installer/checksum assets.`)
 
             for (const asset of redundant) {
