@@ -2,7 +2,7 @@
     "name": "veloce-mc",
     "private": true,
     "main": "./index.js",
-    "version": "0.76.0",
+    "version": "0.76.1",
     "author": "ci010 <cijhn@hotmail.com>",
     "description": "Veloce - Minecraft Launcher",
     "license": "MIT",
