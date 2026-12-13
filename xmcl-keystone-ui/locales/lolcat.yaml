@@ -96,9 +96,9 @@ backup:
   noInstancesFound: NO INSTANCES FOUND IN LAUNCHER.
   excludeLibrariesNotice: CORE LIBRARY FILES, MINECRAFT ASSETS, AND TEMPORARY CACHES ARE EXCLUDED AUTOMATICALLY TO KEEP THE ARCHIVE COMPACT. THEY WILL BE DOWNLOADED AUTOMATICALLY WHEN LAUNCHED.
   create: MEK BACKUP
-  createTitle: CREATE XMCL BACKUP ARCHIVE
-  saveDialogTitle: SAVE XMCL BACKUP ARCHIVE
-  fileFilterName: XMCL BACKUP ARCHIVE (*.xmclbackup, *.zip)
+  createTitle: CREATE Veloce BACKUP ARCHIVE
+  saveDialogTitle: SAVE Veloce BACKUP ARCHIVE
+  fileFilterName: Veloce BACKUP ARCHIVE (*.xmclbackup, *.zip)
   createError: FAILED TO CREATE BACKUP
   loadManifestError: FAILED TO READ BACKUP ARCHIVE
   restore: BRING BAK
@@ -137,9 +137,9 @@ backup:
   stageLabel: 'STAGE: {stage}'
   searchInstancesPlaceholder: SEARCH INSTANCES BY NAME OR VERSION...
   selectBackupFilePrompt: SELECT A BACKUP ARCHIVE TO RESTORE
-  selectBackupFileDescription: CHOOSE A .xmclbackup OR .zip FILE CONTAINING YOUR SAVED XMCL DATA AND INSTANCES.
+  selectBackupFileDescription: CHOOSE A .xmclbackup OR .zip FILE CONTAINING YOUR SAVED Veloce DATA AND INSTANCES.
   selectFile: CHOOSE FILE
-  selectBackupFileTitle: OPEN XMCL BACKUP ARCHIVE
+  selectBackupFileTitle: OPEN Veloce BACKUP ARCHIVE
   createdOn: CREATED ON {date}
   changeFile: CHANGE FILE
   dataToRestore: DATA TO RESTORE
@@ -467,7 +467,7 @@ feedback:
   qqDescription: 'ENTER DA FEEDBACK QQ GROUP AN DIRECT TALK WITH AUTHORZ. GROUP NUMBR: {number}'
   qqEnterGroup: JOIN
   reddit: REDDIT
-  redditDescription: JOIN TEH r/XMCL SUBREDDIT KAN COMMUNITI
+  redditDescription: JOIN TEH r/Veloce SUBREDDIT KAN COMMUNITI
 fileDetail:
   fileSize: FILE SIZE
   filesize: FILE SIZE
@@ -496,7 +496,7 @@ importModpack:
   selectVersionDescription: 'PICK TEH VERSHUN OF {name} TO INSTALL:'
   pmcProtected: PLANET MINECRAFT IZ GUARDED BY CLOUDFLARE. PLZ COPY DIRECT DOWNLOD OR MIRROR LINK FROM TEH PAGE.
   netdiskTitle: CLOUD DRIVE DOWNLOD
-  netdiskDescription: DIS MODPACK VERSHUN LIVES ON AN OUTSIDE CLOUD DRIVE. CLICK BELOW TO OPEN DOWNLOD PAGE IN UR BROWSER, THEN DRAG AN DROP TEH DOWNLOADED .zip OR .mrpack INTO XMCL.
+  netdiskDescription: DIS MODPACK VERSHUN LIVES ON AN OUTSIDE CLOUD DRIVE. CLICK BELOW TO OPEN DOWNLOD PAGE IN UR BROWSER, THEN DRAG AN DROP TEH DOWNLOADED .zip OR .mrpack INTO Veloce.
   openNetdisk: OPEN CLOUD DRIVE
   netdiskOpened: CLOUD DRIVE LINK OPENED IN UR BROWSER AN COPIED TO CLIPBOARD.
   noReleasesFound: NO .mrpack OR .zip MODPACK RELEASEZ FOUND IN DIS REPO.
@@ -675,7 +675,7 @@ instances:
   addMMCDescription: IMPORT EXISTING MULTIMC INSTANCE. U NEED TO PICK DA DATA FOLDR FROM MULTIMC.
   addModrinthDescription: IMPORT EXISTING MODRINTH INSTANCE. U NEED TO PICK DA MODRINTH ROOT DATA FOLDR.
   addVanilla: MAKE FROM VANILLA-LIKE MINECWAFT
-  addVanillaDescription: IMPORT FROM COMMON .MINECRAFT FOLDR. THIS WILL DUPLCIATE DA ORIGINAL GAME PROFILE TO XMCL.
+  addVanillaDescription: IMPORT FROM COMMON .MINECRAFT FOLDR. THIS WILL DUPLCIATE DA ORIGINAL GAME PROFILE TO Veloce.
   fix: REPAIR
   folder: FOLDER
   folderSetting: FOLDR SETTINGZ
@@ -701,7 +701,7 @@ java:
   importedJavaHint: HOOMAN IMPORTED FRUM A FILE
   importFromFile: IMPORT JAVA FROM FILE
   internalJava: INSIDE JAVA
-  internalJavaHint: XMCL PUT IT HEER
+  internalJavaHint: Veloce PUT IT HEER
   invalid: BAD JAVA LOCASHUN
   location: JAVA LOCASHUN
   maxMemory: MAX MEMRY
@@ -770,9 +770,9 @@ launchBlocked:
     title: FAIL TO START GAME PROCESS
   unexpectedText: THIS IS UNEXPECTED. U CAN RESTART DA LAWNCHER TO MITIGATE DA ISSUE. PLZ CONTACT AUTHOR IF THIS ISSUE HAPPENS AGAIN.
   launchLinuxDisplayUnavailable:
-    environmentMissing: XMCL COULD NOT RECOVER X11 DISPLAY INFO FROM UR DESKTOP SESSHUN. RESTART XMCL FROM TERMINAL OR SIGN OUT N IN AGAIN.
-    noGraphicalSession: XMCL IZ NOT RUNNIN IN A GRAPHICAL DESKTOP SESSHUN. START XMCL FROM DESKTOP SESSHUN BEFORE LAUNCHIN MINECWAFT.
-    sandboxDenied: TEH APP SANDBOX CANNOT ACCESS X11. GRANT XMCL ACCESS 2 X11 SOCKET IN FLATPAK PERMISSIONZ, DEN RESTART XMCL.
+    environmentMissing: Veloce COULD NOT RECOVER X11 DISPLAY INFO FROM UR DESKTOP SESSHUN. RESTART Veloce FROM TERMINAL OR SIGN OUT N IN AGAIN.
+    noGraphicalSession: Veloce IZ NOT RUNNIN IN A GRAPHICAL DESKTOP SESSHUN. START Veloce FROM DESKTOP SESSHUN BEFORE LAUNCHIN MINECWAFT.
+    sandboxDenied: TEH APP SANDBOX CANNOT ACCESS X11. GRANT Veloce ACCESS 2 X11 SOCKET IN FLATPAK PERMISSIONZ, DEN RESTART Veloce.
     title: X11 DISPLAY NOT FOUND
     xwaylandMissing: MINECWAFT NEEDZ XWAYLAND IN DIS WAYLAND SESSHUN. INSTALL XWAYLAND PACKAGE 4 UR LINUX, DEN SIGN IN AGAIN.
     xwaylandNotRunning: XWAYLAND IZ INSTALLED BUT X11 DISPLAY IZ NOT RUNNIN. ENABLE XWAYLAND IN COMPOSITR SETTINGS N SIGN IN AGAIN.
@@ -1303,7 +1303,7 @@ multiplayer:
   openConsumerPortal: OPEN CONSUMR PORTAL
   refundHint: NEED REFUND? VISIT WAFFO CONSUMR PORTAL TO MANAGE UR ORDERS AN SUBSCRIPSHUNS.
   togetherSupportHint: IF MULTIPLAYR NO WERK, JOIN R DISCORD AN CONTACT TEH DEV TEAM. WE HALP FIX IT.
-  autoShareAmbiguous: MANY GAEMS R RUNNIN. CHOOZ TEH INSTANCE HOSTIN TEH LAN WORLD SO XMCL CAN SHARE IT.
+  autoShareAmbiguous: MANY GAEMS R RUNNIN. CHOOZ TEH INSTANCE HOSTIN TEH LAN WORLD SO Veloce CAN SHARE IT.
   editSharingScope: EDIT SHARIN RANGE
   gameAvailable: LAN GAEM IZ HERE
   joinGame: JOIN GAEM
@@ -1313,7 +1313,7 @@ multiplayer:
   updateSharedInstanceTitle: UPDAET SHARED INSTANCE?
   addFunds: ADD MOAR FUNDS
   availableBalance: FUNDS NAO AVAILABLE
-  balanceHint: USABLE FOR XMCL TOGETHER SERVICEZ
+  balanceHint: USABLE FOR Veloce TOGETHER SERVICEZ
   billing: BILLZ
   billingDescription: MANAGE RELAY ACCESS, UR TOGETHER HOME PLAN, AND PAYZ.
   billingError: TOGETHER BILLZ CUD NOT LOAD. TRY AGAIN IN A LIL MOMENT.
@@ -1321,9 +1321,9 @@ multiplayer:
   buyTogether: BUY TOGETHER
   cancelTogether: CANCEL PLAN
   checkout: OPEN WAFFO CHECKOUT
-  connectionTogetherWarning: ROOM MEMBER HAZ BEEN UNABLE TO CONNECT TO U FUR A WHILE. TRY XMCL TOGETHER TO MAKE CONNECTIVITY BETTER FUR EVERYBUDDY IN TEH ROOM. ONLY TEH ROOM MASTER NEEDS TOGETHER.
+  connectionTogetherWarning: ROOM MEMBER HAZ BEEN UNABLE TO CONNECT TO U FUR A WHILE. TRY Veloce TOGETHER TO MAKE CONNECTIVITY BETTER FUR EVERYBUDDY IN TEH ROOM. ONLY TEH ROOM MASTER NEEDS TOGETHER.
   masterPurchaseHint: ONLY TEH ROOM MASTER NEEDS TOGETHER HOME TO MAKE CONNECTIVITY BETTER FUR EVERYBUDDY IN TEH ROOM.
-  natTogetherWarning: UR ROUTER MAY HAF TROUBLE CONNECTING TO TEH ROOM MASTER. IF CONNECTIONS FAIL, TRY XMCL TOGETHER TO IMPROVE CONNECTIVITY BETWEEN U AND UR FRENZ. ONLY TEH ROOM MASTER NEEDS TO BUY TOGETHER FUR TEH ROOM.
+  natTogetherWarning: UR ROUTER MAY HAF TROUBLE CONNECTING TO TEH ROOM MASTER. IF CONNECTIONS FAIL, TRY Veloce TOGETHER TO IMPROVE CONNECTIVITY BETWEEN U AND UR FRENZ. ONLY TEH ROOM MASTER NEEDS TO BUY TOGETHER FUR TEH ROOM.
   togetherName: MINECRAFT TOGETHER
   trialDescription: ONE 7-DAY TRIAL WITH 1 GB RELAY TRAFFIC. MUCH CONNECT.
   trialTitle: CONNECTIVITY TRIAL
@@ -1331,7 +1331,7 @@ multiplayer:
   month: MONTH
   orderStatus: 'WAFFO ORDER: {status}'
   planDescription: 20 GB MANAGED RELAY TRAFFIC EVERY MONTH, PLUS AI TROUBLESHOOTING FUR UR MODPACK.
-  waffoHint: PAYMENTS HAPPEN SECURELY ON WAFFO PANCAKE. XMCL NEVER GETS UR CARD NUMBER, PROMISE.
+  waffoHint: PAYMENTS HAPPEN SECURELY ON WAFFO PANCAKE. Veloce NEVER GETS UR CARD NUMBER, PROMISE.
   subscription:
     active: ACTIVE NAO
     cancelled: CANCELLED NAO
@@ -1341,7 +1341,7 @@ multiplayer:
     available: FREE TRIAL AVAILABLE, YAY
     expired: TRIAL USED UP
     unavailable: TRIAL UNAVAILABLE NAO
-  loginRequiredDescription: P2P MULTIPLAYER USES XMCL ONLINEZ. SIGN IN 2 AN XMCL ACCOUNT 2 CONTINUE.
+  loginRequiredDescription: P2P MULTIPLAYER USES Veloce ONLINEZ. SIGN IN 2 AN Veloce ACCOUNT 2 CONTINUE.
   loginRequiredTitle: SIGN IN 4 P2P MULTIPLAYER
   complete: COMPLETE
   confirm: CONFIRM
@@ -1401,7 +1401,7 @@ multiplayer:
   joinCreatesMissingRoomHint: IF DIS ROOM DOES NOT EXIST, U WILL MAEK IT N BE MASTR.
   relayConnection: RELAY
   relayAllowanceSummary: '{remaining} LEFT OF {total} DIS PERIOD'
-  relayServiceAvailable: XMCL TOGETHR RELAY SERVICE AVAILABLE
+  relayServiceAvailable: Veloce TOGETHR RELAY SERVICE AVAILABLE
   waitingForMaster: WAITIN 4 ROOM MASTR 2 RECONNECT
   togetherTagline: "Play Minecraft wif frenz"
   p2pSettingsSubtitle: "WebRTC tubes, relay, an local portz"
@@ -1448,7 +1448,7 @@ news:
   readMore: READ MORE
   sourceAll: ALL
   sourceMinecraft: Minecraft
-  sourceXmcl: XMCL BLOGZ
+  sourceXmcl: Veloce BLOGZ
 optifineVersion:
   disable: DISABL OPTIFINE
   empty: OPTIFINE DOES NOT SUPPORT MINECWAFT {version}
@@ -1869,8 +1869,8 @@ server:
   version: SERVER REQUIRES VERSHUN
   versionHint: TEH MINECWAFT VERSHUN TO PING
   worldPreserve: KEEP TARGET WORLD
-  targetTogether: "XMCL Together"
-  targetTogetherHint: "Cloud servur via XMCL Together — deploy dis modpack an pay only wen runnin."
+  targetTogether: "Veloce Together"
+  targetTogetherHint: "Cloud servur via Veloce Together — deploy dis modpack an pay only wen runnin."
 serverStatus:
   nohost: CANNOT FIND HOST!
   ping: PING...
@@ -1912,9 +1912,9 @@ agent:
   createDatapackItemPrompt: "Halp me make a data pack wif a custom 3D item n crafting recipe for mah world."
   createDatapackChipStructure: "Worldgen structure"
   createDatapackStructurePrompt: "Halp me build a structure blueprint n pack it as a naturally spawning worldgen data pack."
-  accessRequiredHint: GIT XMCL SUBSCRIPSHUN OR SET UP UR OWN AI PROVIDER IN SETTINGS.
-  subscribeXmcl: SUBSCRIBE 2 XMCL
-  notConfiguredHint: SET AN API KEY, MODEL AN OPENAI-COMPATIBL ENDPOINT IN SETTINGZ → GENERAL → AI AGENT. FUR EXAMPL, USE OPENAI OR A CLAUDE-COMPATIBL GATEWAY.
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
+  subscribeXmcl: Configure AI provider
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
   abort: STOP MAKIN DIS
   callingTool: CALLIN {name}…
   confirmAccept: KTHXBAI CONTINUE
@@ -1962,7 +1962,7 @@ agent:
   passiveModDiagnosisSummary: '{checked} MODZ CHECKED · {incompatibilities} INKOMPATIBILITIES · {duplicates} DUPLICATES'
   passiveModDuplicate: 'DUPLICATE {mod}: {files}'
   passiveModInstalled: INSTALLED {version}
-  title: XMCL HALPR
+  title: Veloce HALPR
   statusDisabled: DISABLED — LOG IN OR SET UP PROVIDER
   reset: NU CHAT
   thinking: CAT THINKIN…
@@ -1973,7 +1973,7 @@ agent:
   suggestion2: MY MODZ R CRASHIN — FIND WHY N HALP ME FIX IT
   suggestion3: 'MAEK A MODPACK: FIND MODZ I WANT N PUT IN DIS GAEM'
   toggleHint: 2 TOGGLE
-  aiBalanceInsufficient: "Ur XMCL Togethr moneys iz too low for moar AI fixin. Plz add moneys in Multiplayr → Billin."
+  aiBalanceInsufficient: "Ur Veloce Togethr moneys iz too low for moar AI fixin. Plz add moneys in Multiplayr → Billin."
 setting:
   aboutLauncherNotice: NOT AN OFFICIAL MINECRAFT PRODUCTZ. NOT APPROVED BY OR ASSOCIATED WIF MOJANG OR MICROSOFT.
   aiAgentApiKeyDescription: CONFIGUR AN OPENAI-COMPATIBL PROVIDR, SUCH AS OPENAI OR A GATEWAY FUR CLAUDE. TEH KEY IZ STORED LOCALY ON DIS DEVICE.
@@ -1995,7 +1995,7 @@ setting:
   about: ABOUT
   aboutBmclDescription: BMCL API PROVIDEZ CONVENEENT DOWNLODZ FUR USRZ IN CHINEEZ MAINLUND
   aboutContributors: 🧑‍💻 CONTRUBUTORS 🧑‍💻
-  aboutDenoDescription: XMCL LEVERAGEZ DENO DEPLOY'S HASSEL-FRU PLATFURM FUR SERVERLUS JAVASCRIPT APPLICASHUNZ
+  aboutDenoDescription: Veloce LEVERAGEZ DENO DEPLOY'S HASSEL-FRU PLATFURM FUR SERVERLUS JAVASCRIPT APPLICASHUNZ
   aboutLicense: MIT LICENSE
   aboutLicenseInfo: FRU CUD SINING ON WUNDUZ PROVDED BI SIGNPATH.IO, CERTIFICAT BI SIGNPATH FUNDASHUN
   aboutSponsors: 😇 SPONORZ 😇
@@ -2058,16 +2058,16 @@ setting:
   developerMode: DEVELOPR MODE
   developerModeDescription: DEVELOPR MODE IS FUR TESTING UR OWN MODZ
   apiEnvironment: API ENVIRONMNT
-  apiEnvironmentDescription: PICK WHICH XMCL BACKEND 2 CONNECT 2. STAGING USES SEPARATE TEST SERVRZ N ACCOUNT SESHUNZ; GOTTA RESTART 2 APPLY.
+  apiEnvironmentDescription: PICK WHICH Veloce BACKEND 2 CONNECT 2. STAGING USES SEPARATE TEST SERVRZ N ACCOUNT SESHUNZ; GOTTA RESTART 2 APPLY.
   apiEnvironmentOverriddenDescription: CONTROLLED BY XMCL_API_ENV ENV VAR 4 DIS SESHUN.
   apiEnvironmentProduction: PRODUKSHUN (xmcl.app)
   apiEnvironmentStaging: 'STAGING (*-staging.xmcl.app)'
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: CONNECTD 2 XMCL STAGING APIZ (api/ai/signaling-staging.xmcl.app). CLICK 2 OPEN SETTINZ.
-  apiEnvironmentRestartHint: RESTART XMCL 2 APPLY NEW API ENVIRONMNT.
+  apiEnvironmentStagingTooltip: CONNECTD 2 Veloce STAGING APIZ (api/ai/signaling-staging.xmcl.app). CLICK 2 OPEN SETTINZ.
+  apiEnvironmentRestartHint: RESTART Veloce 2 APPLY NEW API ENVIRONMNT.
   apiEnvironmentRestartNow: RESTART NAO
   disableTelemetry: DISABL TELEMETRY
-  disableTelemetryDescription: XMCL WILL COLLECT DA GAME LAUNCH AN USER LOGIN EVENTS.
+  disableTelemetryDescription: Veloce WILL COLLECT DA GAME LAUNCH AN USER LOGIN EVENTS.
   enableDedicatedGPUOptimization: ASSIGN DEDICATED GPU
   enableDedicatedGPUOptimizationDescription: THIS OPSHUN WILL ASSIGN DEDICATED GPU TO MINECWAFT PROCESS.
   enableDiscord: ENABL DISCORD PRESENCE
@@ -2325,11 +2325,11 @@ setting:
   sidebarShowOnlyPinnedHint: ONLY DISPLAY PINNED GAEMS IN SIDEBAR
   appImageUpdateMode: APPIMAGE UPDATE BOSS
   appImageExternalMode: OUTSYD MANAGR / HAND SWAP (DEFAWLT)
-  appImageSelfMode: XMCL SELF-BOSS (I OWNS DIS APPIMAGE)
+  appImageSelfMode: Veloce SELF-BOSS (I OWNS DIS APPIMAGE)
   appImageAutoDownload: AUTO LEECH UPDATES PLZ
   appImageAutoInstall: PUT IN DOWNLODED UPDATES WEN BAI BAI
-  appImageExternalUpdateHint: IF APP MANAGR PUT IT IN, UPDATE THR N KEEP OUTSYD MODE. ELSE SWAP APPIMAGE URSELF AT SAME PATH. IN OUTSYD MODE XMCL NO LEECH OR INSTALL UPDATES, N NO CHANGE APP MANAGR RECORDS OR DESKTOP ENTRIES.
-  appImageSelfUpdateHint: ONLY PIK SELF-BOSS FOR APPIMAGE U MANAGE URSELF, NOT APP MANAGR. IN-HOUS UPDATES WUNTS ABSOLOOT APPIMAGE PATH WID NO VERSHUN NUMBR IN FILE NAEM (LIEK XMCL.APPIMAGE). IF NAEM HAS VERSHUN LIEK 0.73.0, QUIT XMCL, RENAEM FILE URSELF, UPDATE UR DESKTOP ENTRY TO DAT STAY-PUT PATH, DEN START AGIN. TIL DEN, UPDATE BY PAW. XMCL WONT RENAEM FILES FOR U. AFTUR CHANGIN MODES, CHECK FOR UPDATES AGIN.
+  appImageExternalUpdateHint: IF APP MANAGR PUT IT IN, UPDATE THR N KEEP OUTSYD MODE. ELSE SWAP APPIMAGE URSELF AT SAME PATH. IN OUTSYD MODE Veloce NO LEECH OR INSTALL UPDATES, N NO CHANGE APP MANAGR RECORDS OR DESKTOP ENTRIES.
+  appImageSelfUpdateHint: ONLY PIK SELF-BOSS FOR APPIMAGE U MANAGE URSELF, NOT APP MANAGR. IN-HOUS UPDATES WUNTS ABSOLOOT APPIMAGE PATH WID NO VERSHUN NUMBR IN FILE NAEM (LIEK Veloce.APPIMAGE). IF NAEM HAS VERSHUN LIEK 0.73.0, QUIT Veloce, RENAEM FILE URSELF, UPDATE UR DESKTOP ENTRY TO DAT STAY-PUT PATH, DEN START AGIN. TIL DEN, UPDATE BY PAW. Veloce WONT RENAEM FILES FOR U. AFTUR CHANGIN MODES, CHECK FOR UPDATES AGIN.
 settingLabel:
   global: GLOBAL
   globalHint: THIS SETTING WILL FOLLOW DA GLOBAL SETTING
@@ -2357,7 +2357,7 @@ setup:
   welcome:
     name: Welcome
     subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
-    title: Welcome to X Minecraft Launcher
+    title: Welcome to Veloce
   intent:
     multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
     profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
@@ -2366,7 +2366,7 @@ setup:
     focusLayout: Focus Layout
     livePreview: Live Preview
     storyTitle: Tailor your launcher
-    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    description: Choose how you mainly use Veloce. We will tailor your initial sidebar and home layout accordingly.
     items:
       builder:
         desc: Blueprints, shaders, resource packs and creative worlds
@@ -2440,7 +2440,7 @@ setup:
   dataRoot:
     change: Change
     compactLabel: Game data will be stored at {path}
-    description: TEH DATA ROOT IS NOT A COMMON .MINECRAFT DIRECTORY. SINCE XMCL DATA DIRECTORY STRUCTURE IS DIFFERENT FROM VANILLA, WE DO NOT RECOMMEND TO USE DA COMMON .MINECRAFT DIRECTORY AS A DATA ROOT.
+    description: TEH DATA ROOT IS NOT A COMMON .MINECRAFT DIRECTORY. SINCE Veloce DATA DIRECTORY STRUCTURE IS DIFFERENT FROM VANILLA, WE DO NOT RECOMMEND TO USE DA COMMON .MINECRAFT DIRECTORY AS A DATA ROOT.
     drives: RECOMMEND LOCASHUNS
     name: SET DATA DIRECTORY
   defaultLayoutDescription: TEH DEFAULT LAYOUT IS TRYING TO ENHANCE DA GAME "INSTANCE" CONCEPT. IT LOOKS LIKE APPS LIKE DISCORD. ITS ALSO INSPIRED BY OTHR GAME LAUNCHER APPS LIKE STEAM, ETC.
@@ -2599,7 +2599,7 @@ theme:
   selectMusic: PICK MUSIC
   selectVideo: PICK VIDEO
   title: X MINECWAFT LAUNCHER
-title: XMCL
+title: Veloce
 transportType:
   host: HOST CANDIDATE
   prflx: PEER REFLEXIVE CANDIDATE
@@ -2959,7 +2959,7 @@ gamepad:
   steamAddedNotify: LAUNCHER ADDED TO STEAM LIBRARY SUCCESSFULLY! PLEASE RESTART STEAM TO SEE IT.
   steamAlreadyAddedNotify: LAUNCHER IS ALREADY IN YOUR STEAM LIBRARY.
   steamDeckTitle: STEAM DECK DETECTED
-  steamDeckDesc: WE DETECTED THAT YOU ARE RUNNING ON STEAM DECK. WOULD YOU LIKE TO ADD XMCL TO YOUR STEAM LIBRARY AS A NON-STEAM GAME FOR FULL STEAM OVERLAY AND CONTROLLER INTEGRATION IN GAMING MODE?
+  steamDeckDesc: WE DETECTED THAT YOU ARE RUNNING ON STEAM DECK. WOULD YOU LIKE TO ADD Veloce TO YOUR STEAM LIBRARY AS A NON-STEAM GAME FOR FULL STEAM OVERLAY AND CONTROLLER INTEGRATION IN GAMING MODE?
   steamDeckAddBtn: ADD TO STEAM ({btn})
   steamDeckCancelBtn: CANCEL ({btn})
   disconnected: CONTROLLER DISCONNECTED
@@ -3148,15 +3148,15 @@ xmclAccount:
   accountSummary: AKKOUNT
   confirmMerge: CONFIRM AKKOUNT MERGE
   createdAt: KREATED {date}
-  description: UR PASSWORD OR PASSWORDLESS XMCL AKKOUNT, SEPARATE FROM MINECWAFT GAEM AKKOUNTZ.
-  gameAccountsSeparate: DELETIN A GAEM AKKOUNT DOES NOT UNLINK UR XMCL LOGIN METHOD.
+  description: UR PASSWORD OR PASSWORDLESS Veloce AKKOUNT, SEPARATE FROM MINECWAFT GAEM AKKOUNTZ.
+  gameAccountsSeparate: DELETIN A GAEM AKKOUNT DOES NOT UNLINK UR Veloce LOGIN METHOD.
   guest: GUEST
-  identityConflict: DIS LOGIN METHOD WIT {provider} BELONGS 2 ANOTHR XMCL AKKOUNT. AKKOUNTZ NEVR MERGE AUTOMATIKALLY.
+  identityConflict: DIS LOGIN METHOD WIT {provider} BELONGS 2 ANOTHR Veloce AKKOUNT. AKKOUNTZ NEVR MERGE AUTOMATIKALLY.
   linkAccountWith: LINK AKKOUNT WIT
   mergePreview: LOOK AT RESORCES DAT WILL MOVE BEFORE CONFIRMIN.
-  mergeNeedsSession: SIGN IN 2 TEH XMCL AKKOUNT U WANT 2 KEEP BEFORE PREVIEWIN MERGE.
+  mergeNeedsSession: SIGN IN 2 TEH Veloce AKKOUNT U WANT 2 KEEP BEFORE PREVIEWIN MERGE.
   mergeQueued: AKKOUNT MERGE IZ IN PROGRESS.
-  requestFailed: XMCL AKKOUNT SERVICE COULD NOT FINISH DIS REKWEST. UR GAEM AKKOUNT DID NOT CHANGE.
+  requestFailed: Veloce AKKOUNT SERVICE COULD NOT FINISH DIS REKWEST. UR GAEM AKKOUNT DID NOT CHANGE.
   reviewMerge: REVIEW MERGE
   session: SESSHUN
   sessionActive: ACTIVE
@@ -3169,7 +3169,7 @@ xmclAccount:
     deletion_pending: DELETION PENDIN
     merged: MERGED
   expiresAt: EXPIRES {date}
-  title: XMCL AKKOUNT
+  title: Veloce AKKOUNT
 minecraftFriends:
   accept: ACCEPT
   add: ADD A FREN
@@ -3312,10 +3312,10 @@ shareProfile:
   actionTooltip: 'SHARE MODPAK LINK'
   title: 'SHARE MODPAK PROFILE'
   loginRequiredTitle: 'SIGN IN 2 SHARE UR MODPAK'
-  loginRequiredDescription: 'SIGN IN WIF UR XMCL ACCOUNT 2 MAKE N UPDATE SHAREABLE MODPAK LINK 4 UR FRENZ.'
+  loginRequiredDescription: 'SIGN IN WIF UR Veloce ACCOUNT 2 MAKE N UPDATE SHAREABLE MODPAK LINK 4 UR FRENZ.'
   scanningMods: 'SCANNIN MODZ IN DIS PROFILE...'
   whatWillBeUploadedTitle: 'WUT GETS UPLOADED'
-  uploadDestinationNotice: 'TINY PLAIN-TEXT JSON PROFILE WILL B STORED ON XMCL CLOUD ({host}).'
+  uploadDestinationNotice: 'TINY PLAIN-TEXT JSON PROFILE WILL B STORED ON Veloce CLOUD ({host}).'
   uploadIncludes: 'INCLUDES: PROFILE NAME, MINECRAFT {mc} / MOD LOADER VERSHUNZ, N {count} DOWNLOADABLE MODRINTH / CURSEFORGE MOD REFS.'
   uploadExcludes: 'NO INCLUDEZ: SAVEZ, CONFIG FILEZ, RESOURSE PAKS, N LOCAL-ONLY MODZ.'
   publicReadNotice: 'ANYONE WIF TEH LINK CAN IMPORT N SYNC UPDATEZ WIFOUT SIGNIN IN.'
@@ -3325,7 +3325,7 @@ shareProfile:
   revisionLabel: 'REV #{revision}'
   copyLink: 'COPY LINK'
   copied: 'COPIED!'
-  friendPasteHint: 'SEND DIS LINK 2 UR FREND — COPYIN IT N SWITCHIN 2 XMCL (OR PASTIN IN XMCL) OPENS IMPORT AUTOMATICALLY N KEEPS EM IN SYNC.'
+  friendPasteHint: 'SEND DIS LINK 2 UR FREND — COPYIN IT N SWITCHIN 2 Veloce (OR PASTIN IN Veloce) OPENS IMPORT AUTOMATICALLY N KEEPS EM IN SYNC.'
   createLink: 'MAKE SHARE LINK'
   updateLink: 'UPDATE SHARE LINK'
   stopSharing: 'STAHP SHARIN'
@@ -3391,7 +3391,7 @@ dedicatedServer:
   address: "Survur addrezz"
   lastSaved: "Last wurld snap: {size} · {time}"
   noSnapshotYet: "Brand new wurld maed on furst start."
-  signInRequired: "Sign in wif ur XMCL akkownt to run dedikated survurs."
+  signInRequired: "Sign in wif ur Veloce akkownt to run dedikated survurs."
   unavailable: "Dedikated survurs r not turnd on in dis API place."
   loadError: "Cud not load dedikated survurs."
   createError: "Cud not maek dedikated survur."
@@ -3454,9 +3454,9 @@ dedicatedServer:
   connectionAddressLabel: "Servur addres / IP"
   addressPendingHint: "No custom domain yet — IP will show up wen startd, or set a domain now."
   directIpShort: "Direkt IP:"
-  signInTitle: "Sign in to XMCL Together"
+  signInTitle: "Sign in to Veloce Together"
   goToTogether: "Go to Together"
-  deployInstanceTitle: "Deploy dis instance on XMCL Togethr"
+  deployInstanceTitle: "Deploy dis instance on Veloce Togethr"
   deployInstanceDescription: "Pick a plan 2 make a cloud servr an deploy dis instance modpack rite away."
   linkExistingServer: "Or link an unuzed servr u haz:"
   linkExistingServerAction: "Link servr"
@@ -3605,10 +3605,10 @@ dedicatedServer:
   gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
   pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
   advancedBadge: "Advanced"
-  localNudgeTitle: "Local server ready? Move it to XMCL Together in one click"
+  localNudgeTitle: "Local server ready? Move it to Veloce Together in one click"
   localNudgeDescription: "Bring your selected server mods, configs, and world straight to the cloud—pay only while playing, no port forwarding needed."
   localNudgeDescriptionWithAssets: "Ready to migrate: {assets}. Keep your exact setup in the cloud—pay only while playing, no port forwarding needed."
-  localNudgeAction: "Move to XMCL Together"
+  localNudgeAction: "Move to Veloce Together"
   migrationModsShort: "{count} server mods"
   migrationConfigsShort: "{count} config files"
   migrationLocalWorldShort: "Local server world"
