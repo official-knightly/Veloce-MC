@@ -96,9 +96,9 @@ backup:
   noInstancesFound: Başlatıcıda örnek bulunamadı.
   excludeLibrariesNotice: Temel kütüphaneler, Minecraft varlıkları ve geçici önbellekler arşivi küçük tutmak için otomatik olarak hariç tutulur. Oyun başlatıldığında otomatik indirilirler.
   create: Yedek Oluştur
-  createTitle: XMCL Yedek Arşivi Oluştur
-  saveDialogTitle: XMCL Yedek Arşivini Kaydet
-  fileFilterName: XMCL Yedek Arşivi (*.xmclbackup, *.zip)
+  createTitle: Veloce Yedek Arşivi Oluştur
+  saveDialogTitle: Veloce Yedek Arşivini Kaydet
+  fileFilterName: Veloce Yedek Arşivi (*.xmclbackup, *.zip)
   createError: Yedek oluşturulamadı
   loadManifestError: Yedek arşivi okunamadı
   restore: Geri Yükle
@@ -137,9 +137,9 @@ backup:
   stageLabel: 'Aşama: {stage}'
   searchInstancesPlaceholder: Ada veya sürüme göre örnek ara...
   selectBackupFilePrompt: Geri yüklenecek yedek arşivini seçin
-  selectBackupFileDescription: Kaydedilmiş XMCL verilerinizi içeren .xmclbackup veya .zip dosyasını seçin.
+  selectBackupFileDescription: Kaydedilmiş Veloce verilerinizi içeren .xmclbackup veya .zip dosyasını seçin.
   selectFile: Dosya Seç
-  selectBackupFileTitle: XMCL Yedek Arşivini Aç
+  selectBackupFileTitle: Veloce Yedek Arşivini Aç
   createdOn: '{date} tarihinde oluşturuldu'
   changeFile: Dosyayı Değiştir
   dataToRestore: Geri Yüklenecek Veriler
@@ -467,7 +467,7 @@ feedback:
   qqDescription: 'Geri bildirim QQ grubuna girin ve yazarlarla doğrudan konuşun. Grup Numarası: {number}'
   qqEnterGroup: Katıl
   reddit: Reddit
-  redditDescription: r/XMCL subreddit topluluğuna katılın
+  redditDescription: r/Veloce subreddit topluluğuna katılın
 fileDetail:
   fileSize: Dosya Boyutu
   filesize: Dosya boyutu
@@ -496,7 +496,7 @@ importModpack:
   selectVersionDescription: '{name} için yüklenecek sürümü seçin:'
   pmcProtected: Planet Minecraft, Cloudflare tarafından korunuyor. Sayfadan doğrudan indirme veya yansı bağlantısını kopyalayın.
   netdiskTitle: Bulut depolamadan indirme
-  netdiskDescription: Bu mod paketi sürümü harici bir bulut depolama hizmetinde barındırılıyor. İndirme sayfasını tarayıcınızda açmak için aşağıya tıklayın, ardından indirilen .zip veya .mrpack dosyasını XMCL’ye sürükleyip bırakın.
+  netdiskDescription: Bu mod paketi sürümü harici bir bulut depolama hizmetinde barındırılıyor. İndirme sayfasını tarayıcınızda açmak için aşağıya tıklayın, ardından indirilen .zip veya .mrpack dosyasını Veloce’ye sürükleyip bırakın.
   openNetdisk: Bulut depolamayı aç
   netdiskOpened: Bulut depolama bağlantısı tarayıcınızda açıldı ve panoya kopyalandı.
   noReleasesFound: Bu depoda .mrpack veya .zip mod paketi sürümü bulunamadı.
@@ -675,7 +675,7 @@ instances:
   addMMCDescription: Mevcut MultiMC instance'ını içe aktar. MultiMC'den veri klasörünü seçmeniz gerekir.
   addModrinthDescription: Mevcut Modrinth instance'ını içe aktar. Modrinth kök veri klasörünü seçmeniz gerekir.
   addVanilla: Vanilla benzeri Minecraft'tan oluştur
-  addVanillaDescription: Yaygın .minecraft klasöründen içe aktar. Bu, orijinal oyun profilini XMCL'ye kopyalayacaktır.
+  addVanillaDescription: Yaygın .minecraft klasöründen içe aktar. Bu, orijinal oyun profilini Veloce'ye kopyalayacaktır.
   fix: Onar
   folder: Klasör
   folderSetting: Klasör Ayarları
@@ -701,7 +701,7 @@ java:
   importedJavaHint: Dosyadan elle içe aktarıldı
   importFromFile: Dosyadan Java İçe Aktar
   internalJava: Dahili Java
-  internalJavaHint: XMCL tarafından kuruldu
+  internalJavaHint: Veloce tarafından kuruldu
   invalid: Geçersiz Java Konumu
   location: Java Konumu
   maxMemory: Maks Bellek
@@ -770,9 +770,9 @@ launchBlocked:
     title: Oyun işlemi başlatılamadı
   unexpectedText: Bu beklenmedik bir durum. Sorunu hafifletmek için başlatıcıyı yeniden başlatabilirsiniz. Bu sorun tekrar olursa lütfen yazarla iletişime geçin.
   launchLinuxDisplayUnavailable:
-    environmentMissing: XMCL masaüstü oturumunuzdan X11 ekran bilgilerini kurtaramadı. XMCL'yi geçerli masaüstü oturumundaki bir terminalden yeniden başlatın veya oturumu kapatıp tekrar açın.
-    noGraphicalSession: XMCL grafik bir masaüstü oturumunda çalışmıyor. Minecraft'ı başlatmadan önce XMCL'yi masaüstü oturumunuzdan başlatın.
-    sandboxDenied: Uygulama korumalı alanı X11'e erişemiyor. Flatpak izinlerinizde XMCL'ye X11 soketine erişim izni verin, ardından XMCL'yi yeniden başlatın.
+    environmentMissing: Veloce masaüstü oturumunuzdan X11 ekran bilgilerini kurtaramadı. Veloce'yi geçerli masaüstü oturumundaki bir terminalden yeniden başlatın veya oturumu kapatıp tekrar açın.
+    noGraphicalSession: Veloce grafik bir masaüstü oturumunda çalışmıyor. Minecraft'ı başlatmadan önce Veloce'yi masaüstü oturumunuzdan başlatın.
+    sandboxDenied: Uygulama korumalı alanı X11'e erişemiyor. Flatpak izinlerinizde Veloce'ye X11 soketine erişim izni verin, ardından Veloce'yi yeniden başlatın.
     title: X11 ekranı kullanılamıyor
     xwaylandMissing: Bu Wayland oturumunda Minecraft için XWayland gereklidir. Linux dağıtımınız tarafından sağlanan XWayland paketini kurun, ardından oturumu kapatıp tekrar açın.
     xwaylandNotRunning: XWayland kurulu ancak çalışan bir X11 ekranı yok. Birleştirici yapılandırmanızda XWayland'i etkinleştirin, ardından oturumu kapatıp tekrar açın.
@@ -1303,7 +1303,7 @@ multiplayer:
   openConsumerPortal: Tüketici Portalını Aç
   refundHint: Para iadesine mi ihtiyacınız var? Siparişlerinizi ve aboneliklerinizi yönetmek için Waffo Tüketici Portalı'nı ziyaret edin.
   togetherSupportHint: Çok oyunculu mod çalışmıyorsa Discord'umuza katılın ve geliştirme ekibiyle iletişime geçin. Sorunu çözmenize yardımcı olacağız.
-  autoShareAmbiguous: Birden fazla oyun çalışıyor. XMCL'nin paylaşabilmesi için LAN dünyasını barındıran örneği seçin.
+  autoShareAmbiguous: Birden fazla oyun çalışıyor. Veloce'nin paylaşabilmesi için LAN dünyasını barındıran örneği seçin.
   editSharingScope: Paylaşım kapsamını düzenle
   gameAvailable: LAN oyunu mevcut
   joinGame: Oyuna katıl
@@ -1313,7 +1313,7 @@ multiplayer:
   updateSharedInstanceTitle: Paylaşılan örnek güncellensin mi?
   addFunds: Bakiye ekle
   availableBalance: Kullanılabilir bakiye
-  balanceHint: XMCL Together hizmetleri için kullanılabilir
+  balanceHint: Veloce Together hizmetleri için kullanılabilir
   billing: Faturalandırma
   billingDescription: Aktarma erişimini, Together Home planını ve ödemelerini yönet.
   billingError: Together faturalandırması yüklenemedi. Biraz sonra tekrar dene.
@@ -1321,9 +1321,9 @@ multiplayer:
   buyTogether: Together satın al
   cancelTogether: Planı iptal et
   checkout: Waffo ödeme sayfasını aç
-  connectionTogetherWarning: Bir oda üyesi bir süredir sana bağlanamıyor. Odadaki herkesin bağlantısını iyileştirmek için XMCL Together'ı dene. Together'a yalnızca oda sahibi ihtiyaç duyar.
+  connectionTogetherWarning: Bir oda üyesi bir süredir sana bağlanamıyor. Odadaki herkesin bağlantısını iyileştirmek için Veloce Together'ı dene. Together'a yalnızca oda sahibi ihtiyaç duyar.
   masterPurchaseHint: Odadaki herkesin bağlantısını iyileştirmek için Together Home'a yalnızca oda sahibinin ihtiyacı vardır.
-  natTogetherWarning: Yönlendiricin oda sahibine bağlanmakta zorlanıyor olabilir. Bağlantılar başarısız olursa, seninle arkadaşların arasındaki bağlantıyı iyileştirmek için XMCL Together'ı dene. Oda için Together'ı yalnızca oda sahibinin satın alması gerekir.
+  natTogetherWarning: Yönlendiricin oda sahibine bağlanmakta zorlanıyor olabilir. Bağlantılar başarısız olursa, seninle arkadaşların arasındaki bağlantıyı iyileştirmek için Veloce Together'ı dene. Oda için Together'ı yalnızca oda sahibinin satın alması gerekir.
   togetherName: Minecraft Together
   trialDescription: 1 GB aktarma trafiği içeren 7 günlük bir deneme.
   trialTitle: Bağlantı denemesi
@@ -1331,7 +1331,7 @@ multiplayer:
   month: ay
   orderStatus: 'Waffo siparişi: {status}'
   planDescription: Aylık 20 GB yönetilen aktarma trafiği ve modpack'in için yapay zekâ destekli sorun giderme.
-  waffoHint: Ödemeler Waffo Pancake üzerinden güvenli bir şekilde tamamlanır. XMCL kart numaranı asla almaz.
+  waffoHint: Ödemeler Waffo Pancake üzerinden güvenli bir şekilde tamamlanır. Veloce kart numaranı asla almaz.
   subscription:
     active: Aktif
     cancelled: İptal edildi
@@ -1341,7 +1341,7 @@ multiplayer:
     available: Ücretsiz deneme kullanılabilir
     expired: Deneme kullanıldı
     unavailable: Deneme kullanılamıyor
-  loginRequiredDescription: P2P çok oyunculu oyun XMCL çevrimiçi hizmetlerini kullanır. Devam etmek için bir XMCL Hesabında oturum açın.
+  loginRequiredDescription: P2P çok oyunculu oyun Veloce çevrimiçi hizmetlerini kullanır. Devam etmek için bir Veloce Hesabında oturum açın.
   loginRequiredTitle: P2P çok oyunculu oyun için giriş yapın
   complete: Tamamla
   confirm: Onayla
@@ -1401,7 +1401,7 @@ multiplayer:
   joinCreatesMissingRoomHint: Bu oda mevcut değilse, onu oluşturacak ve yöneticisi olacaksınız.
   relayConnection: Röle
   relayAllowanceSummary: Bu dönemde {total} üzerinden {remaining} kaldı
-  relayServiceAvailable: XMCL Together röle hizmeti kullanılabilir
+  relayServiceAvailable: Veloce Together röle hizmeti kullanılabilir
   waitingForMaster: Oda yöneticisinin yeniden bağlanması bekleniyor
   togetherTagline: "Arkadaşlarınla Minecraft oyna"
   p2pSettingsSubtitle: "WebRTC aktarımı, röle ve yerel port yönlendirme"
@@ -1448,7 +1448,7 @@ news:
   readMore: Devamını Oku
   sourceAll: Tümü
   sourceMinecraft: Minecraft
-  sourceXmcl: XMCL Blogu
+  sourceXmcl: Veloce Blogu
 optifineVersion:
   disable: Optifine'ı Devre Dışı Bırak
   empty: Optifine Minecraft {version} sürümünü desteklemiyor
@@ -1869,8 +1869,8 @@ server:
   version: Sunucu Sürümü Gerektiriyor
   versionHint: Ping Atılacak Minecraft Sürümü
   worldPreserve: Hedef dünyayı koru
-  targetTogether: "XMCL Together"
-  targetTogetherHint: "XMCL Together üzerinden yönetilen bulut sunucusu — bu örneğin mod paketini dağıt ve yalnızca çalışırken öde."
+  targetTogether: "Veloce Together"
+  targetTogetherHint: "Veloce Together üzerinden yönetilen bulut sunucusu — bu örneğin mod paketini dağıt ve yalnızca çalışırken öde."
 serverStatus:
   nohost: Ana bilgisayar bulunamıyor!
   ping: Ping...
@@ -1950,16 +1950,16 @@ setting:
   developerMode: Geliştirici Modu
   developerModeDescription: Geliştirici Modu kendi modlarınızı test etmek içindir
   apiEnvironment: API Ortamı
-  apiEnvironmentDescription: Bağlanılacak XMCL arka uç ortamını seçin. Staging izole test sunucuları ve ayrı hesap oturumları kullanır; uygulanması için yeniden başlatma gerekir.
+  apiEnvironmentDescription: Bağlanılacak Veloce arka uç ortamını seçin. Staging izole test sunucuları ve ayrı hesap oturumları kullanır; uygulanması için yeniden başlatma gerekir.
   apiEnvironmentOverriddenDescription: Bu oturum için XMCL_API_ENV ortam değişkeni tarafından kontrol ediliyor.
   apiEnvironmentProduction: Üretim (xmcl.app)
   apiEnvironmentStaging: 'Staging (*-staging.xmcl.app)'
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: "XMCL Staging API'lerine bağlı (api/ai/signaling-staging.xmcl.app). Ayarları açmak için tıklayın."
-  apiEnvironmentRestartHint: "Yeni API ortamını uygulamak için XMCL'yi yeniden başlatın."
+  apiEnvironmentStagingTooltip: "Veloce Staging API'lerine bağlı (api/ai/signaling-staging.xmcl.app). Ayarları açmak için tıklayın."
+  apiEnvironmentRestartHint: "Yeni API ortamını uygulamak için Veloce'yi yeniden başlatın."
   apiEnvironmentRestartNow: Şimdi Yeniden Başlat
   disableTelemetry: Telemetriyi Devre Dışı Bırak
-  disableTelemetryDescription: XMCL oyun başlatma ve kullanıcı giriş olaylarını toplayacaktır.
+  disableTelemetryDescription: Veloce oyun başlatma ve kullanıcı giriş olaylarını toplayacaktır.
   enableDedicatedGPUOptimization: Özel GPU Ata
   enableDedicatedGPUOptimizationDescription: Bu seçenek Minecraft işlemine özel GPU atayacaktır.
   enableDiscord: Discord Durumunu Etkinleştir
@@ -2175,7 +2175,7 @@ setting:
     failed: Arka plan resmi ayarlanamadı
   aboutBmclDescription: BMCL API, Çin Anakarası'ndaki kullanıcılar için kolay indirmeler sağlar
   aboutContributors: 🧑‍💻 Katkıda Bulunanlar 🧑‍💻
-  aboutDenoDescription: XMCL, sunucusuz JavaScript uygulamaları için Deno Deploy'un sorunsuz platformundan yararlanır
+  aboutDenoDescription: Veloce, sunucusuz JavaScript uygulamaları için Deno Deploy'un sorunsuz platformundan yararlanır
   aboutLicense: MIT LİSANSI
   aboutLicenseInfo: Windows'ta ücretsiz kod imzalama SignPath.io tarafından, sertifika ise SignPath Foundation tarafından sağlanmaktadır
   aboutSponsors: 😇 Sponsorlar 😇
@@ -2227,11 +2227,11 @@ setting:
   agentControlEndpointOff: Dinlemiyor
   appImageUpdateMode: AppImage güncelleme sahipliği
   appImageExternalMode: Harici yönetici / manuel değişim (varsayılan)
-  appImageSelfMode: XMCL tarafından yönetilen (bu AppImage bana ait)
+  appImageSelfMode: Veloce tarafından yönetilen (bu AppImage bana ait)
   appImageAutoDownload: Güncellemeleri otomatik olarak indir
   appImageAutoInstall: Çıkışta indirilen güncellemeleri yükle
-  appImageExternalUpdateHint: Bir uygulama yöneticisiyle yüklendiyse güncellemeyi oradan yapın ve harici modu koruyun. Aksi halde AppImage dosyasını mevcut yolunda kendiniz değiştirin. XMCL harici modda güncelleme indirmez veya yüklemez; uygulama yöneticisi kayıtlarını ya da masaüstü girişlerini de değiştirmez.
-  appImageSelfUpdateHint: Kendi kendine yönetimi yalnızca uygulama yöneticisinin değil, sizin yönettiğiniz bir AppImage için seçin. Yerleşik güncellemeler, dosya adında sürüm numarası bulunmayan mutlak bir AppImage yolu gerektirir (örneğin xmcl.AppImage). Ad 0.73.0 gibi bir sürüm içeriyorsa XMCL'yi kapatın, dosyayı kendiniz yeniden adlandırın, masaüstü girişinizi bu sabit yolu kullanacak şekilde güncelleyin ve uygulamayı yeniden başlatın. O zamana kadar güncellemeler elle yapılmalıdır. XMCL dosyaları sizin için yeniden adlandırmaz. Modu değiştirdikten sonra güncellemeleri tekrar kontrol edin.
+  appImageExternalUpdateHint: Bir uygulama yöneticisiyle yüklendiyse güncellemeyi oradan yapın ve harici modu koruyun. Aksi halde AppImage dosyasını mevcut yolunda kendiniz değiştirin. Veloce harici modda güncelleme indirmez veya yüklemez; uygulama yöneticisi kayıtlarını ya da masaüstü girişlerini de değiştirmez.
+  appImageSelfUpdateHint: Kendi kendine yönetimi yalnızca uygulama yöneticisinin değil, sizin yönettiğiniz bir AppImage için seçin. Yerleşik güncellemeler, dosya adında sürüm numarası bulunmayan mutlak bir AppImage yolu gerektirir (örneğin xmcl.AppImage). Ad 0.73.0 gibi bir sürüm içeriyorsa Veloce'yi kapatın, dosyayı kendiniz yeniden adlandırın, masaüstü girişinizi bu sabit yolu kullanacak şekilde güncelleyin ve uygulamayı yeniden başlatın. O zamana kadar güncellemeler elle yapılmalıdır. Veloce dosyaları sizin için yeniden adlandırmaz. Modu değiştirdikten sonra güncellemeleri tekrar kontrol edin.
 settingLabel:
   global: Global
   globalHint: Bu ayar global ayarı takip edecektir
@@ -2259,7 +2259,7 @@ setup:
   welcome:
     name: Welcome
     subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
-    title: Welcome to X Minecraft Launcher
+    title: Welcome to Veloce
   intent:
     multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
     profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
@@ -2268,7 +2268,7 @@ setup:
     focusLayout: Focus Layout
     livePreview: Live Preview
     storyTitle: Tailor your launcher
-    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    description: Choose how you mainly use Veloce. We will tailor your initial sidebar and home layout accordingly.
     items:
       builder:
         desc: Blueprints, shaders, resource packs and creative worlds
@@ -2342,7 +2342,7 @@ setup:
   dataRoot:
     change: Change
     compactLabel: Game data will be stored at {path}
-    description: Veri kökü yaygın bir .minecraft dizini değildir. XMCL veri dizini yapısı vanilla'dan farklı olduğundan, veri kökü olarak yaygın .minecraft dizinini kullanmanızı önermiyoruz.
+    description: Veri kökü yaygın bir .minecraft dizini değildir. Veloce veri dizini yapısı vanilla'dan farklı olduğundan, veri kökü olarak yaygın .minecraft dizinini kullanmanızı önermiyoruz.
     drives: Önerilen Konumlar
     name: Veri Dizinini Ayarla
   defaultLayoutDescription: Varsayılan düzen oyun "instance" kavramını geliştirmeye çalışıyor. Discord gibi uygulamalara benziyor. Ayrıca Steam vb. diğer oyun başlatıcı uygulamalarından da esinlenmiştir.
@@ -2808,13 +2808,13 @@ agent:
   preview3dGui: "GUI"
   preview3dThirdPerson: "3. Şahıs"
   preview3dFirstPerson: "1. Şahıs"
-  accessRequiredHint: Yerleşik temsilciyi kullanmak için XMCL’ye abone olun veya ayarlarda kendi yapay zeka sağlayıcınızı yapılandırın.
-  subscribeXmcl: XMCL’ye abone ol
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
+  subscribeXmcl: Configure AI provider
   callingTool: '{name} çağrılıyor…'
   disabledPlaceholder: Temsilci devre dışı
   emptyHint: Temsilciden örneğinizi incelemesini, modları değiştirmesini, günlükleri okumasını veya çökmeyi teşhis etmesini isteyin.
   inputPlaceholder: Temsilciye sorun… (Göndermek için Enter, yeni satır için Shift+Enter)
-  notConfiguredHint: Ayarlar → Genel → Yapay Zeka Temsilcisi bölümünde API anahtarı, model ve OpenAI uyumlu uç nokta ayarlayın. Örneğin OpenAI veya Claude uyumlu bir ağ geçidi kullanın.
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
   notConfiguredTitle: Temsilci yapılandırılmadı
   openSettings: Ayarları aç
   reset: Sohbeti sıfırla
@@ -2826,7 +2826,7 @@ agent:
   suggestion2: Modlarım çöküyor — nedenini bulun ve nasıl düzelteceğimi söyleyin
   suggestion3: 'Mod paketi oluşturun: İstediğim bir özellik için modları bulun ve bu örneğe yükleyin'
   thinking: düşünüyor…
-  title: XMCL Temsilcisi
+  title: Veloce Temsilcisi
   toggleHint: geçiş yapmak için
   abort: Üretimi durdur
   confirmAccept: Devam et
@@ -2865,7 +2865,7 @@ agent:
     resourcepack: kaynak paketi
     shader: gölgelendirici paketi
   marketResultCount: '{count} sonuç'
-  aiBalanceInsufficient: "Ek yapay zeka sorun giderme için XMCL Together bakiyeniz yetersiz. Çok Oyunculu → Faturalandırma bölümünden bakiye yükleyin."
+  aiBalanceInsufficient: "Ek yapay zeka sorun giderme için Veloce Together bakiyeniz yetersiz. Çok Oyunculu → Faturalandırma bölümünden bakiye yükleyin."
 minecraftFriends:
   accept: Kabul Et
   add: Arkadaş ekle
@@ -3189,16 +3189,16 @@ xmclAccount:
   accountSummary: Hesap
   confirmMerge: Hesap birleştirmeyi onayla
   createdAt: '{date} tarihinde oluşturuldu'
-  description: Minecraft oyun hesaplarından ayrı, şifresiz XMCL kimliğiniz.
+  description: Minecraft oyun hesaplarından ayrı, şifresiz Veloce kimliğiniz.
   expiresAt: '{date} tarihinde sona eriyor'
-  gameAccountsSeparate: Bir oyun hesabını kaldırmak, XMCL giriş yönteminin bağlantısını kesmez.
+  gameAccountsSeparate: Bir oyun hesabını kaldırmak, Veloce giriş yönteminin bağlantısını kesmez.
   guest: Konuk
-  identityConflict: Bu {provider} girişi başka bir XMCL Hesabına ait. Hesaplar asla otomatik olarak birleştirilmez.
+  identityConflict: Bu {provider} girişi başka bir Veloce Hesabına ait. Hesaplar asla otomatik olarak birleştirilmez.
   linkAccountWith: 'Hesabı şununla bağla:'
   mergePreview: Onaylamadan önce taşınacak kaynakları gözden geçirin.
-  mergeNeedsSession: Birleştirmeyi incelemeden önce saklamak istediğiniz XMCL Hesabında oturum açın.
+  mergeNeedsSession: Birleştirmeyi incelemeden önce saklamak istediğiniz Veloce Hesabında oturum açın.
   mergeQueued: Hesap birleştirme işlemi devam ediyor.
-  requestFailed: XMCL Hesap hizmeti bu isteği tamamlayamadı. Oyun hesabınız değişmedi.
+  requestFailed: Veloce Hesap hizmeti bu isteği tamamlayamadı. Oyun hesabınız değişmedi.
   reviewMerge: Birleştirmeyi incele
   session: Oturum
   sessionActive: Etkin
@@ -3210,7 +3210,7 @@ xmclAccount:
     deleted: Silindi
     deletion_pending: Silme beklemede
     merged: Birleştirildi
-  title: XMCL Hesabı
+  title: Veloce Hesabı
 modCategory:
   optimization: Optimizasyon ve Performans
   libraries: Kütüphaneler ve API'ler
@@ -3312,10 +3312,10 @@ shareProfile:
   actionTooltip: 'Mod Paketi Bağlantısını Paylaş'
   title: 'Mod Paketi Profilini Paylaş'
   loginRequiredTitle: 'Mod paketinizi paylaşmak için giriş yapın'
-  loginRequiredDescription: 'Arkadaşlarınız için paylaşılabilir bir mod paketi bağlantısı oluşturmak ve güncellemek üzere XMCL hesabınızla giriş yapın.'
+  loginRequiredDescription: 'Arkadaşlarınız için paylaşılabilir bir mod paketi bağlantısı oluşturmak ve güncellemek üzere Veloce hesabınızla giriş yapın.'
   scanningMods: 'Bu profildeki modlar taranıyor...'
   whatWillBeUploadedTitle: 'Neler yüklenir'
-  uploadDestinationNotice: 'Hafif bir düz metin JSON profili XMCL bulutunda ({host}) saklanacaktır.'
+  uploadDestinationNotice: 'Hafif bir düz metin JSON profili Veloce bulutunda ({host}) saklanacaktır.'
   uploadIncludes: 'İçerir: profil adı, Minecraft {mc} / mod yükleyici sürümleri ve {count} indirilebilir Modrinth / CurseForge mod referansı.'
   uploadExcludes: 'Hariçtir: kayıtlı dünyalar, yapılandırma dosyaları, kaynak paketleri ve yalnızca yerel modlar.'
   publicReadNotice: 'Bağlantıya sahip olan herkes giriş yapmadan içe aktarabilir ve güncellemeleri eşitleyebilir.'
@@ -3325,7 +3325,7 @@ shareProfile:
   revisionLabel: 'Sürüm #{revision}'
   copyLink: 'Bağlantıyı Kopyala'
   copied: 'Kopyalandı'
-  friendPasteHint: 'Bu bağlantıyı arkadaşınıza gönderin — kopyalayıp XMCL penceresine geçtiğinde (veya XMCL içine yapıştırdığında) içe aktarma penceresi otomatik açılır ve güncel kalır.'
+  friendPasteHint: 'Bu bağlantıyı arkadaşınıza gönderin — kopyalayıp Veloce penceresine geçtiğinde (veya Veloce içine yapıştırdığında) içe aktarma penceresi otomatik açılır ve güncel kalır.'
   createLink: 'Paylaşım Bağlantısı Oluştur'
   updateLink: 'Bağlantıyı Güncelle'
   stopSharing: 'Paylaşımı Durdur'
@@ -3391,7 +3391,7 @@ dedicatedServer:
   address: "Sunucu adresi"
   lastSaved: "Son dünya yedeği: {size} · {time}"
   noSnapshotYet: "İlk başlatmada yeni bir dünya oluşturulacaktır."
-  signInRequired: "Özel sunucuları yönetmek için XMCL hesabınla giriş yap."
+  signInRequired: "Özel sunucuları yönetmek için Veloce hesabınla giriş yap."
   unavailable: "Bu API ortamında özel sunucular etkin değil."
   loadError: "Özel sunucular yüklenemedi."
   createError: "Özel sunucu oluşturulamadı."
@@ -3454,9 +3454,9 @@ dedicatedServer:
   connectionAddressLabel: "Sunucu adresi / IP"
   addressPendingHint: "Henüz özel alan adı ayarlanmadı — başlatıldığında bir IP görünür veya şimdi sabit bir alan adı belirle."
   directIpShort: "Doğrudan IP:"
-  signInTitle: "XMCL Together’a giriş yap"
+  signInTitle: "Veloce Together’a giriş yap"
   goToTogether: "Together’a git"
-  deployInstanceTitle: "Bu örneği XMCL Together üzerinde dağıt"
+  deployInstanceTitle: "Bu örneği Veloce Together üzerinde dağıt"
   deployInstanceDescription: "Özel bir bulut sunucusu oluşturmak ve bu örneğin mod paketini doğrudan dağıtmak için bir plan seçin."
   linkExistingServer: "Veya atanmamış mevcut bir sunucuyu bağlayın:"
   linkExistingServerAction: "Sunucuyu bağla"
@@ -3605,10 +3605,10 @@ dedicatedServer:
   gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
   pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
   advancedBadge: "Advanced"
-  localNudgeTitle: "Local server ready? Move it to XMCL Together in one click"
+  localNudgeTitle: "Local server ready? Move it to Veloce Together in one click"
   localNudgeDescription: "Bring your selected server mods, configs, and world straight to the cloud—pay only while playing, no port forwarding needed."
   localNudgeDescriptionWithAssets: "Ready to migrate: {assets}. Keep your exact setup in the cloud—pay only while playing, no port forwarding needed."
-  localNudgeAction: "Move to XMCL Together"
+  localNudgeAction: "Move to Veloce Together"
   migrationModsShort: "{count} server mods"
   migrationConfigsShort: "{count} config files"
   migrationLocalWorldShort: "Local server world"
