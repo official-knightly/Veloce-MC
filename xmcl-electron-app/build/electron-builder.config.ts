@@ -103,7 +103,8 @@ export const config = {
     ],
   },
   linux: {
-    executableName: 'veloce',
+    // Keep the installed binary path compatible with the existing Linux package scripts and upgrades.
+    executableName: 'xmcl',
     electronLanguages: ['en-US'],
     desktop: {
       entry: {
