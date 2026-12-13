@@ -71,13 +71,13 @@ agent:
   preview3dGui: "GUI"
   preview3dThirdPerson: "Góc nhìn 3"
   preview3dFirstPerson: "Góc nhìn 1"
-  accessRequiredHint: Đăng ký XMCL để sử dụng Trợ lý tích hợp hoặc cấu hình nhà cung cấp AI của riêng bạn trong phần cài đặt.
-  subscribeXmcl: Đăng ký XMCL
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
+  subscribeXmcl: Configure AI provider
   callingTool: đang gọi {name}…
   disabledPlaceholder: Trợ lý đã bị vô hiệu hóa
   emptyHint: Yêu cầu trợ lý kiểm tra phiên bản của bạn, bật/tắt mod, đọc nhật ký hoạt động hoặc chẩn đoán sự cố crash.
   inputPlaceholder: Hỏi trợ lý… (Nhấn Enter để gửi, Shift+Enter để xuống dòng)
-  notConfiguredHint: Đặt khóa API, mô hình và endpoint tương thích OpenAI trong Cài đặt → Chung → Trợ lý AI. Ví dụ, dùng OpenAI hoặc gateway tương thích với Claude.
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
   notConfiguredTitle: Trợ lý chưa được cấu hình
   openSettings: Mở cài đặt
   reset: Đặt lại cuộc hội thoại
@@ -89,7 +89,7 @@ agent:
   suggestion2: Các mod của tôi đang bị crash — hãy tìm nguyên nhân và chỉ tôi cách khắc phục
   suggestion3: 'Tạo một modpack: tìm các mod có tính năng tôi muốn và cài đặt chúng vào phiên bản này'
   thinking: đang suy nghĩ…
-  title: Trợ lý XMCL
+  title: Trợ lý Veloce
   toggleHint: để bật/tắt
   abort: Dừng tạo
   confirmAccept: Tiếp tục
@@ -128,7 +128,7 @@ agent:
     resourcepack: gói tài nguyên
     shader: gói shader
   marketResultCount: '{count} kết quả'
-  aiBalanceInsufficient: "Số dư XMCL Together của bạn không đủ để tiếp tục chẩn đoán AI bổ sung. Vui lòng nạp thêm tại Chơi mạng → Thanh toán."
+  aiBalanceInsufficient: "Số dư Veloce Together của bạn không đủ để tiếp tục chẩn đoán AI bổ sung. Vui lòng nạp thêm tại Chơi mạng → Thanh toán."
 ago:
   day: '{duration} ngày trước | {duration} ngày trước'
   hour: '{duration} giờ trước | {duration} giờ trước'
@@ -194,9 +194,9 @@ backup:
   noInstancesFound: Không tìm thấy phiên bản nào trong trình khởi chạy.
   excludeLibrariesNotice: Các tệp thư viện cốt lõi, tài nguyên Minecraft và bộ nhớ đệm tạm thời được tự động loại trừ để giữ tệp sao lưu nhỏ gọn.
   create: Tạo bản sao lưu
-  createTitle: Tạo tệp sao lưu XMCL
-  saveDialogTitle: Lưu tệp sao lưu XMCL
-  fileFilterName: Tệp sao lưu XMCL (*.xmclbackup, *.zip)
+  createTitle: Tạo tệp sao lưu Veloce
+  saveDialogTitle: Lưu tệp sao lưu Veloce
+  fileFilterName: Tệp sao lưu Veloce (*.xmclbackup, *.zip)
   createError: Không thể tạo bản sao lưu
   loadManifestError: Không thể đọc tệp sao lưu
   restore: Khôi phục
@@ -235,9 +235,9 @@ backup:
   stageLabel: 'Giai đoạn: {stage}'
   searchInstancesPlaceholder: Tìm kiếm phiên bản theo tên hoặc phiên bản...
   selectBackupFilePrompt: Chọn tệp sao lưu để khôi phục
-  selectBackupFileDescription: Chọn tệp .xmclbackup hoặc .zip chứa dữ liệu và phiên bản XMCL của bạn.
+  selectBackupFileDescription: Chọn tệp .xmclbackup hoặc .zip chứa dữ liệu và phiên bản Veloce của bạn.
   selectFile: Chọn tệp
-  selectBackupFileTitle: Mở tệp sao lưu XMCL
+  selectBackupFileTitle: Mở tệp sao lưu Veloce
   createdOn: Được tạo vào {date}
   changeFile: Đổi tệp
   dataToRestore: Dữ liệu cần khôi phục
@@ -571,7 +571,7 @@ feedback:
   qqDescription: 'Tham gia nhóm QQ phản hồi và nói chuyện trực tiếp với tác giả. Số nhóm: {number}'
   qqEnterGroup: Tham gia
   reddit: Reddit
-  redditDescription: Tham gia cộng đồng subreddit r/XMCL
+  redditDescription: Tham gia cộng đồng subreddit r/Veloce
 fileDetail:
   fileSize: Dung lượng tệp
   filesize: Dung lượng tệp
@@ -600,7 +600,7 @@ importModpack:
   selectVersionDescription: 'Chọn phiên bản của {name} để cài đặt:'
   pmcProtected: Planet Minecraft được Cloudflare bảo vệ. Vui lòng sao chép liên kết tải trực tiếp hoặc liên kết dự phòng từ trang đó.
   netdiskTitle: Tải từ ổ đĩa đám mây
-  netdiskDescription: Phiên bản modpack này được lưu trên ổ đĩa đám mây bên ngoài. Nhấn bên dưới để mở trang tải xuống trong trình duyệt, sau đó kéo và thả tệp .zip hoặc .mrpack đã tải vào XMCL.
+  netdiskDescription: Phiên bản modpack này được lưu trên ổ đĩa đám mây bên ngoài. Nhấn bên dưới để mở trang tải xuống trong trình duyệt, sau đó kéo và thả tệp .zip hoặc .mrpack đã tải vào Veloce.
   openNetdisk: Mở ổ đĩa đám mây
   netdiskOpened: Liên kết ổ đĩa đám mây đã được mở trong trình duyệt và sao chép vào bộ nhớ tạm.
   noReleasesFound: Không tìm thấy bản phát hành modpack .mrpack hoặc .zip trong kho lưu trữ này.
@@ -784,7 +784,7 @@ instances:
   addModrinthDescription: Nhập phiên bản Modrinth hiện có. Bạn cần chọn thư mục dữ liệu gốc của Modrinth.
   addPrismDescription: Nhập phiên bản PrismLauncher hiện có.
   addVanilla: Tạo từ Minecraft vanilla
-  addVanillaDescription: Nhập từ thư mục .minecraft thông thường. Thao tác này sẽ sao chép hồ sơ game gốc sang XMCL.
+  addVanillaDescription: Nhập từ thư mục .minecraft thông thường. Thao tác này sẽ sao chép hồ sơ game gốc sang Veloce.
   edition: Phiên bản
   editionJava: Phiên bản Java
   editionBedrock: Phiên bản Bedrock
@@ -812,7 +812,7 @@ java:
   importedJavaHint: Được nhập thủ công từ tệp
   importFromFile: Nhập Java từ tệp
   internalJava: Java nội bộ
-  internalJavaHint: Do XMCL cài đặt
+  internalJavaHint: Do Veloce cài đặt
   invalid: Vị trí Java không hợp lệ
   location: Vị trí Java
   locationHint: Chưa chọn Java — sử dụng mặc định hệ thống
@@ -872,9 +872,9 @@ launchBlocked:
     title: Khởi chạy tiến trình game thất bại
   unexpectedText: Lỗi không mong muốn. Bạn có thể khởi động lại trình khởi chạy để giảm thiểu sự cố. Vui lòng liên hệ với tác giả nếu sự cố này tái diễn.
   launchLinuxDisplayUnavailable:
-    environmentMissing: XMCL không thể khôi phục thông tin hiển thị X11 từ phiên máy tính của bạn. Khởi động lại XMCL từ terminal trong phiên máy tính hiện tại, hoặc đăng xuất rồi đăng nhập lại.
-    noGraphicalSession: XMCL không chạy trong phiên giao diện đồ họa. Hãy khởi động XMCL từ phiên máy tính trước khi khởi chạy Minecraft.
-    sandboxDenied: Hộp cát ứng dụng không thể truy cập X11. Hãy cấp quyền truy cập socket X11 cho XMCL trong quyền Flatpak, sau đó khởi động lại XMCL.
+    environmentMissing: Veloce không thể khôi phục thông tin hiển thị X11 từ phiên máy tính của bạn. Khởi động lại Veloce từ terminal trong phiên máy tính hiện tại, hoặc đăng xuất rồi đăng nhập lại.
+    noGraphicalSession: Veloce không chạy trong phiên giao diện đồ họa. Hãy khởi động Veloce từ phiên máy tính trước khi khởi chạy Minecraft.
+    sandboxDenied: Hộp cát ứng dụng không thể truy cập X11. Hãy cấp quyền truy cập socket X11 cho Veloce trong quyền Flatpak, sau đó khởi động lại Veloce.
     title: Màn hình X11 không khả dụng
     xwaylandMissing: Minecraft cần XWayland trong phiên Wayland này. Hãy cài đặt gói XWayland do bản phân phối Linux của bạn cung cấp, sau đó đăng xuất và đăng nhập lại.
     xwaylandNotRunning: XWayland đã được cài đặt nhưng không có màn hình X11 nào đang chạy. Hãy bật XWayland trong cấu hình bộ tổng hợp (compositor), sau đó đăng xuất và đăng nhập lại.
@@ -1439,7 +1439,7 @@ multiplayer:
   openConsumerPortal: Mở Cổng thông tin khách hàng
   refundHint: Bạn cần hoàn tiền? Hãy truy cập Cổng thông tin khách hàng Waffo để quản lý đơn hàng và gói đăng ký.
   togetherSupportHint: Nếu chế độ nhiều người chơi không hoạt động, hãy tham gia Discord và liên hệ với nhóm phát triển. Chúng tôi sẽ giúp bạn giải quyết vấn đề.
-  autoShareAmbiguous: Có nhiều trò chơi đang chạy. Hãy chọn phiên bản đang lưu trữ thế giới LAN để XMCL có thể chia sẻ.
+  autoShareAmbiguous: Có nhiều trò chơi đang chạy. Hãy chọn phiên bản đang lưu trữ thế giới LAN để Veloce có thể chia sẻ.
   editSharingScope: Chỉnh sửa phạm vi chia sẻ
   gameAvailable: Có trò chơi LAN
   joinGame: Tham gia trò chơi
@@ -1449,7 +1449,7 @@ multiplayer:
   updateSharedInstanceTitle: Cập nhật phiên bản được chia sẻ?
   addFunds: Thêm tiền
   availableBalance: Số dư khả dụng
-  balanceHint: Có thể sử dụng cho các dịch vụ XMCL Together
+  balanceHint: Có thể sử dụng cho các dịch vụ Veloce Together
   billing: Thanh toán
   billingDescription: Quản lý quyền truy cập relay, gói Together Home và các khoản thanh toán.
   billingError: Không thể tải thông tin thanh toán Together. Vui lòng thử lại sau ít phút.
@@ -1457,9 +1457,9 @@ multiplayer:
   buyTogether: Mua Together
   cancelTogether: Hủy gói
   checkout: Mở trang thanh toán Waffo
-  connectionTogetherWarning: Một thành viên trong phòng đã không thể kết nối với bạn trong một thời gian. Hãy thử XMCL Together để cải thiện kết nối cho mọi người trong phòng. Chỉ chủ phòng cần Together.
+  connectionTogetherWarning: Một thành viên trong phòng đã không thể kết nối với bạn trong một thời gian. Hãy thử Veloce Together để cải thiện kết nối cho mọi người trong phòng. Chỉ chủ phòng cần Together.
   masterPurchaseHint: Chỉ chủ phòng cần Together Home để cải thiện kết nối cho mọi người trong phòng.
-  natTogetherWarning: Bộ định tuyến của bạn có thể gặp khó khăn khi kết nối với chủ phòng. Nếu kết nối thất bại, hãy thử XMCL Together để cải thiện kết nối giữa bạn và bạn bè. Chỉ chủ phòng cần mua Together cho phòng.
+  natTogetherWarning: Bộ định tuyến của bạn có thể gặp khó khăn khi kết nối với chủ phòng. Nếu kết nối thất bại, hãy thử Veloce Together để cải thiện kết nối giữa bạn và bạn bè. Chỉ chủ phòng cần mua Together cho phòng.
   togetherName: Minecraft Together
   trialDescription: Một lần dùng thử trong 7 ngày với 1 GB lưu lượng relay.
   trialTitle: Dùng thử kết nối
@@ -1467,7 +1467,7 @@ multiplayer:
   month: tháng
   orderStatus: 'Đơn hàng Waffo: {status}'
   planDescription: 20 GB lưu lượng relay được quản lý mỗi tháng, cùng với hỗ trợ AI khắc phục sự cố modpack.
-  waffoHint: Thanh toán được hoàn tất an toàn trên Waffo Pancake. XMCL không bao giờ nhận số thẻ của bạn.
+  waffoHint: Thanh toán được hoàn tất an toàn trên Waffo Pancake. Veloce không bao giờ nhận số thẻ của bạn.
   subscription:
     active: Đang hoạt động
     cancelled: Đã hủy
@@ -1477,7 +1477,7 @@ multiplayer:
     available: Có bản dùng thử miễn phí
     expired: Đã dùng bản dùng thử
     unavailable: Không có bản dùng thử
-  loginRequiredDescription: Chế độ nhiều người chơi P2P sử dụng dịch vụ trực tuyến XMCL. Hãy đăng nhập vào Tài khoản XMCL để tiếp tục.
+  loginRequiredDescription: Chế độ nhiều người chơi P2P sử dụng dịch vụ trực tuyến Veloce. Hãy đăng nhập vào Tài khoản Veloce để tiếp tục.
   loginRequiredTitle: Đăng nhập để chơi nhiều người P2P
   complete: Hoàn tất
   confirm: Xác nhận
@@ -1537,7 +1537,7 @@ multiplayer:
   joinCreatesMissingRoomHint: Nếu phòng này không tồn tại, bạn sẽ tạo phòng và trở thành chủ phòng.
   relayConnection: Chuyển tiếp
   relayAllowanceSummary: Còn lại {remaining} trong tổng số {total} của giai đoạn này
-  relayServiceAvailable: Dịch vụ chuyển tiếp XMCL Together khả dụng
+  relayServiceAvailable: Dịch vụ chuyển tiếp Veloce Together khả dụng
   waitingForMaster: Đang chờ chủ phòng kết nối lại
   togetherTagline: "Chơi Minecraft cùng bạn bè"
   p2pSettingsSubtitle: "Truyền tải WebRTC, chuyển tiếp và mở cổng cục bộ"
@@ -1584,7 +1584,7 @@ news:
   readMore: Đọc thêm
   sourceAll: Tất cả
   sourceMinecraft: Minecraft
-  sourceXmcl: Blog XMCL
+  sourceXmcl: Blog Veloce
 optifineVersion:
   disable: Vô hiệu hóa Optifine
   empty: Optifine không hỗ trợ Minecraft {version}
@@ -2070,8 +2070,8 @@ server:
   version: Phiên bản yêu cầu của máy chủ
   versionHint: Phiên bản Minecraft cần Ping
   worldPreserve: Bảo lưu thế giới trên máy chủ đích
-  targetTogether: "XMCL Together"
-  targetTogetherHint: "Máy chủ đám mây được quản lý qua XMCL Together — triển khai modpack của phiên bản này và chỉ trả phí khi đang chạy."
+  targetTogether: "Veloce Together"
+  targetTogetherHint: "Máy chủ đám mây được quản lý qua Veloce Together — triển khai modpack của phiên bản này và chỉ trả phí khi đang chạy."
 serverStatus:
   nohost: Không tìm thấy máy chủ!
   ping: Đang ping...
@@ -2082,7 +2082,7 @@ setting:
   about: Giới thiệu
   aboutBmclDescription: BMCL API cung cấp các bản tải xuống thuận tiện cho người dùng tại Trung Quốc Đại Lục
   aboutContributors: 🧑‍💻 Những người đóng góp 🧑‍💻
-  aboutDenoDescription: XMCL tận dụng nền tảng tiện lợi của Deno Deploy cho các ứng dụng JavaScript không máy chủ (serverless)
+  aboutDenoDescription: Veloce tận dụng nền tảng tiện lợi của Deno Deploy cho các ứng dụng JavaScript không máy chủ (serverless)
   aboutLicense: GIẤY PHÉP MIT
   aboutLicenseInfo: Ký mã Windows miễn phí được cung cấp bởi SignPath.io, chứng chỉ bởi SignPath Foundation
   aboutSponsors: 😇 Nhà tài trợ 😇
@@ -2168,16 +2168,16 @@ setting:
   developerMode: Chế độ nhà phát triển
   developerModeDescription: Chế độ nhà phát triển dùng để thử nghiệm các bản mod của riêng bạn
   apiEnvironment: Môi trường API
-  apiEnvironmentDescription: Chọn môi trường máy chủ XMCL để kết nối. Staging sử dụng máy chủ thử nghiệm tách biệt và phiên đăng nhập riêng; cần khởi động lại để áp dụng.
+  apiEnvironmentDescription: Chọn môi trường máy chủ Veloce để kết nối. Staging sử dụng máy chủ thử nghiệm tách biệt và phiên đăng nhập riêng; cần khởi động lại để áp dụng.
   apiEnvironmentOverriddenDescription: Được điều khiển bởi biến môi trường XMCL_API_ENV cho phiên này.
   apiEnvironmentProduction: Sản phẩm (xmcl.app)
   apiEnvironmentStaging: 'Thử nghiệm (*-staging.xmcl.app)'
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: Đang kết nối với API XMCL Staging (api/ai/signaling-staging.xmcl.app). Nhấp để mở Cài đặt.
-  apiEnvironmentRestartHint: Khởi động lại XMCL để áp dụng môi trường API mới.
+  apiEnvironmentStagingTooltip: Đang kết nối với API Veloce Staging (api/ai/signaling-staging.xmcl.app). Nhấp để mở Cài đặt.
+  apiEnvironmentRestartHint: Khởi động lại Veloce để áp dụng môi trường API mới.
   apiEnvironmentRestartNow: Khởi động lại ngay
   disableTelemetry: Vô hiệu hóa đo lường từ xa (Telemetry)
-  disableTelemetryDescription: XMCL sẽ thu thập dữ liệu về các sự kiện khởi chạy trò chơi và đăng nhập của người dùng.
+  disableTelemetryDescription: Veloce sẽ thu thập dữ liệu về các sự kiện khởi chạy trò chơi và đăng nhập của người dùng.
   enableDedicatedGPUOptimization: Chỉ định GPU rời
   enableDedicatedGPUOptimizationDescription: Tùy chọn này sẽ chỉ định GPU rời (Dedicated GPU) cho tiến trình Minecraft.
   enableDiscord: Bật trạng thái hoạt động Discord (Rich Presence)
@@ -2428,11 +2428,11 @@ setting:
   agentControlEndpointOff: Không lắng nghe
   appImageUpdateMode: Quyền quản lý cập nhật AppImage
   appImageExternalMode: Trình quản lý bên ngoài / thay thế thủ công (mặc định)
-  appImageSelfMode: XMCL tự quản lý (tôi sở hữu AppImage này)
+  appImageSelfMode: Veloce tự quản lý (tôi sở hữu AppImage này)
   appImageAutoDownload: Tự động tải xuống bản cập nhật
   appImageAutoInstall: Cài đặt bản cập nhật đã tải xuống khi thoát
-  appImageExternalUpdateHint: Nếu cài đặt qua trình quản lý ứng dụng, hãy cập nhật ở đó và giữ chế độ bên ngoài. Nếu không, hãy tự thay thế AppImage tại đường dẫn hiện tại. Trong chế độ bên ngoài, XMCL không tải xuống hoặc cài đặt bản cập nhật và không thay đổi bản ghi của trình quản lý ứng dụng hay mục trên màn hình nền.
-  appImageSelfUpdateHint: Chỉ chọn tự quản lý cho AppImage do bạn tự quản lý, không phải do trình quản lý ứng dụng quản lý. Bản cập nhật tích hợp yêu cầu đường dẫn tuyệt đối đến AppImage và tên tệp không chứa số phiên bản (ví dụ xmcl.AppImage). Nếu tên chứa phiên bản như 0.73.0, hãy thoát XMCL, tự đổi tên tệp, cập nhật mục trên màn hình nền để trỏ đến đường dẫn cố định đó, rồi khởi chạy lại ứng dụng. Trước khi thực hiện, bạn vẫn phải cập nhật thủ công. XMCL sẽ không đổi tên tệp giúp bạn. Sau khi đổi chế độ, hãy kiểm tra bản cập nhật lại.
+  appImageExternalUpdateHint: Nếu cài đặt qua trình quản lý ứng dụng, hãy cập nhật ở đó và giữ chế độ bên ngoài. Nếu không, hãy tự thay thế AppImage tại đường dẫn hiện tại. Trong chế độ bên ngoài, Veloce không tải xuống hoặc cài đặt bản cập nhật và không thay đổi bản ghi của trình quản lý ứng dụng hay mục trên màn hình nền.
+  appImageSelfUpdateHint: Chỉ chọn tự quản lý cho AppImage do bạn tự quản lý, không phải do trình quản lý ứng dụng quản lý. Bản cập nhật tích hợp yêu cầu đường dẫn tuyệt đối đến AppImage và tên tệp không chứa số phiên bản (ví dụ xmcl.AppImage). Nếu tên chứa phiên bản như 0.73.0, hãy thoát Veloce, tự đổi tên tệp, cập nhật mục trên màn hình nền để trỏ đến đường dẫn cố định đó, rồi khởi chạy lại ứng dụng. Trước khi thực hiện, bạn vẫn phải cập nhật thủ công. Veloce sẽ không đổi tên tệp giúp bạn. Sau khi đổi chế độ, hãy kiểm tra bản cập nhật lại.
 settingLabel:
   global: Toàn cục
   globalHint: Cài đặt này sẽ áp dụng theo cài đặt toàn cục
@@ -2460,7 +2460,7 @@ setup:
   welcome:
     name: Welcome
     subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
-    title: Welcome to X Minecraft Launcher
+    title: Welcome to Veloce
   intent:
     multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
     profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
@@ -2469,7 +2469,7 @@ setup:
     focusLayout: Focus Layout
     livePreview: Live Preview
     storyTitle: Tailor your launcher
-    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    description: Choose how you mainly use Veloce. We will tailor your initial sidebar and home layout accordingly.
     items:
       builder:
         desc: Blueprints, shaders, resource packs and creative worlds
@@ -2543,7 +2543,7 @@ setup:
   dataRoot:
     change: Change
     compactLabel: Game data will be stored at {path}
-    description: Thư mục gốc của dữ liệu không phải là thư mục .minecraft thông thường. Vì cấu trúc thư mục dữ liệu của XMCL khác với phiên bản gốc (vanilla), chúng tôi khuyên bạn không nên sử dụng thư mục .minecraft thông thường làm thư mục gốc dữ liệu.
+    description: Thư mục gốc của dữ liệu không phải là thư mục .minecraft thông thường. Vì cấu trúc thư mục dữ liệu của Veloce khác với phiên bản gốc (vanilla), chúng tôi khuyên bạn không nên sử dụng thư mục .minecraft thông thường làm thư mục gốc dữ liệu.
     drives: Vị trí được khuyên dùng
     name: Thiết lập thư mục dữ liệu
   defaultLayoutDescription: Bố cục mặc định nhằm tối ưu hóa khái niệm "phiên bản" trò chơi. Nó trông giống như các ứng dụng như Discord và cũng được truyền cảm hứng từ các trình khởi chạy game khác như Steam, v.v.
@@ -2701,8 +2701,8 @@ theme:
   selectImage: Chọn hình ảnh
   selectMusic: Chọn nhạc
   selectVideo: Chọn video
-  title: XMCL
-title: XMCL
+  title: Veloce
+title: Veloce
 transportType:
   host: Ứng viên máy chủ (Host Candidate)
   prflx: Ứng viên phản chiếu ngang hàng
@@ -3000,7 +3000,7 @@ gamepad:
   steamAddedNotify: Đã thêm trình khởi chạy vào Thư viện Steam thành công! Vui lòng khởi động lại Steam để áp dụng.
   steamAlreadyAddedNotify: Trình khởi chạy đã có sẵn trong Thư viện Steam của bạn.
   steamDeckTitle: Phát hiện Steam Deck
-  steamDeckDesc: Chúng tôi phát hiện bạn đang chạy trên Steam Deck. Bạn có muốn thêm XMCL vào Thư viện Steam của mình dưới dạng trò chơi ngoài Steam để tích hợp đầy đủ lớp phủ Steam và điều khiển trong Gaming Mode không?
+  steamDeckDesc: Chúng tôi phát hiện bạn đang chạy trên Steam Deck. Bạn có muốn thêm Veloce vào Thư viện Steam của mình dưới dạng trò chơi ngoài Steam để tích hợp đầy đủ lớp phủ Steam và điều khiển trong Gaming Mode không?
   steamDeckAddBtn: Thêm vào Steam ({btn})
   steamDeckCancelBtn: Hủy ({btn})
   disconnected: Đã ngắt kết nối bộ điều khiển
@@ -3189,16 +3189,16 @@ xmclAccount:
   accountSummary: Tài khoản
   confirmMerge: Xác nhận hợp nhất tài khoản
   createdAt: Đã tạo vào {date}
-  description: Danh tính XMCL không cần mật khẩu của bạn, tách biệt với tài khoản trò chơi Minecraft.
+  description: Danh tính Veloce không cần mật khẩu của bạn, tách biệt với tài khoản trò chơi Minecraft.
   expiresAt: Hết hạn vào {date}
-  gameAccountsSeparate: Việc xóa tài khoản trò chơi không hủy liên kết phương thức đăng nhập XMCL.
+  gameAccountsSeparate: Việc xóa tài khoản trò chơi không hủy liên kết phương thức đăng nhập Veloce.
   guest: Khách
-  identityConflict: Lần đăng nhập {provider} này thuộc về một Tài khoản XMCL khác. Các tài khoản không bao giờ được hợp nhất tự động.
+  identityConflict: Lần đăng nhập {provider} này thuộc về một Tài khoản Veloce khác. Các tài khoản không bao giờ được hợp nhất tự động.
   linkAccountWith: Liên kết tài khoản với
   mergePreview: Xem lại các tài nguyên sẽ được chuyển trước khi xác nhận.
-  mergeNeedsSession: Đăng nhập vào Tài khoản XMCL bạn muốn giữ lại trước khi xem lại việc hợp nhất.
+  mergeNeedsSession: Đăng nhập vào Tài khoản Veloce bạn muốn giữ lại trước khi xem lại việc hợp nhất.
   mergeQueued: Đang tiến hành hợp nhất tài khoản.
-  requestFailed: Dịch vụ Tài khoản XMCL không thể hoàn tất yêu cầu này. Tài khoản trò chơi của bạn không bị thay đổi.
+  requestFailed: Dịch vụ Tài khoản Veloce không thể hoàn tất yêu cầu này. Tài khoản trò chơi của bạn không bị thay đổi.
   reviewMerge: Xem lại việc hợp nhất
   session: Phiên
   sessionActive: Hoạt động
@@ -3210,7 +3210,7 @@ xmclAccount:
     deleted: Đã xóa
     deletion_pending: Đang chờ xóa
     merged: Đã hợp nhất
-  title: Tài khoản XMCL
+  title: Tài khoản Veloce
 modCategory:
   optimization: Tối ưu hóa & Hiệu năng
   libraries: Thư viện & API
@@ -3312,10 +3312,10 @@ shareProfile:
   actionTooltip: 'Chia sẻ liên kết gói mod'
   title: 'Chia sẻ hồ sơ gói mod'
   loginRequiredTitle: 'Đăng nhập để chia sẻ gói mod của bạn'
-  loginRequiredDescription: 'Đăng nhập bằng tài khoản XMCL để tạo và cập nhật liên kết gói mod có thể chia sẻ cho bạn bè.'
+  loginRequiredDescription: 'Đăng nhập bằng tài khoản Veloce để tạo và cập nhật liên kết gói mod có thể chia sẻ cho bạn bè.'
   scanningMods: 'Đang quét mod trong hồ sơ này...'
   whatWillBeUploadedTitle: 'Nội dung sẽ được tải lên'
-  uploadDestinationNotice: 'Một hồ sơ JSON văn bản thuần gọn nhẹ sẽ được lưu trên đám mây XMCL ({host}).'
+  uploadDestinationNotice: 'Một hồ sơ JSON văn bản thuần gọn nhẹ sẽ được lưu trên đám mây Veloce ({host}).'
   uploadIncludes: 'Bao gồm: tên hồ sơ, phiên bản Minecraft {mc} / bộ nạp mod và {count} tham chiếu mod có thể tải từ Modrinth / CurseForge.'
   uploadExcludes: 'Không bao gồm: thế giới đã lưu, tệp cấu hình, gói tài nguyên và mod chỉ có cục bộ.'
   publicReadNotice: 'Bất kỳ ai có liên kết đều có thể nhập và đồng bộ bản cập nhật mà không cần đăng nhập.'
@@ -3325,7 +3325,7 @@ shareProfile:
   revisionLabel: 'Phiên bản #{revision}'
   copyLink: 'Sao chép liên kết'
   copied: 'Đã sao chép'
-  friendPasteHint: 'Gửi liên kết này cho bạn bè — khi sao chép và chuyển sang XMCL (hoặc dán vào XMCL), hộp thoại nhập sẽ tự động mở và giữ đồng bộ.'
+  friendPasteHint: 'Gửi liên kết này cho bạn bè — khi sao chép và chuyển sang Veloce (hoặc dán vào Veloce), hộp thoại nhập sẽ tự động mở và giữ đồng bộ.'
   createLink: 'Tạo liên kết chia sẻ'
   updateLink: 'Cập nhật liên kết'
   stopSharing: 'Ngừng chia sẻ'
@@ -3391,7 +3391,7 @@ dedicatedServer:
   address: "Địa chỉ máy chủ"
   lastSaved: "Bản lưu gần nhất: {size} · {time}"
   noSnapshotYet: "Thế giới mới sẽ được tạo ở lần khởi động đầu tiên."
-  signInRequired: "Đăng nhập tài khoản XMCL để quản lý máy chủ riêng."
+  signInRequired: "Đăng nhập tài khoản Veloce để quản lý máy chủ riêng."
   unavailable: "Máy chủ riêng chưa được bật trên môi trường API này."
   loadError: "Không thể tải danh sách máy chủ riêng."
   createError: "Không thể tạo máy chủ riêng."
@@ -3454,9 +3454,9 @@ dedicatedServer:
   connectionAddressLabel: "Địa chỉ máy chủ / IP"
   addressPendingHint: "Chưa đặt tên miền tùy chỉnh — IP sẽ xuất hiện khi khởi động, hoặc đặt tên miền cố định ngay bây giờ."
   directIpShort: "IP trực tiếp:"
-  signInTitle: "Đăng nhập vào XMCL Together"
+  signInTitle: "Đăng nhập vào Veloce Together"
   goToTogether: "Đi tới Together"
-  deployInstanceTitle: "Triển khai phiên bản này lên XMCL Together"
+  deployInstanceTitle: "Triển khai phiên bản này lên Veloce Together"
   deployInstanceDescription: "Chọn gói để tạo máy chủ đám mây riêng và triển khai trực tiếp gói mod của phiên bản này."
   linkExistingServer: "Hoặc liên kết máy chủ chưa được gán hiện có:"
   linkExistingServerAction: "Liên kết máy chủ"
@@ -3605,10 +3605,10 @@ dedicatedServer:
   gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
   pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
   advancedBadge: "Advanced"
-  localNudgeTitle: "Local server ready? Move it to XMCL Together in one click"
+  localNudgeTitle: "Local server ready? Move it to Veloce Together in one click"
   localNudgeDescription: "Bring your selected server mods, configs, and world straight to the cloud—pay only while playing, no port forwarding needed."
   localNudgeDescriptionWithAssets: "Ready to migrate: {assets}. Keep your exact setup in the cloud—pay only while playing, no port forwarding needed."
-  localNudgeAction: "Move to XMCL Together"
+  localNudgeAction: "Move to Veloce Together"
   migrationModsShort: "{count} server mods"
   migrationConfigsShort: "{count} config files"
   migrationLocalWorldShort: "Local server world"
