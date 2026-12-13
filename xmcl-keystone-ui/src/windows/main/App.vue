@@ -339,4 +339,52 @@ img {
 .classic-sidebar-right :deep(.multiplayer-desktop .desktop-main) {
   padding-right: 0;
 }
+
+
+/* Narrow-screen sizing only: preserve the existing layout and visual design. */
+@media (max-width: 640px) {
+  .app-layout {
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .app-layout > main {
+    min-width: 0;
+    min-height: 0;
+  }
+
+  .app-layout :deep(.sidebar-container) {
+    flex: 0 0 56px;
+    width: 56px;
+    min-width: 56px;
+  }
+
+  .app-layout :deep(.sidebar) {
+    width: 56px !important;
+    min-width: 56px !important;
+    padding-block: 4px;
+  }
+
+  .app-layout :deep(.sidebar__section),
+  .app-layout :deep(.sidebar__instances) {
+    padding-inline: 2px;
+  }
+
+  .app-layout :deep(.sidebar__divider) {
+    margin-inline: 8px;
+  }
+
+  .app-layout :deep(.sidebar-horizontal) {
+    max-width: calc(100vw - 16px);
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .main-system-bar :deep(.system-bar-back-btn) {
+    width: 48px;
+    min-width: 48px;
+  }
+}
+
 </style>
