@@ -96,9 +96,9 @@ backup:
   noInstancesFound: 런처에서 인스턴스를 찾을 수 없습니다.
   excludeLibrariesNotice: 코어 라이브러리, 마인크래프트 에셋 및 임시 캐시는 용량 절약을 위해 자동 제외되며 게임 실행 시 자동으로 다운로드됩니다.
   create: 백업 생성
-  createTitle: XMCL 백업 아카이브 생성
-  saveDialogTitle: XMCL 백업 아카이브 저장
-  fileFilterName: XMCL 백업 아카이브 (*.xmclbackup, *.zip)
+  createTitle: Veloce 백업 아카이브 생성
+  saveDialogTitle: Veloce 백업 아카이브 저장
+  fileFilterName: Veloce 백업 아카이브 (*.xmclbackup, *.zip)
   createError: 백업 생성 실패
   loadManifestError: 백업 아카이브 읽기 실패
   restore: 복원
@@ -137,9 +137,9 @@ backup:
   stageLabel: '단계: {stage}'
   searchInstancesPlaceholder: 이름 또는 버전으로 인스턴스 검색...
   selectBackupFilePrompt: 복원할 백업 아카이브 선택
-  selectBackupFileDescription: 저장된 XMCL 데이터 및 인스턴스가 포함된 .xmclbackup 또는 .zip 파일을 선택하세요.
+  selectBackupFileDescription: 저장된 Veloce 데이터 및 인스턴스가 포함된 .xmclbackup 또는 .zip 파일을 선택하세요.
   selectFile: 파일 선택
-  selectBackupFileTitle: XMCL 백업 아카이브 열기
+  selectBackupFileTitle: Veloce 백업 아카이브 열기
   createdOn: '{date} 생성됨'
   changeFile: 파일 변경
   dataToRestore: 복원할 데이터
@@ -462,7 +462,7 @@ feedback:
   qqDescription: 'QQ 피드백 그룹에 들어가 저자와 직접 대화하세요. 그룹 번호: {number}'
   qqEnterGroup: 참여
   reddit: Reddit
-  redditDescription: r/XMCL 서브레딧 커뮤니티에 참여하세요
+  redditDescription: r/Veloce 서브레딧 커뮤니티에 참여하세요
 fileDetail:
   fileSize: 파일 크기
   filesize: 파일 크기
@@ -491,7 +491,7 @@ importModpack:
   selectVersionDescription: '설치할 {name} 버전을 선택하세요:'
   pmcProtected: Planet Minecraft는 Cloudflare로 보호됩니다. 페이지에서 직접 다운로드 링크 또는 미러 링크를 복사하세요.
   netdiskTitle: 클라우드 드라이브에서 다운로드
-  netdiskDescription: 이 모드팩 버전은 외부 클라우드 드라이브에 저장되어 있습니다. 아래 버튼을 눌러 브라우저에서 다운로드 페이지를 연 다음, 다운로드한 .zip 또는 .mrpack 파일을 XMCL로 끌어다 놓으세요.
+  netdiskDescription: 이 모드팩 버전은 외부 클라우드 드라이브에 저장되어 있습니다. 아래 버튼을 눌러 브라우저에서 다운로드 페이지를 연 다음, 다운로드한 .zip 또는 .mrpack 파일을 Veloce로 끌어다 놓으세요.
   openNetdisk: 클라우드 드라이브 열기
   netdiskOpened: 클라우드 드라이브 링크를 브라우저에서 열고 클립보드에 복사했습니다.
   noReleasesFound: 이 저장소에서 .mrpack 또는 .zip 모드팩 릴리스를 찾을 수 없습니다.
@@ -666,7 +666,7 @@ instances:
   addMMCDescription: 기존 MultiMC 인스턴스 가져오기. MultiMC의 데이터 폴더를 선택해야 합니다.
   addModrinthDescription: 기존 Modrinth 인스턴스 가져오기. Modrinth 루트 데이터 폴더를 선택해야 합니다.
   addVanilla: 바닐라 마인크래프트에서 생성
-  addVanillaDescription: 일반 .minecraft 폴더에서 가져오기. 원본 게임 프로필을 XMCL로 복제합니다.
+  addVanillaDescription: 일반 .minecraft 폴더에서 가져오기. 원본 게임 프로필을 Veloce로 복제합니다.
   fix: 수리
   folderSetting: 폴더 설정
   importFolderDescription: 마인크래프트를 런처로 가져오기
@@ -692,7 +692,7 @@ java:
   importedJavaHint: 파일에서 수동으로 가져옴
   importFromFile: 파일에서 자바 가져오기
   internalJava: 내부 Java
-  internalJavaHint: XMCL에서 설치함
+  internalJavaHint: Veloce에서 설치함
   invalid: 잘못된 자바 버전
   location: 자바 버전
   maxMemory: 최대 메모리
@@ -761,9 +761,9 @@ launchBlocked:
     title: 게임 프로세스 시작 실패
   unexpectedText: 예상치 못한 상황입니다. 런처를 재시작하면 문제가 완화될 수 있습니다. 이 문제가 다시 발생하면 개발자에게 문의하세요.
   launchLinuxDisplayUnavailable:
-    environmentMissing: XMCL이 현재 데스크톱 세션에서 X11 디스플레이 정보를 복구하지 못했습니다. 현재 데스크톱 세션의 터미널에서 XMCL을 다시 시작하거나 로그아웃 후 다시 로그인하세요.
-    noGraphicalSession: XMCL이 그래픽 데스크톱 세션에서 실행되고 있지 않습니다. Minecraft를 실행하기 전에 데스크톱 세션에서 XMCL을 시작하세요.
-    sandboxDenied: 애플리케이션 샌드박스가 X11에 접근할 수 없습니다. Flatpak 권한에서 XMCL에 X11 소켓 접근 권한을 부여한 다음 XMCL을 다시 시작하세요.
+    environmentMissing: Veloce이 현재 데스크톱 세션에서 X11 디스플레이 정보를 복구하지 못했습니다. 현재 데스크톱 세션의 터미널에서 Veloce을 다시 시작하거나 로그아웃 후 다시 로그인하세요.
+    noGraphicalSession: Veloce이 그래픽 데스크톱 세션에서 실행되고 있지 않습니다. Minecraft를 실행하기 전에 데스크톱 세션에서 Veloce을 시작하세요.
+    sandboxDenied: 애플리케이션 샌드박스가 X11에 접근할 수 없습니다. Flatpak 권한에서 Veloce에 X11 소켓 접근 권한을 부여한 다음 Veloce을 다시 시작하세요.
     title: X11 디스플레이를 사용할 수 없음
     xwaylandMissing: 이 Wayland 세션의 Minecraft에는 XWayland가 필요합니다. Linux 배포판에서 제공하는 XWayland 패키지를 설치한 후 로그아웃했다가 다시 로그인하세요.
     xwaylandNotRunning: XWayland가 설치되어 있지만 실행 중인 X11 디스플레이가 없습니다. 컴포지터 설정에서 XWayland를 활성화한 다음 로그아웃했다가 다시 로그인하세요.
@@ -1294,7 +1294,7 @@ multiplayer:
   openConsumerPortal: 소비자 포털 열기
   refundHint: 환불이 필요하신가요? Waffo 소비자 포털에서 주문과 구독을 관리하세요.
   togetherSupportHint: 멀티플레이가 작동하지 않으면 Discord에 참여하여 개발팀에 문의하세요. 문제 해결을 도와드리겠습니다.
-  autoShareAmbiguous: 여러 게임이 실행 중입니다. XMCL이 공유할 수 있도록 LAN 월드를 호스팅하는 인스턴스를 선택하세요.
+  autoShareAmbiguous: 여러 게임이 실행 중입니다. Veloce이 공유할 수 있도록 LAN 월드를 호스팅하는 인스턴스를 선택하세요.
   editSharingScope: 공유 범위 편집
   gameAvailable: LAN 게임 사용 가능
   joinGame: 게임 참가
@@ -1304,7 +1304,7 @@ multiplayer:
   updateSharedInstanceTitle: 공유 인스턴스를 업데이트할까요?
   addFunds: 잔액 추가
   availableBalance: 사용 가능 잔액
-  balanceHint: XMCL Together 서비스에 사용 가능
+  balanceHint: Veloce Together 서비스에 사용 가능
   billing: 결제
   billingDescription: 릴레이 액세스, Together Home 플랜 및 결제를 관리합니다.
   billingError: Together 결제를 불러오지 못했습니다. 잠시 후 다시 시도하세요.
@@ -1312,9 +1312,9 @@ multiplayer:
   buyTogether: Together 구매
   cancelTogether: 플랜 취소
   checkout: Waffo 결제 열기
-  connectionTogetherWarning: 방 구성원 한 명이 한동안 사용자에게 연결하지 못하고 있습니다. 방의 모든 구성원이 더 원활하게 연결되도록 XMCL Together를 사용해 보세요. Together는 방장만 필요합니다.
+  connectionTogetherWarning: 방 구성원 한 명이 한동안 사용자에게 연결하지 못하고 있습니다. 방의 모든 구성원이 더 원활하게 연결되도록 Veloce Together를 사용해 보세요. Together는 방장만 필요합니다.
   masterPurchaseHint: 방의 모든 구성원이 더 원활하게 연결되도록 Together Home은 방장만 필요합니다.
-  natTogetherWarning: 라우터가 방장에게 연결하는 데 문제가 있을 수 있습니다. 연결에 실패하면 사용자와 친구들의 연결을 개선하기 위해 XMCL Together를 사용해 보세요. 이 방에서 Together를 구매해야 하는 사람은 방장뿐입니다.
+  natTogetherWarning: 라우터가 방장에게 연결하는 데 문제가 있을 수 있습니다. 연결에 실패하면 사용자와 친구들의 연결을 개선하기 위해 Veloce Together를 사용해 보세요. 이 방에서 Together를 구매해야 하는 사람은 방장뿐입니다.
   togetherName: Minecraft Together
   trialDescription: 1 GB 릴레이 트래픽이 포함된 7일 체험판 1회입니다.
   trialTitle: 연결성 체험판
@@ -1322,7 +1322,7 @@ multiplayer:
   month: 개월
   orderStatus: 'Waffo 주문: {status}'
   planDescription: 매월 20 GB의 관리형 릴레이 트래픽과 모드팩 문제 해결을 위한 AI 지원을 제공합니다.
-  waffoHint: 결제는 Waffo Pancake에서 안전하게 처리됩니다. XMCL은 카드 번호를 받지 않습니다.
+  waffoHint: 결제는 Waffo Pancake에서 안전하게 처리됩니다. Veloce은 카드 번호를 받지 않습니다.
   subscription:
     active: 활성
     cancelled: 취소됨
@@ -1332,7 +1332,7 @@ multiplayer:
     available: 무료 체험 사용 가능
     expired: 체험판 사용됨
     unavailable: 체험판 사용 불가
-  loginRequiredDescription: P2P 멀티플레이어는 XMCL 온라인 서비스를 사용합니다. 계속하려면 XMCL 계정에 로그인하세요.
+  loginRequiredDescription: P2P 멀티플레이어는 Veloce 온라인 서비스를 사용합니다. 계속하려면 Veloce 계정에 로그인하세요.
   loginRequiredTitle: P2P 멀티플레이어 로그인
   complete: 완료
   confirm: 확인
@@ -1392,7 +1392,7 @@ multiplayer:
   joinCreatesMissingRoomHint: 이 방이 존재하지 않으면 방을 생성하고 방장이 됩니다.
   relayConnection: 릴레이
   relayAllowanceSummary: 이번 주기에 {total} 중 {remaining} 남음
-  relayServiceAvailable: XMCL Together 릴레이 서비스 사용 가능
+  relayServiceAvailable: Veloce Together 릴레이 서비스 사용 가능
   waitingForMaster: 방장이 다시 연결되기를 기다리는 중
   togetherTagline: "친구들과 Minecraft 플레이"
   p2pSettingsSubtitle: "WebRTC 전송, 릴레이 및 로컬 포트 포워딩"
@@ -1439,7 +1439,7 @@ news:
   readMore: 더 읽기
   sourceAll: 전체
   sourceMinecraft: Minecraft
-  sourceXmcl: XMCL 블로그
+  sourceXmcl: Veloce 블로그
 optifineVersion:
   disable: Optifine 비활성화
   empty: Optifine은 마인크래프트 {version} 을(를) 지원하지 않습니다
@@ -1860,8 +1860,8 @@ server:
   version: 서버가 요구하는 버전
   versionHint: 핑을 보낼 마인크래프트 버전
   worldPreserve: 대상 서버 월드 보존
-  targetTogether: "XMCL Together"
-  targetTogetherHint: "XMCL Together 관리형 클라우드 서버 — 이 인스턴스의 모드팩을 배포하고 실행 중일 때만 요금을 지불합니다."
+  targetTogether: "Veloce Together"
+  targetTogetherHint: "Veloce Together 관리형 클라우드 서버 — 이 인스턴스의 모드팩을 배포하고 실행 중일 때만 요금을 지불합니다."
 serverStatus:
   nohost: 호스트를 찾을 수 없습니다!
   ping: 핑 중...
@@ -1884,7 +1884,7 @@ setting:
   about: 정보
   aboutBmclDescription: BMCL API는 중국 본토의 사용자를 위한 편리한 다운로드를 제공합니다
   aboutContributors: 🧑‍💻 기여자 🧑‍💻
-  aboutDenoDescription: XMCL은 서버리스 JavaScript 애플리케이션을 위해 Deno Deploy의 간편한 플랫폼을 활용합니다
+  aboutDenoDescription: Veloce은 서버리스 JavaScript 애플리케이션을 위해 Deno Deploy의 간편한 플랫폼을 활용합니다
   aboutLicense: MIT LICENSE
   aboutLicenseInfo: SignPath.io가 제공하는 Windows의 무료 코드 서명, SignPath Foundation에서 인증
   aboutSponsors: 😇 스폰서 😇
@@ -1948,16 +1948,16 @@ setting:
   developerMode: 개발자 모드
   developerModeDescription: 개발자 모드는 자신의 모드를 테스트하기 위한 것입니다
   apiEnvironment: API 환경
-  apiEnvironmentDescription: '연결할 XMCL 백엔드 환경을 선택합니다. Staging은 분리된 테스트 서버와 별도의 계정 세션을 사용하며, 적용하려면 재시작해야 합니다.'
+  apiEnvironmentDescription: '연결할 Veloce 백엔드 환경을 선택합니다. Staging은 분리된 테스트 서버와 별도의 계정 세션을 사용하며, 적용하려면 재시작해야 합니다.'
   apiEnvironmentOverriddenDescription: 이 세션에서는 XMCL_API_ENV 환경 변수에 의해 제어됩니다.
   apiEnvironmentProduction: 프로덕션 (xmcl.app)
   apiEnvironmentStaging: '스테이징 (*-staging.xmcl.app)'
   apiEnvironmentStagingBadge: STAGING
-  apiEnvironmentStagingTooltip: XMCL Staging API(api/ai/signaling-staging.xmcl.app)에 연결됨. 클릭하여 설정 열기.
-  apiEnvironmentRestartHint: 새 API 환경을 적용하려면 XMCL을 재시작하세요.
+  apiEnvironmentStagingTooltip: Veloce Staging API(api/ai/signaling-staging.xmcl.app)에 연결됨. 클릭하여 설정 열기.
+  apiEnvironmentRestartHint: 새 API 환경을 적용하려면 Veloce을 재시작하세요.
   apiEnvironmentRestartNow: 지금 재시작
   disableTelemetry: 원격 분석 비활성화
-  disableTelemetryDescription: XMCL이 게임 실행 및 사용자 로그인 이벤트를 수집합니다.
+  disableTelemetryDescription: Veloce이 게임 실행 및 사용자 로그인 이벤트를 수집합니다.
   enableDedicatedGPUOptimization: 전용 GPU 할당
   enableDedicatedGPUOptimizationDescription: 이 옵션은 마인크래프트 프로세스에 전용 GPU를 할당합니다.
   enableDiscord: Discord 상태 표시 활성화
@@ -2222,11 +2222,11 @@ setting:
   agentControlEndpointOff: 수신 중이 아님
   appImageUpdateMode: AppImage 업데이트 관리 방식
   appImageExternalMode: 외부 관리자 / 수동 교체 (기본값)
-  appImageSelfMode: XMCL 자체 관리 (사용자가 직접 AppImage 관리)
+  appImageSelfMode: Veloce 자체 관리 (사용자가 직접 AppImage 관리)
   appImageAutoDownload: 업데이트 자동 다운로드
   appImageAutoInstall: 종료 시 다운로드한 업데이트 설치
-  appImageExternalUpdateHint: 앱 관리자로 설치한 경우 해당 관리자에서 업데이트하고 외부 모드를 유지하세요. 그렇지 않으면 기존 경로의 AppImage를 직접 교체하세요. 외부 모드에서 XMCL은 업데이트를 다운로드하거나 설치하지 않으며 앱 관리자 기록이나 데스크톱 항목도 변경하지 않습니다.
-  appImageSelfUpdateHint: 앱 관리자가 아닌 사용자가 직접 관리하는 AppImage에만 자체 관리를 선택하세요. 내장 업데이트에는 파일 이름에 버전 번호가 없는 AppImage의 절대 경로가 필요합니다 (예를 들어 xmcl.AppImage). 이름에 0.73.0과 같은 버전이 포함되어 있다면 XMCL을 종료하고 파일 이름을 직접 변경한 다음 데스크톱 항목이 해당 고정 경로를 가리키도록 수정하고 다시 실행하세요. 그때까지 업데이트는 수동으로 해야 합니다. XMCL이 파일 이름을 대신 변경하지 않습니다. 모드를 변경한 후 업데이트를 다시 확인하세요.
+  appImageExternalUpdateHint: 앱 관리자로 설치한 경우 해당 관리자에서 업데이트하고 외부 모드를 유지하세요. 그렇지 않으면 기존 경로의 AppImage를 직접 교체하세요. 외부 모드에서 Veloce은 업데이트를 다운로드하거나 설치하지 않으며 앱 관리자 기록이나 데스크톱 항목도 변경하지 않습니다.
+  appImageSelfUpdateHint: 앱 관리자가 아닌 사용자가 직접 관리하는 AppImage에만 자체 관리를 선택하세요. 내장 업데이트에는 파일 이름에 버전 번호가 없는 AppImage의 절대 경로가 필요합니다 (예를 들어 xmcl.AppImage). 이름에 0.73.0과 같은 버전이 포함되어 있다면 Veloce을 종료하고 파일 이름을 직접 변경한 다음 데스크톱 항목이 해당 고정 경로를 가리키도록 수정하고 다시 실행하세요. 그때까지 업데이트는 수동으로 해야 합니다. Veloce이 파일 이름을 대신 변경하지 않습니다. 모드를 변경한 후 업데이트를 다시 확인하세요.
 settingLabel:
   global: 전체
   globalHint: 이 설정은 모든 인스턴스에 적용됩니다
@@ -2254,7 +2254,7 @@ setup:
   welcome:
     name: Welcome
     subtitle: Let us tailor your Minecraft launcher in just a few quick steps.
-    title: Welcome to X Minecraft Launcher
+    title: Welcome to Veloce
   intent:
     multiSelectDesc: Pick all that apply so we can understand how you play and suggest a fitting layout.
     profileOnlyHint: Your choices only help us understand your playstyle and suggest a starting layout — nothing is locked.
@@ -2263,7 +2263,7 @@ setup:
     focusLayout: Focus Layout
     livePreview: Live Preview
     storyTitle: Tailor your launcher
-    description: Choose how you mainly use XMCL. We will tailor your initial sidebar and home layout accordingly.
+    description: Choose how you mainly use Veloce. We will tailor your initial sidebar and home layout accordingly.
     items:
       builder:
         desc: Blueprints, shaders, resource packs and creative worlds
@@ -2337,7 +2337,7 @@ setup:
   dataRoot:
     change: Change
     compactLabel: Game data will be stored at {path}
-    description: 최상위 폴더가 일반적인 .minecraft 디렉터리가 아닙니다.  XMCL 데이터 디렉터리 구조는 기본 버전과 다르기 때문에, 일반적인 .minecraft 디렉터리를 최상위 폴더로 사용하는 것을 권장하지 않습니다.
+    description: 최상위 폴더가 일반적인 .minecraft 디렉터리가 아닙니다.  Veloce 데이터 디렉터리 구조는 기본 버전과 다르기 때문에, 일반적인 .minecraft 디렉터리를 최상위 폴더로 사용하는 것을 권장하지 않습니다.
     drives: 권장 위치
     name: 데이터 디렉터리 설정
   defaultLayoutDescription: 기본 레이아웃은 게임 "인스턴스" 개념을 향상시키려고 합니다. Discord와 같은 앱처럼 보입니다. Steam과 같은 다른 게임 런처 앱에서도 영감을 받았습니다.
@@ -2495,8 +2495,8 @@ theme:
   selectImage: 이미지 선택
   selectMusic: 음악 선택
   selectVideo: 비디오 선택
-  title: XMCL
-title: XMCL
+  title: Veloce
+title: Veloce
 transportType:
   host: 호스트 후보
   prflx: 피어 반사 후보
@@ -2803,13 +2803,13 @@ agent:
   createDatapackItemPrompt: "커스텀 모델 아이템과 조합법이 포함된 데이터 팩을 내 월드용으로 만들어 주세요."
   createDatapackChipStructure: "자연 생성 구조물"
   createDatapackStructurePrompt: "건축 설계도를 만들고 월드에 자연 생성되는 데이터 팩 구조물로 패키징해 주세요."
-  accessRequiredHint: 기본 제공 에이전트를 사용하려면 XMCL을 구독하거나 설정에서 자체 AI 제공자를 구성하세요.
-  subscribeXmcl: XMCL 구독
+  accessRequiredHint: Veloce has no subscription AI gateway. Configure a local Ollama provider or your own hosted AI provider in Settings. Hosted services may charge.
+  subscribeXmcl: Configure AI provider
   callingTool: '{name} 호출 중…'
   disabledPlaceholder: 에이전트 비활성화됨
   emptyHint: 에이전트에게 인스턴스 검사, 모드 활성화/비활성화, 로그 읽기 또는 충돌 진단을 요청하세요.
   inputPlaceholder: 에이전트에게 질문하기… (전송하려면 Enter, 줄바꿈은 Shift+Enter)
-  notConfiguredHint: 설정 → 일반 → AI 에이전트에서 API 키, 모델 및 OpenAI 호환 엔드포인트를 설정하세요. 예를 들어 OpenAI 또는 Claude 호환 게이트웨이를 사용할 수 있습니다.
+  notConfiguredHint: For a no-API-fee setup, run Ollama locally and use http://127.0.0.1:11434/v1, then enter your model name. Hosted AI providers may charge.
   notConfiguredTitle: 에이전트가 설정되지 않음
   openSettings: 설정 열기
   reset: 대화 초기화
@@ -2821,7 +2821,7 @@ agent:
   suggestion2: 모드가 충돌합니다 — 원인을 찾고 해결 방법을 알려주세요.
   suggestion3: '모드팩 빌드: 원하는 기능이 있는 모드를 찾아 이 인스턴스에 설치해 주세요.'
   thinking: 생각 중…
-  title: XMCL 에이전트
+  title: Veloce 에이전트
   toggleHint: 토글하려면
   abort: 생성 중지
   confirmAccept: 계속
@@ -2864,7 +2864,7 @@ agent:
   preview3dGui: "GUI"
   preview3dThirdPerson: "3인칭"
   preview3dFirstPerson: "1인칭"
-  aiBalanceInsufficient: "추가 AI 문제 해결을 위한 XMCL Together 잔액이 부족합니다. 멀티플레이 → 결제에서 충전해 주세요."
+  aiBalanceInsufficient: "추가 AI 문제 해결을 위한 Veloce Together 잔액이 부족합니다. 멀티플레이 → 결제에서 충전해 주세요."
 difficulty:
   easy: 쉬움
   hard: 어려움
@@ -3004,7 +3004,7 @@ gamepad:
   steamAddedNotify: Steam 라이브러리에 런처를 추가했습니다! 라이브러리에서 확인하려면 Steam을 다시 시작해 주세요.
   steamAlreadyAddedNotify: 런처가 이미 Steam 라이브러리에 있습니다.
   steamDeckTitle: Steam Deck 감지됨
-  steamDeckDesc: Steam Deck에서 실행 중임이 감지되었습니다. 게이밍 모드에서 온전한 Steam 오버레이 및 컨트롤러 연동을 위해 XMCL을 Steam 라이브러리에 비 Steam 게임으로 추가하시겠습니까?
+  steamDeckDesc: Steam Deck에서 실행 중임이 감지되었습니다. 게이밍 모드에서 온전한 Steam 오버레이 및 컨트롤러 연동을 위해 Veloce을 Steam 라이브러리에 비 Steam 게임으로 추가하시겠습니까?
   steamDeckAddBtn: Steam에 추가 ({btn})
   steamDeckCancelBtn: 취소 ({btn})
   disconnected: 컨트롤러 연결 끊김
@@ -3193,16 +3193,16 @@ xmclAccount:
   accountSummary: 계정
   confirmMerge: 계정 병합 확인
   createdAt: '{date} 생성됨'
-  description: Minecraft 게임 계정과 별개인 비밀번호 없는 XMCL ID입니다.
+  description: Minecraft 게임 계정과 별개인 비밀번호 없는 Veloce ID입니다.
   expiresAt: '{date} 만료'
-  gameAccountsSeparate: 게임 계정을 제거해도 XMCL 로그인 방법의 연결이 해제되지 않습니다.
+  gameAccountsSeparate: 게임 계정을 제거해도 Veloce 로그인 방법의 연결이 해제되지 않습니다.
   guest: 게스트
-  identityConflict: 이 {provider} 로그인은 다른 XMCL 계정에 속해 있습니다. 계정은 자동으로 병합되지 않습니다.
+  identityConflict: 이 {provider} 로그인은 다른 Veloce 계정에 속해 있습니다. 계정은 자동으로 병합되지 않습니다.
   linkAccountWith: 다음으로 계정 연결
   mergePreview: 확인하기 전에 이동할 리소스를 검토하세요.
-  mergeNeedsSession: 병합을 검토하기 전에 유지하려는 XMCL 계정에 로그인하세요.
+  mergeNeedsSession: 병합을 검토하기 전에 유지하려는 Veloce 계정에 로그인하세요.
   mergeQueued: 계정 병합이 진행 중입니다.
-  requestFailed: XMCL 계정 서비스에서 이 요청을 완료할 수 없습니다. 게임 계정은 변경되지 않았습니다.
+  requestFailed: Veloce 계정 서비스에서 이 요청을 완료할 수 없습니다. 게임 계정은 변경되지 않았습니다.
   reviewMerge: 병합 검토
   session: 세션
   sessionActive: 활성
@@ -3214,7 +3214,7 @@ xmclAccount:
     deleted: 삭제됨
     deletion_pending: 삭제 대기 중
     merged: 병합됨
-  title: XMCL 계정
+  title: Veloce 계정
 modCategory:
   optimization: 최적화 및 성능
   libraries: 라이브러리 및 API
@@ -3316,10 +3316,10 @@ shareProfile:
   actionTooltip: '모드팩 링크 공유'
   title: '모드팩 프로필 공유'
   loginRequiredTitle: '모드팩을 공유하려면 로그인하세요'
-  loginRequiredDescription: '친구들과 공유할 모드팩 링크를 만들고 업데이트하려면 XMCL 계정으로 로그인하세요.'
+  loginRequiredDescription: '친구들과 공유할 모드팩 링크를 만들고 업데이트하려면 Veloce 계정으로 로그인하세요.'
   scanningMods: '이 프로필의 모드를 스캔하는 중...'
   whatWillBeUploadedTitle: '업로드되는 항목'
-  uploadDestinationNotice: '가벼운 일반 텍스트 JSON 프로필이 XMCL 클라우드({host})에 저장됩니다.'
+  uploadDestinationNotice: '가벼운 일반 텍스트 JSON 프로필이 Veloce 클라우드({host})에 저장됩니다.'
   uploadIncludes: '포함: 프로필 이름, Minecraft {mc} / 모드 로더 버전, Modrinth / CurseForge에서 다운로드 가능한 모드 참조 {count}개.'
   uploadExcludes: '제외: 월드 저장 데이터, 설정 파일, 리소스 팩, 로컬 전용 모드.'
   publicReadNotice: '링크가 있는 사람은 누구나 로그인 없이 가져오고 업데이트를 동기화할 수 있습니다.'
@@ -3329,7 +3329,7 @@ shareProfile:
   revisionLabel: '리비전 #{revision}'
   copyLink: '링크 복사'
   copied: '복사됨'
-  friendPasteHint: '친구에게 이 링크를 보내세요 — 링크를 복사하고 XMCL로 전환(또는 XMCL에 붙여넣기)하면 자동으로 가져오기 대화상자가 열리고 동기화가 유지됩니다.'
+  friendPasteHint: '친구에게 이 링크를 보내세요 — 링크를 복사하고 Veloce로 전환(또는 Veloce에 붙여넣기)하면 자동으로 가져오기 대화상자가 열리고 동기화가 유지됩니다.'
   createLink: '공유 링크 만들기'
   updateLink: '공유 링크 업데이트'
   stopSharing: '공유 중지'
@@ -3395,7 +3395,7 @@ dedicatedServer:
   address: "서버 주소"
   lastSaved: "최근 월드 스냅샷: {size} · {time}"
   noSnapshotYet: "첫 시작 시 새 월드가 생성됩니다."
-  signInRequired: "전용 서버를 관리하려면 XMCL 계정으로 로그인하세요."
+  signInRequired: "전용 서버를 관리하려면 Veloce 계정으로 로그인하세요."
   unavailable: "이 API 환경에서는 전용 서버가 활성화되지 않았습니다."
   loadError: "전용 서버 목록을 불러오지 못했습니다."
   createError: "전용 서버를 생성하지 못했습니다."
@@ -3458,9 +3458,9 @@ dedicatedServer:
   connectionAddressLabel: "서버 주소 / IP"
   addressPendingHint: "사용자 지정 도메인이 아직 없습니다 — 시작하면 IP가 표시되거나 지금 고정 도메인을 설정할 수 있습니다."
   directIpShort: "직접 IP:"
-  signInTitle: "XMCL Together에 로그인"
+  signInTitle: "Veloce Together에 로그인"
   goToTogether: "Together로 이동"
-  deployInstanceTitle: "이 인스턴스를 XMCL Together에 배포"
+  deployInstanceTitle: "이 인스턴스를 Veloce Together에 배포"
   deployInstanceDescription: "요금제를 선택하여 전용 클라우드 서버를 생성하고 이 인스턴스의 모드팩을 바로 배포하세요."
   linkExistingServer: "또는 할당되지 않은 기존 서버 연결:"
   linkExistingServerAction: "서버 연결"
@@ -3609,10 +3609,10 @@ dedicatedServer:
   gracePeriodBanner: "Low balance grace period — server will auto-stop in {countdown}. Add funds or share the chip-in link to keep playing."
   pastDueBanner: "This server is past due. Add funds to your wallet to restore full access."
   advancedBadge: "고급"
-  localNudgeTitle: "로컬 서버가 준비됐나요? 원클릭으로 XMCL Together로 이전하세요"
+  localNudgeTitle: "로컬 서버가 준비됐나요? 원클릭으로 Veloce Together로 이전하세요"
   localNudgeDescription: "선택한 서버 모드, 설정, 월드를 그대로 클라우드로 옮길 수 있습니다. 포트 포워딩 없이 플레이한 시간만 과금됩니다."
   localNudgeDescriptionWithAssets: "이전 준비 완료: {assets}. 다시 설정할 필요 없이 그대로 클라우드로 옮겨 친구와 함께하세요."
-  localNudgeAction: "XMCL Together로 이전"
+  localNudgeAction: "Veloce Together로 이전"
   migrationModsShort: "서버 모드 {count}개"
   migrationConfigsShort: "설정 파일 {count}개"
   migrationLocalWorldShort: "로컬 서버 월드"
