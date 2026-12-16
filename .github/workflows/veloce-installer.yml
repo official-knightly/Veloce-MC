@@ -87,7 +87,7 @@ jobs:
               find "$output" -maxdepth 1 -type f -name '*.dmg' -print -quit | grep -q .
               ;;
             linux-packages)
-              for extension in deb rpm AppImage tar.xz; do
+              for extension in deb rpm AppImage pacman; do
                 find "$output" -maxdepth 1 -type f -name "*.$extension" -print -quit | grep -q . || {
                   echo "Missing Linux installer: .$extension"
                   exit 1
@@ -132,6 +132,7 @@ jobs:
           test -n "$(find release-assets -type f -name '*.AppImage' -print -quit)"
           test -n "$(find release-assets -type f -name '*.deb' -print -quit)"
           test -n "$(find release-assets -type f -name '*.rpm' -print -quit)"
+          test -n "$(find release-assets -type f -name '*.pacman' -print -quit)"
           find release-assets -maxdepth 1 -type f -printf '%f\n' | sort
 
       - name: Publish Veloce release
@@ -145,7 +146,7 @@ jobs:
 
             **Windows:** NSIS installer (.exe)
             **macOS:** Intel and Apple Silicon disk images (.dmg)
-            **Linux:** AppImage, Debian (.deb), RPM (.rpm), and portable tar.xz packages where available.
+            **Linux:** AppImage, Debian (.deb), RPM (.rpm), and Arch Linux (.pacman) packages.
 
             Windows and supported Linux packages use the built-in updater.
             macOS updates are checked in-app and installed from the DMG.
