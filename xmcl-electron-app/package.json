@@ -1,17 +1,17 @@
 {
-    "name": "veloce-mc",
+    "name": "veloce",
     "private": true,
     "main": "./index.js",
-    "version": "0.76.2",
+    "version": "0.77.2",
     "author": "ci010 <cijhn@hotmail.com>",
-    "description": "Veloce - Minecraft Launcher",
+    "description": "XMCL - An open-source launcher for Minecraft",
     "license": "MIT",
     "engines": {
         "node": ">=22.16.0"
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/official-knightly/Veloce-MC"
+        "url": "https://github.com/voxelum/x-minecraft-launcher"
     },
     "msstoreCliAppId": "9MXJWHXTP4B9",
     "scripts": {
